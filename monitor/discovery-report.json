@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T07:49:07Z",
-  "ok": true,
+  "generated_at": "2026-11-28T17:33:29Z",
+  "ok": false,
   "partial_ok": true,
   "sources_total": 4,
-  "sources_ok": 4,
+  "sources_ok": 3,
   "sources": [
     {
       "source": "AIMA",
@@ -15,11 +15,11 @@
     },
     {
       "source": "gov.pt",
-      "ok": true,
+      "ok": false,
       "count": 2,
-      "index": "https://www.gov.pt/",
+      "index": null,
       "fallback_errors": [],
-      "error": null
+      "error": "https://www.gov.pt/: primary fetch failed: HTTPSConnectionPool(host='www.gov.pt', port=443): Read timed out. (read timeout=10); browser fallback failed | https://www.gov.pt/noticias: no relevant entries extracted"
     },
     {
       "source": "Justiça",
@@ -42,6 +42,6 @@
   ],
   "count": 8,
   "new_updates": [],
-  "error": null,
+  "error": "one or more official update indexes failed; fallbacks attempted and last known-good entries retained",
   "rejected_mismatched_updates": []
 }

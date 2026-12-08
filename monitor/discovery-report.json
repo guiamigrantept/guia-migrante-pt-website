@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T04:23:47Z",
-  "ok": true,
+  "generated_at": "2026-12-08T18:31:32Z",
+  "ok": false,
   "partial_ok": true,
   "sources_total": 4,
-  "sources_ok": 4,
+  "sources_ok": 2,
   "sources": [
     {
       "source": "AIMA",
@@ -23,25 +23,23 @@
     },
     {
       "source": "Justiça",
-      "ok": true,
+      "ok": false,
       "count": 0,
       "index": null,
       "fallback_errors": [],
-      "error": null,
-      "note": "official index reachable; no migration-relevant entries found in this cycle"
+      "error": "https://justica.gov.pt/: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/']' timed out after 70 seconds | https://justica.gov.pt/Noticias: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Noticias']' timed out after 70 seconds"
     },
     {
       "source": "IRN",
-      "ok": true,
+      "ok": false,
       "count": 0,
       "index": null,
       "fallback_errors": [],
-      "error": null,
-      "note": "official index reachable; no migration-relevant entries found in this cycle"
+      "error": "https://irn.justica.gov.pt/: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://irn.justica.gov.pt/']' timed out after 70 seconds | https://irn.justica.gov.pt/Noticias-do-IRN: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://irn.justica.gov.pt/Noticias-do-IRN']' timed out after 70 seconds"
     }
   ],
   "count": 8,
   "new_updates": [],
-  "error": null,
+  "error": "one or more official update indexes failed; fallbacks attempted and last known-good entries retained",
   "rejected_mismatched_updates": []
 }

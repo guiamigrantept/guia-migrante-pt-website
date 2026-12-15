@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-14T14:40:46Z",
+  "generated_at": "2026-12-15T12:36:07Z",
   "baseline_complete": true,
   "blocked_pages": {
     "en/transportes.html": [
@@ -153,7 +153,9 @@
       "src_a21e2f4e0949",
       "src_b8fe052c05da",
       "src_bcb6fdeda2b8",
-      "src_e83566f7adcc"
+      "src_d771f142ded7",
+      "src_e83566f7adcc",
+      "src_f85f411871fc"
     ],
     "en/escola-familias.html": [
       "src_2b7fd322021d",
@@ -168,11 +170,13 @@
       "src_d047de31a87b"
     ],
     "trabalho.html": [
+      "src_07b86f035fc9",
       "src_87d4fe096076",
       "src_b4112d074e22",
       "src_d047de31a87b"
     ],
     "fora-de-portugal.html": [
+      "src_33c397772684",
       "src_51345bfaef9d",
       "src_c1912bc0f3da",
       "src_d047de31a87b",
@@ -216,7 +220,9 @@
     ],
     "en/saude-completa.html": [
       "src_5c470c1c6222",
-      "src_94e2ebb14db9"
+      "src_94e2ebb14db9",
+      "src_d771f142ded7",
+      "src_f85f411871fc"
     ],
     "apoios-sociais.html": [
       "src_77ef0713e4c1",
@@ -248,7 +254,12 @@
     "qualificacoes.html": [
       "src_5677a3a829ee"
     ],
+    "altamente-qualificado.html": [
+      "src_33c397772684",
+      "src_cba148b16793"
+    ],
     "en/fora-de-portugal.html": [
+      "src_33c397772684",
       "src_51345bfaef9d",
       "src_c1912bc0f3da",
       "src_d047de31a87b",
@@ -260,6 +271,9 @@
     "rendimentos-proprios.html": [
       "src_e7caf78e6e2a"
     ],
+    "en/altamente-qualificado.html": [
+      "src_33c397772684"
+    ],
     "en/independente-empreendedor.html": [
       "src_c1912bc0f3da"
     ],
@@ -269,6 +283,7 @@
     ],
     "registos-civis.html": [
       "src_42ae5fe404b9",
+      "src_62896b90e5a4",
       "src_e5000174ce7b"
     ],
     "en/apoios-sociais.html": [
@@ -286,7 +301,7 @@
       "url": "https://aima.gov.pt/documents/respostas-perguntas-frequentes-informacoes-032026.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:11:22Z",
+      "checked_at": "2026-12-15T12:06:10Z",
       "changed_at": null,
       "pages": [
         "en/mudanca-saida.html",
@@ -294,14 +309,14 @@
         "titulo-residencia-renovacao-segunda-via.html"
       ],
       "required": false,
-      "failure_count": 420,
+      "failure_count": 421,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /documents/respostas-perguntas-frequentes-informacoes-032026.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_3504f1eb6b62": {
       "url": "https://aima.gov.pt/en/lojas-aima",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:11:26Z",
+      "checked_at": "2026-12-15T12:06:14Z",
       "changed_at": null,
       "pages": [
         "contactos.html",
@@ -314,21 +329,21 @@
       "url": "https://aima.gov.pt/media/pages/documents/65bdef72e3-1738778874/pi_portugues.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:11:27Z",
+      "checked_at": "2026-12-15T12:06:16Z",
       "changed_at": null,
       "pages": [
         "asilo.html",
         "en/asilo.html"
       ],
       "required": false,
-      "failure_count": 420,
+      "failure_count": 421,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/65bdef72e3-1738778874/pi_portugues.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_6be8c3783532": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:11:32Z",
+      "checked_at": "2026-12-15T12:06:20Z",
       "changed_at": "2026-12-04T20:51:19Z",
       "pages": [
         "en/estudantes.html",
@@ -351,7 +366,7 @@
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/concessao-de-autorizacao-de-residencia-cplp",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:11:40Z",
+      "checked_at": "2026-12-15T12:06:29Z",
       "changed_at": null,
       "pages": [
         "cplp.html",
@@ -364,7 +379,7 @@
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/protecao-temporaria",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:11:43Z",
+      "checked_at": "2026-12-15T12:06:33Z",
       "changed_at": null,
       "pages": [
         "en/protecao-temporaria.html",
@@ -377,7 +392,7 @@
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/rede-claim",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:11:47Z",
+      "checked_at": "2026-12-15T12:06:38Z",
       "changed_at": "2026-12-04T20:51:30Z",
       "pages": [
         "contactos.html",
@@ -398,7 +413,7 @@
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/regime-transitorio",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:11:50Z",
+      "checked_at": "2026-12-15T12:06:41Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -412,7 +427,7 @@
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/renovacao-de-titulo-de-residencia-cplp",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:11:54Z",
+      "checked_at": "2026-12-15T12:06:45Z",
       "changed_at": null,
       "pages": [
         "cplp.html",
@@ -425,7 +440,7 @@
       "url": "https://aima.gov.pt/pt/a-aima/sobre-nos/estatutos",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:11:57Z",
+      "checked_at": "2026-12-15T12:06:49Z",
       "changed_at": null,
       "pages": [
         "contactos.html"
@@ -437,7 +452,7 @@
       "url": "https://aima.gov.pt/pt/decreto-regulamentar-da-lei-de-estrangeiros-alteracoes/perguntas-frequentes",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:12:05Z",
+      "checked_at": "2026-12-15T12:06:56Z",
       "changed_at": null,
       "pages": [
         "aima-agendamento-problemas.html",
@@ -453,7 +468,7 @@
       "url": "https://aima.gov.pt/pt/estudar",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:08Z",
+      "checked_at": "2026-12-15T12:07:03Z",
       "changed_at": "2026-09-28T21:15:02Z",
       "pages": [
         "en/legalizacao.html",
@@ -468,7 +483,7 @@
       "url": "https://aima.gov.pt/pt/lingua-portuguesa/cursos-de-portugues-lingua-de-acolhimento-pla",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:12:29Z",
+      "checked_at": "2026-12-15T12:07:27Z",
       "changed_at": null,
       "pages": [
         "en/portugues.html",
@@ -481,7 +496,7 @@
       "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares/familiares-de-nacionais-ue",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:34Z",
+      "checked_at": "2026-12-15T12:07:31Z",
       "changed_at": "2026-09-28T21:15:07Z",
       "pages": [
         "en/familia.html",
@@ -498,7 +513,7 @@
       "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares/nacionais-ue/certificado-de-registo-para-nacionais-ue",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:12:37Z",
+      "checked_at": "2026-12-15T12:07:35Z",
       "changed_at": null,
       "pages": [
         "en/ue-familiares.html",
@@ -511,7 +526,7 @@
       "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares/nacionais-ue/certificado-de-residencia-permanente-para-nacionais-ue",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:12:40Z",
+      "checked_at": "2026-12-15T12:07:40Z",
       "changed_at": null,
       "pages": [
         "en/longa-duracao.html",
@@ -526,7 +541,7 @@
       "url": "https://aima.gov.pt/pt/noticias/aima-lanca-novo-servico-online",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:44Z",
+      "checked_at": "2026-12-15T12:07:45Z",
       "changed_at": "2026-12-03T17:19:25Z",
       "pages": [
         "en/situacoes-urgentes.html",
@@ -536,14 +551,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "649e0d8caf7a5540789c46edef6147d4dacc22b67dc208e118c053370329b07e",
-      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026"
+      "candidate_sha256": "fc24f960ee107b17d2b52dadd08320cc3a6dae9e6c9afb2565b4a155a6d8b9b3",
+      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026"
     },
     "src_48b0a401cee7": {
       "url": "https://aima.gov.pt/pt/noticias/atualizacao-da-tabela-de-taxas",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:48Z",
+      "checked_at": "2026-12-15T12:07:49Z",
       "changed_at": "2026-12-03T17:19:31Z",
       "pages": [
         "en/legalizacao.html",
@@ -551,14 +566,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "52493cb16eebcc82ad5b4b7bae8a1035f4359909a9d97dc0988ebbf05f3eb9bb",
-      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026"
+      "candidate_sha256": "069557b63507abe5996c826e6a70af0e4e12482d943a6d4f8553515d12871f00",
+      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026"
     },
     "src_984aab257167": {
       "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:56Z",
+      "checked_at": "2026-12-15T12:07:58Z",
       "changed_at": "2026-12-03T17:19:38Z",
       "pages": [
         "aima-agendamento-problemas.html",
@@ -568,14 +583,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "44d74fc8f06f692dea176ce6cf5fa6f22e44a7930058f90aedb4ddbb6094a0c2",
-      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026"
+      "candidate_sha256": "3b27c54c59422830587ba92648c039759a3fbb88e7b7e0d24ee5fcd2f1cb9d1e",
+      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026"
     },
     "src_0bb3fdad0761": {
       "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-cartao-titulo-de-residencia",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:59Z",
+      "checked_at": "2026-12-15T12:08:02Z",
       "changed_at": "2026-12-03T17:19:42Z",
       "pages": [
         "en/mudanca-saida.html",
@@ -583,14 +598,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "6c251a821f723123acae9086d958d1e710dac14de76348c4e8a571f0ecab522a",
-      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026"
+      "candidate_sha256": "99d9bf375abda27383094160b48f6bd54036fa91088148aaa538da17e0a739e1",
+      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026"
     },
     "src_2b0880736b8a": {
       "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-certificados-e-cartoes-de-residencia-permanentes-de-nacionais-ue-e-familiares",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:13:07Z",
+      "checked_at": "2026-12-15T12:08:15Z",
       "changed_at": "2026-12-03T17:19:50Z",
       "pages": [
         "en/legalizacao.html",
@@ -600,14 +615,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "081e899c7362a09fa35a8e51f5395600e08e4f416bd81e8cef3644092f5d54ff",
-      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026"
+      "candidate_sha256": "c0e634e3c47a06af625cf6168da2a1bc60e1d03df64e4c08c56ffc9b614487a6",
+      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026"
     },
     "src_7c058712b7c1": {
       "url": "https://aima.gov.pt/pt/noticias/protecao-temporaria-para-pessoas-deslocados-da-ucrania-prorrogada-ate-2027",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:13:11Z",
+      "checked_at": "2026-12-15T12:08:19Z",
       "changed_at": "2026-12-03T17:19:54Z",
       "pages": [
         "en/protecao-temporaria.html",
@@ -615,27 +630,28 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "653d761652ac2c53479ee45440d7a3fbf85d9b7379a082d63e2073014a06ec25",
-      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026"
+      "candidate_sha256": "f887f26aa3c286d0f72a4882f3d47dee6a75d0a000c780d5a6ec7642850b8d39",
+      "diff_excerpt": "+Nacionais UE e Familiares\n-AIMA avalia satisfação dos utentes em 14 Lojas\n-16.09.2026\n-Participação voluntária, anónima e confidencial\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n-Portal de Renovações atualizado para Nacionais da União Europeia (UE) e Familiares\n-15.09.2026\n-Indicação de NIF e NISS deixa de ser necessária\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-AIMA aumenta mais de 60% os atendimentos, reduz reclamações e regista aumento de elogios no primeiro semestre de 2026\n-11.09.2026\n-Mais atendimentos, menos reclamações e mais elogios no primeiro semestre de 2026\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026"
     },
     "src_7ef818918ee4": {
       "url": "https://aima.gov.pt/pt/pesquisa?q=artigo+122",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:22Z",
+      "checked_at": "2026-12-15T12:08:31Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_f7af44a4f429": {
       "url": "https://aima.gov.pt/pt/trabalhar",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:29Z",
+      "checked_at": "2026-12-15T12:08:39Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -648,7 +664,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-art-90-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:32Z",
+      "checked_at": "2026-12-15T12:08:43Z",
       "changed_at": null,
       "pages": [
         "altamente-qualificado.html",
@@ -661,7 +677,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-exercida-para-empresa-certificada-art-90-o-tech-visa",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:36Z",
+      "checked_at": "2026-12-15T12:08:47Z",
       "changed_at": null,
       "pages": [
         "altamente-qualificado.html",
@@ -674,7 +690,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-independente-com-dispensa-de-visto-de-residencia-art-89-o-n-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:39Z",
+      "checked_at": "2026-12-15T12:08:51Z",
       "changed_at": null,
       "pages": [
         "legalizacao.html"
@@ -686,7 +702,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-independente-com-visto-de-residencia-art-89-o-n-o1",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:43Z",
+      "checked_at": "2026-12-15T12:08:55Z",
       "changed_at": null,
       "pages": [
         "en/independente-empreendedor.html",
@@ -699,7 +715,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-dispensa-de-visto-de-residencia-art-88-o-n-o-",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:46Z",
+      "checked_at": "2026-12-15T12:09:02Z",
       "changed_at": null,
       "pages": [
         "legalizacao.html"
@@ -711,7 +727,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-para-procura-de-trabalho-art-88-o-n-o7",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:53Z",
+      "checked_at": "2026-12-15T12:09:10Z",
       "changed_at": null,
       "pages": [
         "en/trabalho.html",
@@ -724,7 +740,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:57Z",
+      "checked_at": "2026-12-15T12:09:13Z",
       "changed_at": null,
       "pages": [
         "en/nomada-digital.html",
@@ -737,7 +753,7 @@
       "url": "https://aima.gov.pt/pt/viver/aquisicao-do-estatuto-de-residente-de-longa-duracao-erld-art-125-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:09Z",
+      "checked_at": "2026-12-15T12:09:25Z",
       "changed_at": null,
       "pages": [
         "en/longa-duracao.html",
@@ -750,7 +766,7 @@
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:12Z",
+      "checked_at": "2026-12-15T12:09:29Z",
       "changed_at": null,
       "pages": [
         "en/investimento.html",
@@ -763,7 +779,7 @@
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a/portal-ari",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:16Z",
+      "checked_at": "2026-12-15T12:09:33Z",
       "changed_at": null,
       "pages": [
         "en/investimento.html",
@@ -776,7 +792,7 @@
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-vitimas-de-trafico-de-pessoas-ou-de-acao-de-auxilio-a-imigracao-ilegal-art-109-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:19Z",
+      "checked_at": "2026-12-15T12:09:37Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-especiais.html",
@@ -789,7 +805,7 @@
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-regime-e-requisitos-gerais-art-o-77-o-n-o-1",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:22Z",
+      "checked_at": "2026-12-15T12:09:41Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -804,7 +820,7 @@
       "url": "https://aima.gov.pt/pt/viver/concessao-de-cartao-azul-ue-e-autorizacao-de-residencia-para-titulares-de-cartao-azul-ue-noutro-estado-membro-art-121-o-a-e-segu",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:26Z",
+      "checked_at": "2026-12-15T12:09:45Z",
       "changed_at": null,
       "pages": [
         "altamente-qualificado.html",
@@ -817,7 +833,7 @@
       "url": "https://aima.gov.pt/pt/viver/menores-filhos-de-cidadaos-estrangeiros-titulares-de-autorizacao-de-residencia-nascidos-em-portugal-art-122-o-1-al-a",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:29Z",
+      "checked_at": "2026-12-15T12:09:49Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-especiais.html",
@@ -843,7 +859,7 @@
       "url": "https://aima.gov.pt/pt/viver/reagrupamento-familiar-com-familiar-em-territorio-nacional-art-98-o-n-o-2",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:14:36Z",
+      "checked_at": "2026-12-15T12:09:57Z",
       "changed_at": "2026-09-28T21:16:33Z",
       "pages": [
         "en/familia.html",
@@ -859,7 +875,7 @@
       "url": "https://aima.gov.pt/pt/viver/reagrupamento-familiar-com-familiar-fora-de-territorio-nacional-art-98-o-n-o-1",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:14:39Z",
+      "checked_at": "2026-12-15T12:10:01Z",
       "changed_at": "2026-09-28T21:16:36Z",
       "pages": [
         "en/familia.html",
@@ -876,35 +892,35 @@
       "url": "https://anacom.pt/render.jsp?contentId=1825544",
       "domain": "anacom.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:14:40Z",
+      "checked_at": "2026-12-15T12:10:01Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
         "servicos-casa.html"
       ],
       "required": false,
-      "failure_count": 33,
+      "failure_count": 34,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://anacom.pt/render.jsp?contentId=1825544; browser fallback skipped for repeatedly failing optional source"
     },
     "src_1d0d8bb32004": {
       "url": "https://anacom.pt/render.jsp?contentId=1842813",
       "domain": "anacom.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:14:40Z",
+      "checked_at": "2026-12-15T12:10:01Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
         "servicos-casa.html"
       ],
       "required": false,
-      "failure_count": 33,
+      "failure_count": 34,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://anacom.pt/render.jsp?contentId=1842813; browser fallback skipped for repeatedly failing optional source"
     },
     "src_5c8489b0954a": {
       "url": "https://clientebancario.bportugal.pt/pt-pt/o-que-sao",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:52Z",
+      "checked_at": "2026-12-15T12:10:13Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html",
@@ -918,7 +934,7 @@
       "url": "https://clientebancario.bportugal.pt/pt-pt/perguntas-frequentes",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:55Z",
+      "checked_at": "2026-12-15T12:10:16Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html",
@@ -932,7 +948,7 @@
       "url": "https://contactenos.aima.gov.pt/contact-form",
       "domain": "contactenos.aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:03Z",
+      "checked_at": "2026-12-15T12:10:24Z",
       "changed_at": null,
       "pages": [
         "aima-agendamento-problemas.html",
@@ -944,14 +960,14 @@
         "titulo-residencia-renovacao-segunda-via.html"
       ],
       "required": false,
-      "failure_count": 420,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x7b0760066ed0>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 421,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x7762dd7c5e20>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_e36005383a29": {
       "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
@@ -966,7 +982,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/lei/3-2024-836604892",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
@@ -995,21 +1011,21 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Arrendamento/Recibos/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:28Z",
+      "checked_at": "2026-12-15T12:10:46Z",
       "changed_at": null,
       "pages": [
         "en/habitacao.html",
         "habitacao.html"
       ],
       "required": false,
-      "failure_count": 420,
+      "failure_count": 421,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_6400da2dbb70": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Dados_pessoais_familia/Dados_pessoais/Morada/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:29Z",
+      "checked_at": "2026-12-15T12:10:46Z",
       "changed_at": null,
       "pages": [
         "en/impostos.html",
@@ -1018,98 +1034,98 @@
         "mudanca-saida.html"
       ],
       "required": false,
-      "failure_count": 420,
+      "failure_count": 421,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_cac85a755325": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Residir_em_Portugal/Alteracao_nao_residente_para_residente/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:29Z",
+      "checked_at": "2026-12-15T12:10:47Z",
       "changed_at": null,
       "pages": [
         "en/impostos.html",
         "impostos.html"
       ],
       "required": false,
-      "failure_count": 420,
+      "failure_count": 421,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_0ea9b0928bd2": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:18:23Z",
+      "checked_at": "2026-12-15T12:13:41Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd1a6c0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefec60>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos']' timed out after 70 seconds"
     },
     "src_10df7741dfe0": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:19:49Z",
+      "checked_at": "2026-12-15T12:15:07Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd18230>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefed50>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues']' timed out after 70 seconds"
     },
     "src_962f8edbc412": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:21:15Z",
+      "checked_at": "2026-12-15T12:16:33Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd199a0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefe420>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal']' timed out after 70 seconds"
     },
     "src_ac02e2cb2311": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:22:41Z",
+      "checked_at": "2026-12-15T12:17:59Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075faeeb10>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefeae0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues']' timed out after 70 seconds"
     },
     "src_aa440bba100b": {
       "url": "https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:24:07Z",
+      "checked_at": "2026-12-15T12:19:25Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Registos/Nacionalidade/Nacionalidade-portuguesa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075faef500>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Registos/Nacionalidade/Nacionalidade-portuguesa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762dde45820>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa']' timed out after 70 seconds"
     },
     "src_3c7634597430": {
       "url": "https://justica.gov.pt/Servicos/Apresentar-queixa",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:25:33Z",
+      "checked_at": "2026-12-15T12:20:51Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
@@ -1118,36 +1134,36 @@
         "situacoes-urgentes.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Apresentar-queixa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075faeda30>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Apresentar-queixa']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Apresentar-queixa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddc315b0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Apresentar-queixa']' timed out after 70 seconds"
     },
     "src_1a10460aaa69": {
       "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:28:26Z",
+      "checked_at": "2026-12-15T12:23:43Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Consultar-estado-do-processo-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd18b30>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Consultar-estado-do-processo-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefd370>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade']' timed out after 70 seconds"
     },
     "src_fb82d424d16e": {
       "url": "https://justica.gov.pt/Servicos/Iniciar-processo-de-casamento",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:29:52Z",
+      "checked_at": "2026-12-15T12:25:09Z",
       "changed_at": null,
       "pages": [
         "en/registos-civis.html",
         "registos-civis.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Iniciar-processo-de-casamento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd19b80>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Iniciar-processo-de-casamento']' timed out after 70 seconds",
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Iniciar-processo-de-casamento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefe960>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Iniciar-processo-de-casamento']' timed out after 70 seconds",
       "candidate_sha256": null,
       "diff_excerpt": null,
       "note": "all current official marriage endpoints temporarily unavailable; last known-good baseline retained"
@@ -1156,48 +1172,48 @@
       "url": "https://justica.gov.pt/Servicos/Pedir-apoio-judiciario",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:31:18Z",
+      "checked_at": "2026-12-15T12:26:35Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
         "en/discriminacao-apoio.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Pedir-apoio-judiciario (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd186b0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Pedir-apoio-judiciario']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Pedir-apoio-judiciario (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefef60>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Pedir-apoio-judiciario']' timed out after 70 seconds"
     },
     "src_8075539b4165": {
       "url": "https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:35:36Z",
+      "checked_at": "2026-12-15T12:30:54Z",
       "changed_at": null,
       "pages": [
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Submeter-pedido-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075f863b00>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Submeter-pedido-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddc32750>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade']' timed out after 70 seconds"
     },
     "src_2e8500a7bec3": {
       "url": "https://justica.gov.pt/servicos/registar-nascimento",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:37:02Z",
+      "checked_at": "2026-12-15T12:32:20Z",
       "changed_at": null,
       "pages": [
         "en/registos-civis.html",
         "registos-civis.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /servicos/registar-nascimento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd1b140>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/servicos/registar-nascimento']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /servicos/registar-nascimento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefea20>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/servicos/registar-nascimento']' timed out after 70 seconds"
     },
     "src_ea73d986f525": {
       "url": "https://portal-renovacoes.aima.gov.pt/",
       "domain": "portal-renovacoes.aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:04Z",
+      "checked_at": "2026-12-15T12:32:22Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -1215,21 +1231,21 @@
       "url": "https://services.aima.gov.pt/",
       "domain": "services.aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:37:13Z",
+      "checked_at": "2026-12-15T12:32:30Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
         "legalizacao.html"
       ],
       "required": false,
-      "failure_count": 420,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7b0760125130>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 421,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7762ddc32960>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_7373fed611f4": {
       "url": "https://simuladorpotencia.erse.pt/",
       "domain": "simuladorpotencia.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:21Z",
+      "checked_at": "2026-12-15T12:32:39Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
@@ -1241,8 +1257,8 @@
     "src_2b928469124c": {
       "url": "https://simuladorprecos.erse.pt/",
       "domain": "simuladorprecos.erse.pt",
-      "state": "fetch_error",
-      "checked_at": "2026-12-14T14:37:25Z",
+      "state": "healthy",
+      "checked_at": "2026-12-15T12:32:43Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
@@ -1250,15 +1266,13 @@
       ],
       "required": false,
       "fetch_method": "browser",
-      "candidate_sha256": null,
-      "diff_excerpt": null,
-      "note": "ERSE cookie-only render ignored; last known-good simulator baseline retained"
+      "note": "non-relevant source change accepted automatically"
     },
     "src_60492ffd3a5c": {
       "url": "https://www.cig.gov.pt/area-portal-da-violencia/portal-violencia-domestica/apoio-vitimas-violencia-domestica",
       "domain": "www.cig.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:26Z",
+      "checked_at": "2026-12-15T12:32:45Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-urgentes.html",
@@ -1271,7 +1285,7 @@
       "url": "https://www.cm-amadora.pt/pt/intervencao-social/interculturalidade/10606-claim-centro-local-de-apoio-a-integracao-de-migrantes.html",
       "domain": "www.cm-amadora.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:29Z",
+      "checked_at": "2026-12-15T12:32:47Z",
       "changed_at": null,
       "pages": [
         "contactos.html",
@@ -1284,21 +1298,21 @@
       "url": "https://www.dges.gov.pt/pt/pagina/reconhecimento?canal=Sou-Estudante",
       "domain": "www.dges.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:37:46Z",
+      "checked_at": "2026-12-15T12:33:03Z",
       "changed_at": null,
       "pages": [
         "en/qualificacoes.html",
         "qualificacoes.html"
       ],
       "required": false,
-      "failure_count": 6,
+      "failure_count": 7,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/pagina/reconhecimento?canal=Sou-Estudante (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     "src_a819c8428bc5": {
       "url": "https://www.erse.pt/consumidores-de-energia/destaques/mudanca-de-comercializador",
       "domain": "www.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:47Z",
+      "checked_at": "2026-12-15T12:33:05Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
@@ -1311,7 +1325,7 @@
       "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:49Z",
+      "checked_at": "2026-12-15T12:33:07Z",
       "changed_at": "2026-11-18T01:01:52Z",
       "pages": [
         "en/escola-familias.html",
@@ -1326,7 +1340,7 @@
       "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:49Z",
+      "checked_at": "2026-12-15T12:33:07Z",
       "changed_at": "2026-10-28T20:25:03Z",
       "pages": [
         "en/integracao.html",
@@ -1343,7 +1357,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:51Z",
+      "checked_at": "2026-12-15T12:33:09Z",
       "changed_at": "2026-11-18T01:01:54Z",
       "pages": [
         "en/trabalho-direitos.html",
@@ -1358,7 +1372,7 @@
       "url": "https://www.gov.pt/servicos/alterar-a-morada-e-outros-dados-registados-na-seguranca-social",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:54Z",
+      "checked_at": "2026-12-15T12:33:12Z",
       "changed_at": "2026-12-13T22:07:56Z",
       "pages": [
         "en/mudanca-saida.html",
@@ -1373,7 +1387,7 @@
       "url": "https://www.gov.pt/servicos/consultar-corpo-diplomatico-acreditado-em-lisboa",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:54Z",
+      "checked_at": "2026-12-15T12:33:15Z",
       "changed_at": "2026-12-13T22:07:56Z",
       "pages": [
         "contactos.html",
@@ -1388,7 +1402,7 @@
       "url": "https://www.gov.pt/servicos/contactar-linha-telefonica-de-informacao-as-vitimas-de-violencia-domestica",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:54Z",
+      "checked_at": "2026-12-15T12:33:15Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-urgentes.html",
@@ -1401,7 +1415,7 @@
       "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:55Z",
+      "checked_at": "2026-12-15T12:33:15Z",
       "changed_at": "2026-11-18T01:01:56Z",
       "pages": [
         "dia-a-dia.html",
@@ -1418,7 +1432,7 @@
       "url": "https://www.gov.pt/servicos/livro-de-reclamacoes-compra",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:55Z",
+      "checked_at": "2026-12-15T12:33:15Z",
       "changed_at": null,
       "pages": [
         "consumidor.html",
@@ -1431,7 +1445,7 @@
       "url": "https://www.gov.pt/servicos/mudar-de-centro-de-saude",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:55Z",
+      "checked_at": "2026-12-15T12:33:16Z",
       "changed_at": "2026-11-18T01:01:57Z",
       "pages": [
         "en/saude-completa.html",
@@ -1446,7 +1460,7 @@
       "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:56Z",
+      "checked_at": "2026-12-15T12:33:16Z",
       "changed_at": "2026-11-24T13:48:28Z",
       "pages": [
         "en/nacionalidade.html",
@@ -1461,7 +1475,7 @@
       "url": "https://www.gov.pt/servicos/pedir-equivalencia-de-habilitacoes-estrangeiras-do-ensino-basico-e-secundario",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:57Z",
+      "checked_at": "2026-12-15T12:33:17Z",
       "changed_at": "2026-11-18T01:01:57Z",
       "pages": [
         "en/escola-familias.html",
@@ -1476,7 +1490,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-da-seguranca-social-niss-",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:57Z",
+      "checked_at": "2026-12-15T12:33:17Z",
       "changed_at": "2026-12-13T22:07:58Z",
       "pages": [
         "dia-a-dia.html",
@@ -1493,7 +1507,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:57Z",
+      "checked_at": "2026-12-15T12:33:18Z",
       "changed_at": "2026-12-13T22:07:58Z",
       "pages": [
         "dia-a-dia.html",
@@ -1510,7 +1524,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-numero-de-utente-do-sns",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:57Z",
+      "checked_at": "2026-12-15T12:33:18Z",
       "changed_at": "2026-11-18T01:01:58Z",
       "pages": [
         "dia-a-dia.html",
@@ -1527,7 +1541,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-reconhecimento-de-graus-academicos-e-diplomas-de-ensino-superior-estrangeiros",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:58Z",
+      "checked_at": "2026-12-15T12:33:18Z",
       "changed_at": "2026-12-13T22:07:59Z",
       "pages": [
         "en/qualificacoes.html",
@@ -1542,7 +1556,7 @@
       "url": "https://www.gov.pt/servicos/pedir-os-numeros-de-identificacao-fiscal-seguranca-social-e-nacional-de-utente-saude-para-estrangeiros",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:58Z",
+      "checked_at": "2026-12-15T12:33:18Z",
       "changed_at": "2026-11-18T01:01:59Z",
       "pages": [
         "dia-a-dia.html",
@@ -1559,7 +1573,7 @@
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:01Z",
+      "checked_at": "2026-12-15T12:33:19Z",
       "changed_at": "2026-12-13T22:08:02Z",
       "pages": [
         "en/estudantes.html",
@@ -1575,9 +1589,9 @@
     "src_33c397772684": {
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
       "domain": "www.gov.pt",
-      "state": "fetch_error",
-      "checked_at": "2026-12-14T14:38:02Z",
-      "changed_at": null,
+      "state": "changed_pending_review",
+      "checked_at": "2026-12-15T12:33:20Z",
+      "changed_at": "2026-12-15T12:33:20Z",
       "pages": [
         "altamente-qualificado.html",
         "en/altamente-qualificado.html",
@@ -1585,16 +1599,15 @@
         "fora-de-portugal.html"
       ],
       "required": true,
-      "fetch_method": "browser",
-      "candidate_sha256": null,
-      "diff_excerpt": null,
-      "note": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+      "fetch_method": "requests",
+      "candidate_sha256": "a47334bfb5b0f6dcca50f51f09fc4b7cc9469ed07f04a440f1caebdd2ee0467b",
+      "diff_excerpt": "-27.03.2026\n+23.05.2025\n-Prazo\n+Qual o prazo pedir um visto de residência para o exercício de atividade de investigação ou altamente qualificada?\n-Outras informações\n-Legislação\n-Regulamenta a Lei que aprova o regime jurídico de entrada, permanência, saída e afastamento de cidadãos estrangeiros do território nacional.\n-Regulamenta a entrada, permanência, saída e afastamento de cidadãos estrangeiros do território nacional.\n-Altera a Portaria dos Meios de Subsistência.\n-Regula os Meios de Subsistência.\n-Tabela de Emolumentos Consulares.\n-O serviço \"Pedir um visto de residência para o exercício de atividade de investigação ou altamente qualificada\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas.\n+O serviço \"Pedir um visto de residência para o exercício de atividade de investigação ou altamente qualificada\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
     },
     "src_d047de31a87b": {
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-trabalho-dependente",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:02Z",
+      "checked_at": "2026-12-15T12:33:20Z",
       "changed_at": "2026-12-13T22:08:04Z",
       "pages": [
         "en/fora-de-portugal.html",
@@ -1611,7 +1624,7 @@
       "url": "https://www.gov.pt/servicos/pedir-visto-de-residencia-para-o-exercicio-de-atividade-profissional-independente-ou-para-imigrantes-empreendedores",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:03Z",
+      "checked_at": "2026-12-15T12:33:20Z",
       "changed_at": "2026-12-13T22:08:04Z",
       "pages": [
         "en/fora-de-portugal.html",
@@ -1628,7 +1641,7 @@
       "url": "https://www.gov.pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:03Z",
+      "checked_at": "2026-12-15T12:33:20Z",
       "changed_at": "2026-12-13T22:08:04Z",
       "pages": [
         "en/registos-civis.html",
@@ -1643,7 +1656,7 @@
       "url": "https://www.gov.pt/servicos/registar-um-nascimento",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:03Z",
+      "checked_at": "2026-12-15T12:33:20Z",
       "changed_at": "2026-12-13T22:08:04Z",
       "pages": [
         "en/registos-civis.html",
@@ -1658,35 +1671,35 @@
       "url": "https://www.imt-ip.pt/condutores/informacoes-gerais/quero-ser-condutor/tenho-carta-de-conducao-estrangeira",
       "domain": "www.imt-ip.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:38:06Z",
+      "checked_at": "2026-12-15T12:33:23Z",
       "changed_at": null,
       "pages": [
         "carta-conducao.html",
         "en/carta-conducao.html"
       ],
       "required": false,
-      "failure_count": 420,
+      "failure_count": 421,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_d5d7259f1e55": {
       "url": "https://www.livroreclamacoes.pt/",
       "domain": "www.livroreclamacoes.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:38:06Z",
+      "checked_at": "2026-12-15T12:33:24Z",
       "changed_at": null,
       "pages": [
         "consumidor.html",
         "en/consumidor.html"
       ],
       "required": false,
-      "failure_count": 420,
+      "failure_count": 421,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_768fda908f67": {
       "url": "https://www.parlamento.pt/Parlamento/Paginas/entidades-administrativas-independentes.aspx",
       "domain": "www.parlamento.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:38:08Z",
+      "checked_at": "2026-12-15T12:33:26Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
@@ -1699,7 +1712,7 @@
       "url": "https://www.portaldahabitacao.pt/porta-65-jovem",
       "domain": "www.portaldahabitacao.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:38:09Z",
+      "checked_at": "2026-12-15T12:33:27Z",
       "changed_at": null,
       "pages": [
         "apoios-sociais.html",
@@ -1714,7 +1727,7 @@
       "url": "https://www.portaldahabitacao.pt/porta-65mais",
       "domain": "www.portaldahabitacao.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:38:09Z",
+      "checked_at": "2026-12-15T12:33:28Z",
       "changed_at": null,
       "pages": [
         "en/habitacao.html",
@@ -1727,7 +1740,7 @@
       "url": "https://www.seg-social.pt/",
       "domain": "www.seg-social.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:38:10Z",
+      "checked_at": "2026-12-15T12:33:30Z",
       "changed_at": null,
       "pages": [
         "apoios-sociais.html",
@@ -1741,28 +1754,32 @@
     "src_d771f142ded7": {
       "url": "https://www.sns24.gov.pt/pt/guia/direitos-e-deveres-do-utente",
       "domain": "www.sns24.gov.pt",
-      "state": "healthy",
-      "checked_at": "2026-12-14T14:38:12Z",
-      "changed_at": null,
+      "state": "changed_pending_review",
+      "checked_at": "2026-12-15T12:33:34Z",
+      "changed_at": "2026-12-15T12:33:34Z",
       "pages": [
         "en/saude-completa.html",
         "saude-completa.html"
       ],
       "required": false,
-      "fetch_method": "browser"
+      "fetch_method": "requests",
+      "candidate_sha256": "11fbb79e97af30d06881aad6e7fd01fc80972c004af16a8163cbc0fcaf37860d",
+      "diff_excerpt": "-Vm0weE5GWXhXWGxTV0d4VVYwZFNUMVpzWkc5V1ZteHlXa2M1YW1KSVFsaFpWVnBQVm0xS1IxWnFUbGROYmxGM1dWUkJlRmRXUm5KYVJtaG9UVlZ3VlZkV1dtRlRNazV6Vkc1V2FWSnRVbkJXYTFwaFYxWmtWMVZyWkZWTlZYQXdWa2QwYzFaWFNrZFRiR2hYWVd0YVRGWXhXbXRqYkZweldrZHdUbFpVVmtsV2JHTXhWakZrU0ZOc2FHeFRSVXBoV1ZSR1lVMHhjRWhsUm5Cc1VteGFlVlF4V21GVWJVcEdZMFJXV0ZZelVsaFpha1poVjBaT2RWUnRjRlJTVlhCb1YxZDBZVk15Vm5OVmJsSnNVak5TV0ZadGN6RldiRnBZVFZWa1ZXSkdjRmRaTUZaaFZqRktSbGRzVWxaV1JYQklWV3BHZDFKc2NFZFZiV3hwWVRCd1lWWXhaREJaVmtwMFZWaG9WbGRIVWxsWmJYTXhZMnhXYzFWdVRsaFdia0pIVjJ0U1UxWXdNVlpqUldoWFRXNVNhRlpxUVhoV01rNUpWMnhhYkdFelFsVlhWRWw0VXpGS2RGTnJaR0ZTTW1odlZGVm9RMDFzV25STldHUlZUV3RzTlZaV2FHOWhiRXAwWVVVNVYySkhVbFJaYWtaVFYwZFNTVlJyT1dsU2JGa3dWbXhqZDA1V1pFaFRiRnBxVTBkNFlWWnJWVEZVUmxwMFpVVjBXRkpzV25sYVZXUkhWakpLU1ZGclZsaFdSVzh3VjFaa1UxZEdVbkpoUjNSVFlYcFdVRlpYTUhkT1ZUQjRWMWhvWVZOSFVsWlVWbHBMWld4c2NWUnRPV2hXYTNCNlZUSjRUMWRzV1hwVmEzaGFUVlp3ZWxsNlJtRmtSa3AwWTBaT2FWWnJjRnBXYWtvd1ZURlZlVkpzV2s1V2JXaHpWVzAxUTFZeFVsZGFSazVxWWtkNFdWcFZWbmRoTURGWVZXNW9WMkpZYUhaV2FrcEhUbXhhY2xac2FHbFNia0p2VjJ0U1IyRXhXWGhXYmxaWFlsVmFWRlJYTlc5VlJtUlhXa1JTV2xZeFdsaFdNV2h6WWtaS05tSkdWbHBoTWsweFZHdGFjMk5zWkhSUFZscFRZVEozTVZac1l6RlNNVnBYVjFod2FGSXdXbWhXYkZwM1ZVWmFkRTFWWkZOaVJrb3dXV3RhVDJGWFJYZGpSWFJYVFZkUmQxbFVRWGhUUmtwellVWmthVkp1UWxaWFZtUXdaREZhVjFkdVRtRlNWR3hRVlcweE5GWXhaSEpXYlhSWVVteHdlbFV5ZUhOWFIwVjRZMFJPV2xadFVrZGFWM2hIWkZkT1IyRkhhRTVoZWxGM1ZtMHdlRTVIVW5SV2JHUldZbXR3YjFWdGRFdFhWbFYzVm10MGJGSnRVbnBXTWpGSFlXc3hjazVXYUZkV00yaDJXVmQ0UzFaV1duSlBWbFpYVm10d01sWkhNVFJYYlZaV1RWWldWbUpYYUZoWlZFWnlaVlphYzFkc1RsWk5WMUpJVmpKd1lWWXlSWHBWYkZaaFZqTlNhRlZyV2xaa01XUnlUMWQwVjAxSVFrbFdWekI0WXpGVmVGZHJaRmhoYkhCWVZtdFdZVmRHYkZWU2JFcHNWbXhhTVZaWGVGTmhWMHBIWTBab1dGWjZSWGRWZWtwUFVqSktTVlZ0ZUZOTlJuQjNWa1phYTAxRk5WZGlTRXBYWVhwc2IxVnRkSGRYVm5CV1ZtNU9WMVl3VmpWV1IzQlRWbXN4Y1ZKc2FGcE5ha1pNVld4YVlXTXhXblJpUjJ4b1RVWnNObFpxU2pCaE1ERklWRmhvVldFeVVsZFpiWGhoVjFac2MxcEVVbXBTYlhoYVdUQmFhMkpIU2tkaVJGWmFUVVpWTVZacVFYaGphelZXWWtaa1UyVnNXa1ZXYkdONFV6RmtTRkpyYUZOaVJscFlWRlJLYjJJeFpGVlRhbEpvVFdzeE5WVnRkR0ZoYkVsM1YyczVWMkZyTlhaV01uaGhVbFpHZEdSSGFFNWhNWEEyVmpKMFYyRXhaRWhUYmtwUFZteGFXRmxyWkZOa2JGWnlWMjVrVjAxWFVqRlhhMXB2VmpKS1IySXpaRmhpUmxweVdYcEtSMVl4WkhWVGJYQlVVMFZLV1ZaWGVHRlpWbFpIVm14V1ZHSkZjSE5XYlhNeFYyeHJkMWRzVGxkTlJFWjZWVEl3TlZkR1dYcGhSbWhYVFdwR1dGWnFTa3RUVmtwelZtMW9UazFGY0RSV2ExcFhZVEExUjFSc1pGaGhNbWhRVm1wQ1lXSXhXbkZSYm1Sc1lrWldOVlJWVWxkWFJrcHpZMFZrVldKR2NGUldNakZHWlVaa2RXTkdXazVTYkZWNFZsUkNZV1F4U1hsVWEyUm9VbXMxV0ZadWNISk5WbHB4VW0xR1dsWXdXbmxVYkZacllWVXdlV1ZHWkZwV1JWcE1WakZhWVdOV1VuSlViRlpPVmpOb1dsZFljRTlpTVZGNVUydGtWRlpGY0ZkVVZ6Vk9UVlpzVlZKc2NHdE5WMUo2V1d0YWExVXlWbk5YYlRsWFZrVnZNRlY2UVRGak1XUjFVbXhTYVZKcmNGbFdiWEJIVXpGa1YxcElTbGhpVlZweVZGWlZNVk5HV1hsT1ZtUm9WbXRzTTFZeWVHdFdWbHAwVlZSQ1lWWldjR2hWYWtaM1UxWndSMVp0YkZkaVNFSkpWbXRTUTJJeVRYaFdhMlJVWVRKU2NWVnNhRk5XTVd4VlUyMDVhMkpIZUhoVmJYTTFWakpLU1ZGcmJGVk5WMUV3Vm1wS1MyTnNUbk5qUm1Sb1lURndWVmRZY0VkVU1sSkhWRzVPYUZJd1drOVVWM2hMWWpGYVdHVkhkR2xOVlhCSVdUQmFiMkZ0Vm5OWGJrWldZa1pLZWxVeWVGcGxWVEZWVVd4V2FHVnJXalpXVnpGM1dWWlplRk5zYUZWWFIyaFlWV3RXZDFaR1dYZFhiRTVxVm0xU2VsWlhlR3RWTVZwWlVXeENWMDFYVVRCWlZFWldaREF4V1ZSdGNGTldNbWgyVjJ4a01GbFhUbk5WYkdoc1VsaFNWRlp0ZUVkT1JtUnlZVWQwYUZKc2NGWlZiVFZ2VmpKS1NHRklTbGROUm5Cb1drVmFWMk14Um5OV2JHUlhZbXRHTmxadE1UQldiVlpIV2taa1dHSnNTbkJWYkZKWFZERldjbFpzWkU5V2JIQldWVzB4TUdFeVJqWlNhMmhhWVdzMWVsWlVTa1psVjFaSFdrWndWMDB4U2sxWFZFWmhWbTFSZUZkc2JHRlNWRlp3VlcxMGQxTXhaRmRoU0dSWFRWWktlVlJXYUU5Vk1rWnpZMFpzVjJFeFZYaFdNRnB6VjBkTmVtRkhjRmRpU0VJMFZtcEtORll4V1hkTlNHUlVZa1pLV1ZsVVJuZGhSbkJJVFZaa1YyRjZiRmhXYlhoVFlVZFdjbGR1WkZoV2JFcEVXWHBCZDJWR1pISlhiRnBvVFRGS1YxWkdaRFJUTURGSFZsaHNUMVp0VWxoWmJGWjNWMVpzVmxwRlpGZFdiSEJIVmpKME5GZHRWbkpYYkZKV1lXdGFlbFJ0ZUV0a1IxSklZa1prVjFKcldUQldiWFJUVVRKRmVWSllhRmRpUjFKVVdWZDRkMk5HVm5WalNFNVhUVlphZUZaSGRFdFViRXAwWlVab1dHRXhWVEZaVjNoaFZsWmFjbGRzY0ZkV2JrRjZWMVphYTFKdFZsaFZhMnhwVW0xU2IxUldhRU5OYkZwMFkwVjBWVTFWTlVoV2JUVkxZVVpLY2xOc1VsVldNMmhNV2tSR1lWSXhjRVZSYlhST1VrWmFXVmRYZEdGaE1XeFhVMWh3Vm1KVWJGZFpiRkpYVWtaVmVGZHNTbXROYTFwSVYydGFZVll5UlhoaE0yeFlWak5TZGxWVVJtdGtSa3AxVTIxd1UySkZjRmRYVjNSaFpERktSMkV6YUdGU2EzQnpXV3RrVTAxR2JGWlhhemxwVWpCV05GWXhhSGRXTURGWVZWaGtWMVl6VGpSVmFrWkhZekZPYzFKc1pGTlNWVlV4\n+Direitos e deveres do utente\n+Os direitos e deveres dos utentes do SNS estão consagrados, nomeadamente, na\n+Lei n.º 15/2014, de 21 de março\n+, alterada pelo\n+Decreto-Lei n.º 44/2017, de 20 de abril\n+, na Portaria n.º 87/2015, de 23 de março, na\n+Portaria 153/2017, de 4 de maio\n+e no Despacho n.º 5344-A/2016, de 14 de abril, publicado no Diário da República n.º 76/2016, 1.º suplemento, Série II de 19 de abril.\n+A informação constante do presente documento não tem conteúdo legal vinculativo nem dispensa a leitura dos diplomas aplicáveis.\n+Quais são os direitos do utente nos serviços de saúde?\n+Direito de escolha\n+o utente tem direito à escolha dos serviços e prestadores de cuidados de saúde, na medida dos recursos existentes e das respetivas regras de organização\n+Direito a consentimento e recusa\n+o consentimento ou a recusa da prestação dos cuidados de saúde devem ser declarados de forma livre e esclarecida, salvo disposição especial da lei\n+o utente pode, em qualquer momento da prestação dos cuidados de saúde, revogar o consentimento\n+Direito à adequação da prestação dos cuidados de saúde\n+o utente tem direito a receber, com prontidão ou num período de tempo considerado clinicamente aceitável, consoante os casos, os cuidados de saúde de que necessita\n+o utente tem direito à prestação dos cuidados de saúde mais adequados e tecnicamente mais corretos\n+os cuidados de saúde devem ser prestados humanamente e com respeito pelo utente\n+Direito ao atendimento\n+em relação a utentes com um quadro clínico de gravidade e complexidade idênticas, deve ser dada prioridade de atendimento às pessoas com deficiência ou incapacidade igual ou superior a 60 %, exceto nas situações de atendimento presencial ao público realizado através de marcação prévia\n+Direito aos dados pessoais e proteção da vida privada\n+o utente é titular dos direitos à proteção de dados pessoais e à reserva da vida p"
     },
     "src_f85f411871fc": {
       "url": "https://www.sns24.gov.pt/pt/servico/servico-telefonico-de-callback",
       "domain": "www.sns24.gov.pt",
-      "state": "healthy",
-      "checked_at": "2026-12-14T14:38:13Z",
-      "changed_at": null,
+      "state": "changed_pending_review",
+      "checked_at": "2026-12-15T12:33:34Z",
+      "changed_at": "2026-12-15T12:33:34Z",
       "pages": [
         "en/saude-completa.html",
         "saude-completa.html"
       ],
       "required": false,
-      "fetch_method": "browser"
+      "fetch_method": "requests",
+      "candidate_sha256": "70062185322c5b41c0d5c58a09396db74837eb415bb7357b5412829601c2386d",
+      "diff_excerpt": "-Vm0weE5GWXhXWGxTV0d4VVYwZFNUMVpzWkc5V1ZteHlXa2M1YW1KSVFsaFpWVnBQVm0xS1IxWnFUbGROYmxGM1dWUkJlRmRXUm5KYVJtaG9UVlZ3VlZkV1dtRlRNazV6Vkc1V2FWSnRVbkJXYTFwaFYxWmtWMVZyWkZWTlZYQXdWa2QwYzFaWFNrZFRiR2hYWVd0YVRGWXhXbXRqYkZweldrZHdUbFpVVmtsV2JHTXhWakZrU0ZOc2FHeFRSVXBoV1ZSR1lVMHhjRWhsUm5Cc1VteGFlVlF4V21GVWJVcEdZMFJXV0ZZelVsaFpha1poVjBaT2RWUnRjRlJTVlhCb1YxZDBZVk15Vm5OVmJsSnNVak5TV0ZadGN6RldiRnBZVFZWa1ZXSkdjRmRaTUZaaFZqRktSbGRzVWxaV1JYQklWV3BHZDFKc2NFZFZiV3hwWVRCd1lWWXhaREJaVmtwMFZWaG9WbGRIVWxsWmJYTXhZMnhXYzFWdVRsaFdia0pIVjJ0U1UxWXdNVlpqUldoWFRXNVNhRlpxUVhoV01rNUpWMnhhYkdFelFsVlhWRWw0VXpGS2RGTnJaR0ZTTW1odlZGVm9RMDFzV25STldHUlZUV3RzTlZaV2FHOWhiRXAwWVVVNVYySkhVbFJaYWtaVFYwZFNTVlJyT1dsU2JGa3dWbXhqZDA1V1pFaFRiRnBxVTBkNFlWWnJWVEZVUmxwMFpVVjBXRkpzV25sYVZXUkhWakpLU1ZGclZsaFdSVzh3VjFaa1UxZEdVbkpoUjNSVFlYcFdVRlpYTUhkT1ZUQjRWMWhvWVZOSFVsWlVWbHBMWld4c2NWUnRPV2hXYTNCNlZUSjRUMWRzV1hwVmEzaGFUVlp3ZWxsNlJtRmtSa3AwWTBaT2FWWnJjRnBXYWtvd1ZURlZlVkpzV2s1V2JXaHpWVzAxUTFZeFVsZGFSazVxWWtkNFdWcFZWbmRoTURGWVZXNW9WMkpZYUhaV2FrcEhUbXhhY2xac2FHbFNia0p2VjJ0U1IyRXhXWGhXYmxaWFlsVmFWRlJYTlc5VlJtUlhXa1JTV2xZeFdsaFdNV2h6WWtaS05tSkdWbHBoTWsweFZHdGFjMk5zWkhSUFZscFRZVEozTVZac1l6RlNNVnBYVjFod2FGSXdXbWhXYkZwM1ZVWmFkRTFWWkZOaVJrb3dXV3RhVDJGWFJYZGpSWFJYVFZkUmQxbFVRWGhUUmtwellVWmthVkp1UWxaWFZtUXdaREZhVjFkdVRtRlNWR3hRVlcweE5GWXhaSEpXYlhSWVVteHdlbFV5ZUhOWFIwVjRZMFJPV2xadFVrZGFWM2hIWkZkT1IyRkhhRTVoZWxGM1ZtMHdlRTVIVW5SV2JHUldZbXR3YjFWdGRFdFhWbFYzVm10MGJGSnRVbnBXTWpGSFlXc3hjazVXYUZkV00yaDJXVmQ0UzFaV1duSlBWbFpYVm10d01sWkhNVFJYYlZaV1RWWldWbUpYYUZoWlZFWnlaVlphYzFkc1RsWk5WMUpJVmpKd1lWWXlSWHBWYkZaaFZqTlNhRlZyV2xaa01XUnlUMWQwVjAxSVFrbFdWekI0WXpGVmVGZHJaRmhoYkhCWVZtdFdZVmRHYkZWU2JFcHNWbXhhTVZaWGVGTmhWMHBIWTBab1dGWjZSWGRWZWtwUFVqSktTVlZ0ZUZOTlJuQjNWa1phYTAxRk5WZGlTRXBYWVhwc2IxVnRkSGRYVm5CV1ZtNU9WMVl3VmpWV1IzQlRWbXN4Y1ZKc2FGcE5ha1pNVld4YVlXTXhXblJpUjJ4b1RVWnNObFpxU2pCaE1ERklWRmhvVldFeVVsZFpiWGhoVjFac2MxcEVVbXBTYlhoYVdUQmFhMkpIU2tkaVJGWmFUVVpWTVZacVFYaGphelZXWWtaa1UyVnNXa1ZXYkdONFV6RmtTRkpyYUZOaVJscFlWRlJLYjJJeFpGVlRhbEpvVFdzeE5WVnRkR0ZoYkVsM1YyczVWMkZyTlhaV01uaGhVbFpHZEdSSGFFNWhNWEEyVmpKMFYyRXhaRWhUYmtwUFZteGFXRmxyWkZOa2JGWnlWMjVrVjAxWFVqRlhhMXB2VmpKS1IySXpaRmhpUmxweVdYcEtSMVl4WkhWVGJYQlVVMFZLV1ZaWGVHRlpWbFpIVm14V1ZHSkZjSE5XYlhNeFYyeHJkMWRzVGxkTlJFWjZWVEl3TlZkR1dYcGhSbWhYVFdwR1dGWnFTa3RUVmtwelZtMW9UazFGY0RSV2ExcFhZVEExUjFSc1pGaGhNbWhRVm1wQ1lXSXhXbkZSYm1Sc1lrWldOVlJWVWxkWFJrcHpZMFZrVldKR2NGUldNakZHWlVaa2RXTkdXazVTYkZWNFZsUkNZV1F4U1hsVWEyUm9VbXMxV0ZadWNISk5WbHB4VW0xR1dsWXdXbmxVYkZacllWVXdlV1ZHWkZwV1JWcE1WakZhWVdOV1VuSlViRlpPVmpOb1dsZFljRTlpTVZGNVUydGtWRlpGY0ZkVVZ6Vk9UVlpzVlZKc2NHdE5WMUo2V1d0YWExVXlWbk5YYlRsWFZrVnZNRlY2UVRGak1XUjFVbXhTYVZKcmNGbFdiWEJIVXpGa1YxcElTbGhpVlZweVZGWlZNVk5HV1hsT1ZtUm9WbXRzTTFZeWVHdFdWbHAwVlZSQ1lWWldjR2hWYWtaM1UxWndSMVp0YkZkaVNFSkpWbXRTUTJJeVRYaFdhMlJVWVRKU2NWVnNhRk5XTVd4VlUyMDVhMkpIZUhoVmJYTTFWakpLU1ZGcmJGVk5WMUV3Vm1wS1MyTnNUbk5qUm1Sb1lURndWVmRZY0VkVU1sSkhWRzVPYUZJd1drOVVWM2hMWWpGYVdHVkhkR2xOVlhCSVdUQmFiMkZ0Vm5OWGJrWldZa1pLZWxVeWVGcGxWVEZWVVd4V2FHVnJXalpXVnpGM1dWWlplRk5zYUZWWFIyaFlWV3RXZDFaR1dYZFhiRTVxVm0xU2VsWlhlR3RWTVZwWlVXeENWMDFYVVRCWlZFWldaREF4V1ZSdGNGTldNbWgyVjJ4a01GbFhUbk5WYkdoc1VsaFNWRlp0ZUVkT1JtUnlZVWQwYUZKc2NGWlZiVFZ2VmpKS1NHRklTbGROUm5Cb1drVmFWMk14Um5OV2JHUlhZbXRHTmxadE1UQldiVlpIV2taa1dHSnNTbkJWYkZKWFZERldjbFpzWkU5V2JIQldWVzB4TUdFeVJqWlNhMmhhWVdzMWVsWlVTa1psVjFaSFdrWndWMDB4U2sxWFZFWmhWbTFSZUZkc2JHRlNWRlp3VlcxMGQxTXhaRmRoU0dSWFRWWktlVlJXYUU5Vk1rWnpZMFpzVjJFeFZYaFdNRnB6VjBkTmVtRkhjRmRpU0VJMFZtcEtORll4V1hkTlNHUlVZa1pLV1ZsVVJuZGhSbkJJVFZaa1YyRjZiRmhXYlhoVFlVZFdjbGR1WkZoV2JFcEVXWHBCZDJWR1pISlhiRnBvVFRGS1YxWkdaRFJUTURGSFZsaHNUMVp0VWxoWmJGWjNWMVpzVmxwRlpGZFdiSEJIVmpKME5GZHRWbkpYYkZKV1lXdGFlbFJ0ZUV0a1IxSklZa1prVjFKcldUQldiWFJUVVRKRmVWSllhRmRpUjFKVVdWZDRkMk5HVm5WalNFNVhUVlphZUZaSGRFdFViRXAwWlVab1dHRXhWVEZaVjNoaFZsWmFjbGRzY0ZkV2JrRjZWMVphYTFKdFZsaFZhMnhwVW0xU2IxUldhRU5OYkZwMFkwVjBWVTFWTlVoV2JUVkxZVVpLY2xOc1VsVldNMmhNV2tSR1lWSXhjRVZSYlhST1VrWmFXVmRYZEdGaE1XeFhVMWh3Vm1KVWJGZFpiRkpYVWtaVmVGZHNTbXROYTFwSVYydGFZVll5UlhoaE0yeFlWak5TZGxWVVJtdGtSa3AxVTIxd1UySkZjRmRYVjNSaFpERktSMkV6YUdGU2EzQnpXV3RrVTAxR2JGWlhhemxwVWpCV05GWXhhSGRXTURGWVZWaGtWMVl6VGpSVmFrWkhZekZPYzFKc1pGTlNWVlV4\n+Serviço telefónico de callback\n+O que é o serviço telefónico de\n+callback\n+do SNS 24?\n+callback\n+é um serviço que permite ao utente receber uma chamada de volta do SNS 24 quando a linha está muito ocupada\n+. Em vez de ficar em espera, o utente agenda uma chamada automática para um horário próximo.\n+Como funciona este serviço?\n+Quando contacta a Linha telefónica do SNS 24 –\n+808242424\n+– e o tempo de espera é superior ao habitual,\n+é-lhe oferecido o serviço de\n+callback\n+Ou seja, o sistema de atendimento automático (IVR –\n+Interactive Voice Response\n+) pergunta-lhe se gostaria de receber uma chamada mais tarde, sem precisar de aguardar em linha.\n+Ao aceitar,\n+receberá uma SMS\n+com:\n+estimativa de tempo em que será contactado. Por exemplo, “nos próximos 20 minutos”\n+o número a partir do qual será contactado\n+Vou perder o meu lugar ao aceitar o serviço de\n+callback\n+Não\n+. Ao aceitar o\n+callback\n+, o seu pedido fica registado e será contactado sem necessidade de voltar a ligar.\n+Devo desligar a chamada depois de aceitar o\n+callback\n+Sim\n+. Após confirmar que quer receber o\n+callback\n+, a chamada atual termina automaticamente e não é necessário aguardar.\n+Posso cancelar ou desistir do\n+callback\n+Sim\n+. Pode cancelar ao não confirmar quando o sistema ligar ou ao optar pela triagem digital antes da hora marcada. Por outro lado, se contactar a Linha SNS 24 através do\n+808242424\n+antes de receber a chamada de retorno, o serviço de\n+callback\n+fica sem efeito e não lhe ligará de volta.\n+Através de que número serei contactado?\n+A chamada poderá ser feita a partir de um número do SNS 24 diferente do habitual. A SMS que recebe, após aceitar o serviço de\n+callback\n+, informará o número pelo qual vai ser contactado.\n+Quando receber a chamada, o que acontece?\n+Quando o sistema ligar, será perguntado se quer continuar com o atendimento. Se confirmar, o serviço coloca algumas perguntas "
     },
     "src_5d4da7730964": {
       "url": "https://www2.gov.pt/pt-PT/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios",
@@ -1852,7 +1869,7 @@
       "url": "https://www.gov.pt/guias/qualificacoes-profissionais",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:50Z",
+      "checked_at": "2026-12-15T12:33:08Z",
       "changed_at": null,
       "pages": [
         "en/qualificacoes.html",
@@ -1865,7 +1882,7 @@
       "url": "https://www.gov.pt/servicos/fazer-uma-queixa-a-autoridade-para-as-condicoes-do-trabalho-act-",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:54Z",
+      "checked_at": "2026-12-15T12:33:15Z",
       "changed_at": "2026-12-13T22:07:56Z",
       "pages": [
         "discriminacao-apoio.html",
@@ -1884,7 +1901,7 @@
       "url": "https://www.gov.pt/servicos/pedir-informacoes-a-autoridade-para-as-condicoes-do-trabalho-act-",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:57Z",
+      "checked_at": "2026-12-15T12:33:17Z",
       "changed_at": "2026-12-13T22:07:58Z",
       "pages": [
         "en/trabalho-direitos.html",
@@ -1899,7 +1916,7 @@
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:01Z",
+      "checked_at": "2026-12-15T12:33:19Z",
       "changed_at": "2026-12-13T22:08:02Z",
       "pages": [
         "en/fora-de-portugal.html",
@@ -1916,7 +1933,7 @@
       "url": "https://www.gov.pt/servicos/requerer-o-abono-de-familia-para-criancas-e-jovens",
       "domain": "www.gov.pt",
       "state": "source_removed",
-      "checked_at": "2026-12-14T14:38:05Z",
+      "checked_at": "2026-12-15T12:33:23Z",
       "changed_at": "2026-11-18T01:02:03Z",
       "pages": [
         "apoios-sociais.html",
@@ -1929,7 +1946,7 @@
       "url": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:05Z",
+      "checked_at": "2026-12-15T12:33:23Z",
       "changed_at": "2026-11-18T01:02:04Z",
       "pages": [
         "carta-conducao.html",
@@ -1937,8 +1954,8 @@
       ],
       "required": true,
       "fetch_method": "requests",
-      "candidate_sha256": "fa9e80cc19eb79dc7c7e88867e0445baa3d0538cad6ead20d6128652f73e783e",
-      "diff_excerpt": "-06.03.2026\n+19.10.2026\n+Substituir a carta de condução\n-Substituir a carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
+      "candidate_sha256": "2b94f7e4e9bc23185d13f3cd72a29c57fe5823547d9478973ea4a26fb34f1ebb",
+      "diff_excerpt": "-06.03.2026\n+19.10.2026\n+Substituir a carta de condução\n+Renovar a carta de condução\n-Substituir a carta de condução\n-Renovar a carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
     },
     "src_d1df42ba74b1": {
       "url": "https://aima.gov.pt/pt/perguntas-frequentes-faq-s",
@@ -1957,7 +1974,7 @@
       "url": "https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:25Z",
+      "checked_at": "2026-12-15T12:08:35Z",
       "changed_at": null,
       "pages": [
         "en/reagrupamento-familiar.html",
@@ -1971,7 +1988,7 @@
       "url": "https://aima.gov.pt/pt/viver/perguntas-frequentes-portal-de-servicos",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:33Z",
+      "checked_at": "2026-12-15T12:09:53Z",
       "changed_at": null,
       "pages": [
         "en/reagrupamento-familiar.html",
@@ -1984,7 +2001,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:50Z",
+      "checked_at": "2026-12-15T12:09:06Z",
       "changed_at": null,
       "pages": [
         "trabalho.html"
@@ -1996,7 +2013,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-48303975",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "nacionalidade.html"
@@ -2010,21 +2027,21 @@
       "url": "https://aima.gov.pt/pt/noticias/veja-conhecer-as-regras-para-renovacao-do-titulo-de-residencia-cplp",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:13:18Z",
+      "checked_at": "2026-12-15T12:08:28Z",
       "changed_at": "2026-12-03T17:20:01Z",
       "pages": [
         "cplp.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "8caa5c86a1ef00e30c07825de8bda8c5435243015ef60bcf0aaba384f78403be",
-      "diff_excerpt": "-Página não encontrada\n+Renovação e Substituição do Título de Residência CPLP\n+A Estrutura de Missão para a Recuperação dos Processos Pendentes na AIMA (EMAIMA) começou a notificar os titulares de Autorização de Residência da CPLP esta sexta-feira, dia 14 de fevereiro.\n+A notificação com instruções vai ser enviada, por-email, a todos os utentes que têm um Certificado de Concessão de Autorização de Residência para Cidadãos da Comunidade dos Países de Língua Portuguesa (AR CPLP), emitido ao abrigo da Portaria n.º 97/2023, de 28 de fevereiro, tendo em vista a sua renovação e substituição pelo modelo uniforme de título de residência, previstas na Portaria n.º 36-B/2025/1, de 13 de fevereiro.\n+Quando receberem a notificação, os titulares de Autorização de Residência CPLP devem aceder à plataforma services.aima.gov.pt e revalidar as suas credenciais de acesso, na opção “Renovar AR CPLP”.\n+Depois de atualizarem o registo, os requerentes devem pedir, na mesma plataforma, a geração de um Documento Único de Cobrança (DUC), para pagamento das taxas, que devem ser pagas nos 10 dias úteis seguintes.\n+Após a validação da conta e a confirmação do pagamento, os requerentes receberão, nos dias seguintes, igualmente por e-mail, uma proposta de agendamento para atendimento e recolha de dados biométricos num dos locais da EMAIMA.\n+Os requerentes receberão, também, outras comunicações, com informações necessárias a simplificar o seu processo e a agilizar o atendimento.\n+Para mais informações, consulte as FAQ's \"Renovação de Título de Residência CPLP\".\n+Published on 14.02.2025 by AIMA\n+Notícias\n+Ver tudo\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n+Ler mais\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n+Ler mais\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026\n+Ler mais"
+      "candidate_sha256": "a8db76522e2ed9362518b544e39d15fd0973de8f715e84a11b008d3b6006e760",
+      "diff_excerpt": "-Página não encontrada\n+Renovação e Substituição do Título de Residência CPLP\n+A Estrutura de Missão para a Recuperação dos Processos Pendentes na AIMA (EMAIMA) começou a notificar os titulares de Autorização de Residência da CPLP esta sexta-feira, dia 14 de fevereiro.\n+A notificação com instruções vai ser enviada, por-email, a todos os utentes que têm um Certificado de Concessão de Autorização de Residência para Cidadãos da Comunidade dos Países de Língua Portuguesa (AR CPLP), emitido ao abrigo da Portaria n.º 97/2023, de 28 de fevereiro, tendo em vista a sua renovação e substituição pelo modelo uniforme de título de residência, previstas na Portaria n.º 36-B/2025/1, de 13 de fevereiro.\n+Quando receberem a notificação, os titulares de Autorização de Residência CPLP devem aceder à plataforma services.aima.gov.pt e revalidar as suas credenciais de acesso, na opção “Renovar AR CPLP”.\n+Depois de atualizarem o registo, os requerentes devem pedir, na mesma plataforma, a geração de um Documento Único de Cobrança (DUC), para pagamento das taxas, que devem ser pagas nos 10 dias úteis seguintes.\n+Após a validação da conta e a confirmação do pagamento, os requerentes receberão, nos dias seguintes, igualmente por e-mail, uma proposta de agendamento para atendimento e recolha de dados biométricos num dos locais da EMAIMA.\n+Os requerentes receberão, também, outras comunicações, com informações necessárias a simplificar o seu processo e a agilizar o atendimento.\n+Para mais informações, consulte as FAQ's \"Renovação de Título de Residência CPLP\".\n+Published on 14.02.2025 by AIMA\n+Notícias\n+Ver tudo\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n+Ler mais\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n+Ler mais\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n+Ler mais"
     },
     "src_e17cf1ff2121": {
       "url": "https://aima.gov.pt/pt/trabalhar/protocolo-de-cooperacao-para-a-migracao-laboral-regulada",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:01Z",
+      "checked_at": "2026-12-15T12:09:17Z",
       "changed_at": null,
       "pages": [
         "trabalho.html"
@@ -2036,7 +2053,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-1112898475",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
@@ -2050,7 +2067,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-122540646",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
@@ -2064,7 +2081,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "mudanca-saida.html",
@@ -2079,7 +2096,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445-946245941",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "reagrupamento-familiar.html"
@@ -2093,42 +2110,42 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Arrendamento/Contrato%20urbano/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:28Z",
+      "checked_at": "2026-12-15T12:10:46Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
       ],
       "required": false,
-      "failure_count": 239,
+      "failure_count": 240,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_7273b7756241": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:30Z",
+      "checked_at": "2026-12-15T12:10:48Z",
       "changed_at": null,
       "pages": [
         "impostos.html",
         "independente-empreendedor.html"
       ],
       "required": false,
-      "failure_count": 239,
+      "failure_count": 240,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_5d9fd6dbb527": {
       "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
       "domain": "justica.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:40:45Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "habitacao.html",
         "seguranca.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Pedir-informacao-predial-simplificada (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd193a0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada']' timed out after 70 seconds",
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Pedir-informacao-predial-simplificada (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefd8e0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada']' timed out after 70 seconds",
       "candidate_sha256": null,
       "diff_excerpt": null,
       "fetch_method": "verified-official-predial-seed",
@@ -2138,20 +2155,20 @@
       "url": "https://services.aima.gov.pt/CPLP",
       "domain": "services.aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:37:21Z",
+      "checked_at": "2026-12-15T12:32:38Z",
       "changed_at": null,
       "pages": [
         "cplp.html"
       ],
       "required": false,
-      "failure_count": 239,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7b0760125910>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 240,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7762dd7c7ad0>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_bcb6fdeda2b8": {
       "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:49Z",
+      "checked_at": "2026-12-15T12:33:07Z",
       "changed_at": "2026-11-18T01:01:52Z",
       "pages": [
         "saude-completa.html"
@@ -2165,7 +2182,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:51Z",
+      "checked_at": "2026-12-15T12:33:09Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2177,7 +2194,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes/obrigacoes-fiscais-e-pagamentos-impostos-e-contribuicoes",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:52Z",
+      "checked_at": "2026-12-15T12:33:09Z",
       "changed_at": null,
       "pages": [
         "impostos.html",
@@ -2190,7 +2207,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes/trabalhador-independente",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:52Z",
+      "checked_at": "2026-12-15T12:33:10Z",
       "changed_at": null,
       "pages": [
         "independente-empreendedor.html"
@@ -2202,7 +2219,7 @@
       "url": "https://www.gov.pt/noticias/contratos-de-trabalho-para-pessoas-estrangeiras",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:52Z",
+      "checked_at": "2026-12-15T12:33:10Z",
       "changed_at": "2026-10-20T14:23:50Z",
       "pages": [
         "trabalho-direitos.html",
@@ -2210,14 +2227,14 @@
       ],
       "required": true,
       "fetch_method": "requests",
-      "candidate_sha256": "0a9254997fff0010bb73f81f5ec0b26dadeb164638daaaf1abdc2fc8e88cad0b",
-      "diff_excerpt": "-07 outubro 2026\n-A Loja de Cidadão da Maia já abriu\n+10 dezembro 2026\n+Abriu em Vieira do Minho a nova Loja de Cidadão\n-24 setembro 2026\n-Tentativa de fraude por SMS em nome da Autoridade Tributária e da Chave Móvel Digital (CMD)\n+10 dezembro 2026\n+Segurança Social tem nova Carteira de Documentos\n-17 setembro 2026\n-Atestado Médico de Incapacidade Multiuso na app gov.pt\n+30 novembro 2026\n+Títulos profissionais do desporto já estão disponíveis na app gov.pt"
+      "candidate_sha256": "dd85c84d4b943b027aec846b8d1aa9609eb0e4f3003a70269df1dc6acd47cf62",
+      "diff_excerpt": "-07 outubro 2026\n-A Loja de Cidadão da Maia já abriu\n+15 dezembro 2026\n+Cartão da Ordem dos Engenheiros Técnicos já está na app gov.pt\n-24 setembro 2026\n-Tentativa de fraude por SMS em nome da Autoridade Tributária e da Chave Móvel Digital (CMD)\n+10 dezembro 2026\n+Abriu em Vieira do Minho a nova Loja de Cidadão\n-17 setembro 2026\n-Atestado Médico de Incapacidade Multiuso na app gov.pt\n+10 dezembro 2026\n+Segurança Social tem nova Carteira de Documentos"
     },
     "src_ad5fd491e054": {
       "url": "https://www.gov.pt/servicos/abrir-atividade-nas-financas",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:54Z",
+      "checked_at": "2026-12-15T12:33:12Z",
       "changed_at": "2026-12-13T22:07:55Z",
       "pages": [
         "independente-empreendedor.html"
@@ -2231,7 +2248,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/17-2026-1123539997",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "nacionalidade.html"
@@ -2245,7 +2262,7 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00054.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:29Z",
+      "checked_at": "2026-12-15T12:10:47Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2257,7 +2274,7 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00307.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:30Z",
+      "checked_at": "2026-12-15T12:10:48Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2269,7 +2286,7 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00505.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:30Z",
+      "checked_at": "2026-12-15T12:10:48Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2281,20 +2298,20 @@
       "url": "https://www.dges.gov.pt/pt/faq/faqs-reconhecimento-de-graus-e-diplomas",
       "domain": "www.dges.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:37:38Z",
+      "checked_at": "2026-12-15T12:32:55Z",
       "changed_at": null,
       "pages": [
         "qualificacoes.html"
       ],
       "required": false,
-      "failure_count": 6,
+      "failure_count": 7,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/faq/faqs-reconhecimento-de-graus-e-diplomas (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     "src_06fc81b77210": {
       "url": "https://www.gov.pt/guias/ter-uma-crianca/licenca-parental",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:51Z",
+      "checked_at": "2026-12-15T12:33:09Z",
       "changed_at": null,
       "pages": [
         "apoios-sociais.html"
@@ -2306,7 +2323,7 @@
       "url": "https://www.gov.pt/servicos/obter-informacoes-sobre-o-subsidio-de-doenca",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:56Z",
+      "checked_at": "2026-12-15T12:33:16Z",
       "changed_at": "2026-12-13T22:07:57Z",
       "pages": [
         "apoios-sociais.html"
@@ -2320,7 +2337,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-rendimento-social-de-insercao",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:58Z",
+      "checked_at": "2026-12-15T12:33:18Z",
       "changed_at": "2026-12-13T22:07:59Z",
       "pages": [
         "apoios-sociais.html"
@@ -2334,7 +2351,7 @@
       "url": "https://www.gov.pt/servicos/requerer-o-subsidio-de-desemprego",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:05Z",
+      "checked_at": "2026-12-15T12:33:23Z",
       "changed_at": "2026-12-13T22:08:06Z",
       "pages": [
         "apoios-sociais.html"
@@ -2348,20 +2365,20 @@
       "url": "https://www.imt-ip.pt/condutores/reconhecimento/troca-de-titulo-de-conducao-estrangeiro/cartas-de-conducao-emitidas-pelos-paises-da-ocde-e-cplp",
       "domain": "www.imt-ip.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:38:06Z",
+      "checked_at": "2026-12-15T12:33:23Z",
       "changed_at": null,
       "pages": [
         "carta-conducao.html"
       ],
       "required": false,
-      "failure_count": 238,
+      "failure_count": 239,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_7d91211809f3": {
       "url": "https://clientebancario.bportugal.pt/pt-pt/encargos",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:43Z",
+      "checked_at": "2026-12-15T12:10:04Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html"
@@ -2374,7 +2391,7 @@
       "url": "https://clientebancario.bportugal.pt/pt-pt/encerramento-de-conta",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:46Z",
+      "checked_at": "2026-12-15T12:10:07Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html"
@@ -2387,7 +2404,7 @@
       "url": "https://clientebancario.bportugal.pt/pt-pt/mudanca-de-conta",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:49Z",
+      "checked_at": "2026-12-15T12:10:10Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html"
@@ -2400,7 +2417,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445-222587916",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "mudanca-saida.html"
@@ -2414,7 +2431,7 @@
       "url": "https://aima.gov.pt/",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:11:22Z",
+      "checked_at": "2026-12-15T12:06:09Z",
       "changed_at": "2026-12-03T17:18:02Z",
       "pages": [
         "en/transportes.html",
@@ -2422,14 +2439,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "6c2d7aa8b9c9f3702de4e4b4d3ca4c9e3e1f194f6d47090d1cfb049b917cfaab",
-      "diff_excerpt": "+CLAIM\n+Atendimento, informação e apoio | Face-to-face services, information and support\n+Moradas e e-mails | Addresses and e-mails\n+Reagrupamento familiar Family Reunification\n+Pedidos de agendamento no Formulário de Contacto | Appointment requests via Contact Form\n+Aceda aqui | Click Here\n-Reagrupamento familiar Family Reunification\n-Crianças e jovens com menos de 18 anos | Children and young people under 18\n-Aceda aqui | Click Here\n-Coimbra acolhe o 5.º Encontro Regional AIMA em Rede e reforça cooperação territorial para a integração\n-06.11.2026\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-Formulário de Contacto: Autorização de Residência Permanente\n-05.11.2026\n-Nova opção disponível\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n-4.º Encontro Regional AIMA em Rede reforça cooperação para a integração na Região Centro\n-07.10.2026\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026"
+      "candidate_sha256": "6b3be20a74184217fada34a11d8c098a69b25474bb7b3615b9bab6a176701fce",
+      "diff_excerpt": "+CLAIM\n+Atendimento, informação e apoio | Face-to-face services, information and support\n+Moradas e e-mails | Addresses and e-mails\n+Reagrupamento familiar Family Reunification\n+Pedidos de agendamento no Formulário de Contacto | Appointment requests via Contact Form\n+Aceda aqui | Click Here\n-Reagrupamento familiar Family Reunification\n-Crianças e jovens com menos de 18 anos | Children and young people under 18\n-Aceda aqui | Click Here\n-Coimbra acolhe o 5.º Encontro Regional AIMA em Rede e reforça cooperação territorial para a integração\n-06.11.2026\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n-Formulário de Contacto: Autorização de Residência Permanente\n-05.11.2026\n-Nova opção disponível\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n-4.º Encontro Regional AIMA em Rede reforça cooperação para a integração na Região Centro\n-07.10.2026\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026"
     },
     "src_79e0a2f33906": {
       "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2026-1164281329",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "en/transportes.html",
@@ -2444,7 +2461,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2006-108134506",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "en/transportes.html",
@@ -2459,21 +2476,21 @@
       "url": "https://justica.gov.pt/",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:16:56Z",
+      "checked_at": "2026-12-15T12:12:14Z",
       "changed_at": null,
       "pages": [
         "en/transportes.html",
         "transportes.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b075fd1ae70>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddeff2f0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/']' timed out after 70 seconds"
     },
     "src_26f04e98a644": {
       "url": "https://www.erse.pt/consumidores-de-energia/eletricidade/contratarmudar-de-comercializador",
       "domain": "www.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:47Z",
+      "checked_at": "2026-12-15T12:33:05Z",
       "changed_at": null,
       "pages": [
         "servicos-casa.html"
@@ -2485,7 +2502,7 @@
       "url": "https://www.erse.pt/consumidores-de-energia/eletricidade/o-que-esta-incluido-no-preco",
       "domain": "www.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:47Z",
+      "checked_at": "2026-12-15T12:33:05Z",
       "changed_at": null,
       "pages": [
         "servicos-casa.html"
@@ -2497,7 +2514,7 @@
       "url": "https://www.gov.pt/",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:48Z",
+      "checked_at": "2026-12-15T12:33:06Z",
       "changed_at": "2026-11-28T23:45:04Z",
       "pages": [
         "en/transportes.html",
@@ -2505,14 +2522,14 @@
       ],
       "required": true,
       "fetch_method": "requests",
-      "candidate_sha256": "118a7ffe238e96b20d5264cb6ec13269f3aaaf866e2a7af613c885519fea5d35",
-      "diff_excerpt": "-Situação de calamidade\n+Calamidades e situações de emergência\n-Saber mais\n+Ir para a Loja de Cidadão Virtual\n-Ir para notícia\n+Ir para página\n-248\n+250\n-106\n+105\n-327\n+334\n-169\n+172\n-1213\n+1212\n-149\n+158\n-123\n+122\n-446\n+451\n-140\n+135\n-Campanha Cidadão Digital promove os serviços públicos digitais\n-Com o mote “O próximo passo é clicar”, esta iniciativa está a ser divulgada na televisão, nos meios digitais, nas redes sociais e em mais de 1.000 Lojas e Espaços Cidadão.\n+ARTE renova espaços de atendimento e pretende abrir mais Lojas de Cidadão em 2026\n+Mais Lojas de Cidadão e Espaços Cidadão, para tratar dos serviços públicos com apoio presencial.\n-Nova Loja de Cidadão de Ferreira do Zêzere já está aberta\n+Novo programa de formação em IA para a Administração Pública\n-A Loja de Cidadão da Maia já abriu\n+AIMA reorganiza o formulário de contacto para simplificar pedidos\n-ARTE renova espaços de atendimento e pretende abrir mais Lojas de Cidadão em 2026\n+Nova Loja de Cidadão reúne vários serviços públicos em Vila Nova de Paiva\n-Atestado Médico de Incapacidade Multiuso na app gov.pt\n+Títulos profissionais do desporto já estão disponíveis na app gov.pt\n-2505\n+2502\n-235\n+236\n-618\n+620\n-574\n+583\n-3787\n+3825"
+      "candidate_sha256": "e0c80eeeeff8334deb3a91bf8992c2648403a71410695a3859254a1980a36fc5",
+      "diff_excerpt": "-Situação de calamidade\n+Calamidades e situações de emergência\n-Saber mais\n+Ir para a Loja de Cidadão Virtual\n-Ir para notícia\n+Ir para página\n-248\n+250\n-106\n+105\n-327\n+335\n-169\n+172\n-1213\n+1212\n-149\n+160\n-123\n+121\n-446\n+453\n-140\n+135\n-Campanha Cidadão Digital promove os serviços públicos digitais\n-Com o mote “O próximo passo é clicar”, esta iniciativa está a ser divulgada na televisão, nos meios digitais, nas redes sociais e em mais de 1.000 Lojas e Espaços Cidadão.\n+ARTE renova espaços de atendimento e pretende abrir mais Lojas de Cidadão em 2026\n+Mais Lojas de Cidadão e Espaços Cidadão, para tratar dos serviços públicos com apoio presencial.\n-Nova Loja de Cidadão de Ferreira do Zêzere já está aberta\n+Novo programa de formação em IA para a Administração Pública\n-A Loja de Cidadão da Maia já abriu\n+AIMA reorganiza o formulário de contacto para simplificar pedidos\n-ARTE renova espaços de atendimento e pretende abrir mais Lojas de Cidadão em 2026\n+Nova Loja de Cidadão reúne vários serviços públicos em Vila Nova de Paiva\n-Atestado Médico de Incapacidade Multiuso na app gov.pt\n+Títulos profissionais do desporto já estão disponíveis na app gov.pt\n-2505\n+2503\n-235\n+236\n-618\n+620\n-574\n+584\n-3787\n+3825"
     },
     "src_ed371aefaa82": {
       "url": "https://www.gov.pt/guias/garantia-de-produtos-comprados-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:49Z",
+      "checked_at": "2026-12-15T12:33:06Z",
       "changed_at": "2026-10-16T21:14:12Z",
       "pages": [
         "consumidor.html"
@@ -2526,7 +2543,7 @@
       "url": "https://www.gov.pt/guias/resolucao-de-conflitos-de-consumo",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:50Z",
+      "checked_at": "2026-12-15T12:33:08Z",
       "changed_at": null,
       "pages": [
         "consumidor.html"
@@ -2538,7 +2555,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2026-M-1033291312",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2552,7 +2569,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2025-992879809",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2566,7 +2583,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475-211441912",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2580,7 +2597,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475-211441930",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2594,7 +2611,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475-213560866",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-14T14:40:46Z",
+      "checked_at": "2026-12-15T12:36:07Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2608,7 +2625,7 @@
       "url": "https://www.gov.pt/guias/pedir-o-divorcio-ou-a-separacao",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:50Z",
+      "checked_at": "2026-12-15T12:33:08Z",
       "changed_at": null,
       "pages": [
         "registos-civis.html"
@@ -2620,7 +2637,7 @@
       "url": "https://www.gov.pt/guias/saude-preventiva-em-portugal-vacinas-e-programas-de-rastreio",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:51Z",
+      "checked_at": "2026-12-15T12:33:08Z",
       "changed_at": null,
       "pages": [
         "saude-completa.html"
@@ -2632,7 +2649,7 @@
       "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:55Z",
+      "checked_at": "2026-12-15T12:33:16Z",
       "changed_at": "2026-12-13T22:07:57Z",
       "pages": [
         "saude-completa.html"
@@ -2646,7 +2663,7 @@
       "url": "https://www.gov.pt/servicos/pedir-a-isencao-de-taxas-moderadoras-por-insuficiencia-economica",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:56Z",
+      "checked_at": "2026-12-15T12:33:16Z",
       "changed_at": "2026-12-13T22:07:57Z",
       "pages": [
         "saude-completa.html"
@@ -2659,36 +2676,35 @@
     "src_62896b90e5a4": {
       "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
       "domain": "www.gov.pt",
-      "state": "fetch_error",
-      "checked_at": "2026-12-14T14:38:04Z",
-      "changed_at": null,
+      "state": "changed_pending_review",
+      "checked_at": "2026-12-15T12:33:22Z",
+      "changed_at": "2026-12-15T12:33:22Z",
       "pages": [
         "registos-civis.html"
       ],
       "required": true,
-      "fetch_method": "browser",
-      "candidate_sha256": null,
-      "diff_excerpt": null,
-      "note": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+      "fetch_method": "requests",
+      "candidate_sha256": "321901c7104321a9aea745bea0222f47e315d47d69473dcd49334e99c7fba67c",
+      "diff_excerpt": "-27.03.2026\n+23.05.2025\n-Prazo\n+Qual o prazo registar um nascimento no estrangeiro?\n-O serviço \"Registar um nascimento no estrangeiro\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas.\n+O serviço \"Registar um nascimento no estrangeiro\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
     },
     "src_63b9bbc29c27": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/IRS/Pages/Rendimentos_estrangeiro.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:29Z",
+      "checked_at": "2026-12-15T12:10:47Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
       ],
       "required": false,
-      "failure_count": 232,
+      "failure_count": 233,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_03a4843a0b8f": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-01018.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:15:30Z",
+      "checked_at": "2026-12-15T12:10:48Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2700,33 +2716,33 @@
       "url": "https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:26:59Z",
+      "checked_at": "2026-12-15T12:22:17Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Balcao-Nacional-do-Arrendamento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b0760f8e3c0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Balcao-Nacional-do-Arrendamento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddefd3a0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento']' timed out after 70 seconds"
     },
     "src_6de9d828fd49": {
       "url": "https://justica.gov.pt/Servicos/Protecao-juridica",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-14T14:34:10Z",
+      "checked_at": "2026-12-15T12:29:28Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html"
       ],
       "required": true,
-      "failure_count": 3,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Protecao-juridica (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7b0760125fa0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Protecao-juridica']' timed out after 70 seconds"
+      "failure_count": 4,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Protecao-juridica (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7762ddc33ef0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Protecao-juridica']' timed out after 70 seconds"
     },
     "src_52cdd04300b4": {
       "url": "https://www.cig.gov.pt/area-portal-da-violencia/portal-violencia-domestica/servico-de-informacao-as-vitimas-de-violencia-domestica",
       "domain": "www.cig.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:37:28Z",
+      "checked_at": "2026-12-15T12:32:46Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
@@ -2739,7 +2755,7 @@
       "url": "https://www.gov.pt/servicos/requerer-o-subsidio-social-de-desemprego",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:38:05Z",
+      "checked_at": "2026-12-15T12:33:23Z",
       "changed_at": "2026-12-13T22:08:07Z",
       "pages": [
         "apoios-sociais.html"
@@ -2753,7 +2769,7 @@
       "url": "https://www.gov.pt/servicos/pedir-apoio-para-as-vitimas-de-trafico-de-pessoas",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:56Z",
+      "checked_at": "2026-12-15T12:33:17Z",
       "changed_at": "2026-12-13T22:07:58Z",
       "pages": [
         "situacoes-urgentes.html"
@@ -2767,7 +2783,7 @@
       "url": "https://www.seg-social.pt/documents/10152/729656/LINHA%2BNACIONAL%2BDE%2BEMERG%C3%8ANCIA%2BSOCIAL%2B-%2B144%2BLNES/597f3fad-9e5a-46ac-991d-9d375fb4610e",
       "domain": "www.seg-social.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:38:11Z",
+      "checked_at": "2026-12-15T12:33:31Z",
       "changed_at": null,
       "pages": [
         "situacoes-urgentes.html"
@@ -2779,7 +2795,7 @@
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:12Z",
+      "checked_at": "2026-12-15T12:07:07Z",
       "changed_at": "2026-10-20T14:19:35Z",
       "pages": [
         "estudantes.html"
@@ -2793,7 +2809,7 @@
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-estagiarios-art-93-o",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:16Z",
+      "checked_at": "2026-12-15T12:07:10Z",
       "changed_at": "2026-10-20T14:19:38Z",
       "pages": [
         "estudantes.html"
@@ -2807,7 +2823,7 @@
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-investigadores-art-91-o-b",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:19Z",
+      "checked_at": "2026-12-15T12:07:15Z",
       "changed_at": "2026-10-20T14:19:41Z",
       "pages": [
         "estudantes.html"
@@ -2821,7 +2837,7 @@
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-voluntarios-art-94-o",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:22Z",
+      "checked_at": "2026-12-15T12:07:19Z",
       "changed_at": "2026-10-20T14:19:44Z",
       "pages": [
         "estudantes.html"
@@ -2835,7 +2851,7 @@
       "url": "https://aima.gov.pt/pt/estudar/mobilidade-de-estudantes-do-ensino-superior-art-91-o-a",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:26Z",
+      "checked_at": "2026-12-15T12:07:23Z",
       "changed_at": "2026-10-20T14:19:47Z",
       "pages": [
         "estudantes.html"
@@ -2849,7 +2865,7 @@
       "url": "https://aima.gov.pt/pt/trabalhar/tendo-beneficiado-de-ar-para-estudantes-do-2-o-ou-3-o-ciclos-do-ensino-superior-ou-de-ar-para-investigacao-e-concluido-os-estudo",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:14:05Z",
+      "checked_at": "2026-12-15T12:09:21Z",
       "changed_at": null,
       "pages": [
         "estudantes.html"
@@ -2860,49 +2876,48 @@
     "src_cba148b16793": {
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
       "domain": "www.gov.pt",
-      "state": "fetch_error",
-      "checked_at": "2026-12-14T14:37:59Z",
-      "changed_at": null,
+      "state": "changed_pending_review",
+      "checked_at": "2026-12-15T12:33:19Z",
+      "changed_at": "2026-12-15T12:33:19Z",
       "pages": [
         "altamente-qualificado.html"
       ],
       "required": true,
-      "fetch_method": "browser",
-      "candidate_sha256": null,
-      "diff_excerpt": null,
-      "note": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+      "fetch_method": "requests",
+      "candidate_sha256": "cc9667bf2fd284152a452fc126f7ece80711bf004140a8cb732d0e762e2a60a8",
+      "diff_excerpt": "-27.03.2026\n+23.05.2025\n-Prazo\n+Qual o prazo pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Outras informações\n-Legislação\n-Regulamenta a Lei que aprova o regime jurídico de entrada, permanência, saída e afastamento de cidadãos estrangeiros do território nacional.\n-Regulamenta a entrada, permanência, saída e afastamento de cidadãos estrangeiros do território nacional.\n-Altera a portaria dos meios de subsistência.\n-Regula os meios de subsistência.\n-Tabela de Emolumentos Consulares.\n-O serviço \"Pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas.\n+O serviço \"Pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
     },
     "src_28774aead548": {
       "url": "https://aima.gov.pt/media/pages/documents/2362d0cee2-1738969731/faqs-acolhimento_site-aima.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:11:26Z",
+      "checked_at": "2026-12-15T12:06:15Z",
       "changed_at": null,
       "pages": [
         "asilo.html"
       ],
       "required": false,
-      "failure_count": 218,
+      "failure_count": 219,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/2362d0cee2-1738969731/faqs-acolhimento_site-aima.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_759b7e28e04f": {
       "url": "https://aima.gov.pt/media/pages/documents/ae8d126274-1750428776/lei-27.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-14T14:11:28Z",
+      "checked_at": "2026-12-15T12:06:16Z",
       "changed_at": null,
       "pages": [
         "asilo.html"
       ],
       "required": false,
-      "failure_count": 218,
+      "failure_count": 219,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/ae8d126274-1750428776/lei-27.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_c19276c8aef5": {
       "url": "https://www.gov.pt/guias/ucrania-informacoes-e-apoios-disponiveis-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:52Z",
+      "checked_at": "2026-12-15T12:33:10Z",
       "changed_at": "2026-11-18T01:01:54Z",
       "pages": [
         "protecao-temporaria.html"
@@ -2916,7 +2931,7 @@
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/autorizacao-de-residencia-para-investimento-ari",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:11:36Z",
+      "checked_at": "2026-12-15T12:06:26Z",
       "changed_at": null,
       "pages": [
         "investimento.html",
@@ -2930,35 +2945,35 @@
       "url": "https://aima.gov.pt/pt/noticias/formulario-agendamento-para-aquisicao-do-estatuto-de-residente-de-longa-duracao",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:12:52Z",
+      "checked_at": "2026-12-15T12:07:53Z",
       "changed_at": "2026-12-03T17:19:34Z",
       "pages": [
         "longa-duracao.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "cb01bd50207d3fd3252a712d43e3a415a1eddb5c5d2a2240d318190836445e4b",
-      "diff_excerpt": "-Página não encontrada\n+Formulário: Agendamento para Aquisição do Estatuto de Residente de Longa Duração\n+A AIMA lança hoje o\n+formulário de agendamento para aquisição do estatuto de residente de longa duração\n+que se encontra disponível no seguinte link: contactenos.aima.gov.pt/contact-form.\n+Os\n+documentos obrigatórios\n+e que têm de ser submetidos são os seguintes:\n+• Cópia digitalizada do Título de Residência;\n+• Cópia digitalizada do Passaporte integral;\n+• Cópia digitalizada declaração de IRS dos últimos 5 anos;\n+• Estrato da carreira contributiva da Segurança Social.\n+Os\n+requisitos legais\n+para a aquisição do estatuto de residente de longa duração incluem:\n+Residência Legal e Ininterrupta:\n+O nacional de um país terceiro deve ter residência legal e ininterrupta em território nacional durante os cinco anos imediatamente anteriores à apresentação do requerimento. Para beneficiários de proteção internacional, o período é contado desde a data da apresentação do pedido que resultou na concessão da proteção.\n+Recursos Estáveis e Regulares:\n+O requerente deve dispor de recursos estáveis e regulares que sejam suficientes para a sua própria subsistência e para a dos seus familiares, sem recorrer ao sistema de assistência social do Estado-Membro em questão. Os Estados-Membros devem avaliar esses recursos em relação à sua natureza e regularidade, podendo considerar o nível do salário mínimo e das pensões.\n+Seguro de Doença:\n+É necessário ter um seguro de doença que cubra todos os riscos normalmente cobertos no Estado-Membro em questão para os próprios nacionais.\n+Documentação Comprovativa:\n+O pedido deve ser acompanhado de documentos comprovativos, conforme determinado pela legislação nacional, que demonstrem que o requerente preenche as condições estabelecidas.\n+Não Representar Ameaça:\n+O requerente não deve representar uma ameaça à ordem pública ou à segurança pública, conforme estipulado no artigo 6 da diretiva.\n+Nota:\n+Todos os formulários submetidos que não se enquadrem no âmbito do presente assunto ou que não sejam devidamente validados pelos Entidades consultadas serão automaticamente desconsiderados por não reunirem os pressupostos legais necessários para a obtenção de Autorização de Residência de Longa Duração.\n+Published on 19.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n+Ler mais\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n+Ler mais\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026\n+Ler mais"
+      "candidate_sha256": "4737132c6c06ed885fbcca7874e9982579d81c4c65a6b6a4a05cd3d31dfab6d1",
+      "diff_excerpt": "-Página não encontrada\n+Formulário: Agendamento para Aquisição do Estatuto de Residente de Longa Duração\n+A AIMA lança hoje o\n+formulário de agendamento para aquisição do estatuto de residente de longa duração\n+que se encontra disponível no seguinte link: contactenos.aima.gov.pt/contact-form.\n+Os\n+documentos obrigatórios\n+e que têm de ser submetidos são os seguintes:\n+• Cópia digitalizada do Título de Residência;\n+• Cópia digitalizada do Passaporte integral;\n+• Cópia digitalizada declaração de IRS dos últimos 5 anos;\n+• Estrato da carreira contributiva da Segurança Social.\n+Os\n+requisitos legais\n+para a aquisição do estatuto de residente de longa duração incluem:\n+Residência Legal e Ininterrupta:\n+O nacional de um país terceiro deve ter residência legal e ininterrupta em território nacional durante os cinco anos imediatamente anteriores à apresentação do requerimento. Para beneficiários de proteção internacional, o período é contado desde a data da apresentação do pedido que resultou na concessão da proteção.\n+Recursos Estáveis e Regulares:\n+O requerente deve dispor de recursos estáveis e regulares que sejam suficientes para a sua própria subsistência e para a dos seus familiares, sem recorrer ao sistema de assistência social do Estado-Membro em questão. Os Estados-Membros devem avaliar esses recursos em relação à sua natureza e regularidade, podendo considerar o nível do salário mínimo e das pensões.\n+Seguro de Doença:\n+É necessário ter um seguro de doença que cubra todos os riscos normalmente cobertos no Estado-Membro em questão para os próprios nacionais.\n+Documentação Comprovativa:\n+O pedido deve ser acompanhado de documentos comprovativos, conforme determinado pela legislação nacional, que demonstrem que o requerente preenche as condições estabelecidas.\n+Não Representar Ameaça:\n+O requerente não deve representar uma ameaça à ordem pública ou à segurança pública, conforme estipulado no artigo 6 da diretiva.\n+Nota:\n+Todos os formulários submetidos que não se enquadrem no âmbito do presente assunto ou que não sejam devidamente validados pelos Entidades consultadas serão automaticamente desconsiderados por não reunirem os pressupostos legais necessários para a obtenção de Autorização de Residência de Longa Duração.\n+Published on 19.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n+Ler mais\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n+Ler mais\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n+Ler mais"
     },
     "src_c71b71d3bfa4": {
       "url": "https://aima.gov.pt/pt/noticias/renovacao-do-titulo-de-residente-de-longa-duracao",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:13:14Z",
+      "checked_at": "2026-12-15T12:08:23Z",
       "changed_at": "2026-12-03T17:19:57Z",
       "pages": [
         "longa-duracao.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "e6b9fe528641efe6b489c39211baec102de1e241698a434e516a503cbd36fc03",
-      "diff_excerpt": "-Página não encontrada\n+Renovação do Título de Residente de Longa Duração\n+A AIMA esclarece que se encontra disponível o pedido de renovação do título de residente de longa duração no Portal das Renovações\n+(artigo 130, n.º 2º da Lei n.º 23/2007, de 04/07, na sua atual redação e art. 75º do Dec. Reg. N.º 84/2007, de 05/11, na sua atual redação)\n+Caso se encontre nesta situação, deverá renovar a sua Autorização de Residência no Portal das Renovações seguinte link:\n+portal-renovacoes.aima.gov.pt/ords/r/aima/aima-pr/pr-home\n+A AIMA relembra que:\n+• Para concluir o processo de renovação de Autorização de Residência com sucesso, é necessário o Número de Identificação da Segurança Social (NISS), podendo ser solicitado junto do Instituto da Segurança Social ou em algumas lojas do cidadão. Caso já possua NISS, mas não conste nos registos da AIMA, deverá proceder à sua atualização.\n+• Para receber o documento de Autorização de Residência na sua residência atual, é necessário que a sua morada esteja atualizada.\n+• Toda a informação deverá ser atualizada através do Formulário de Contacto (\n+https://contactenos.aima.gov.pt/contact-form\n+) .\n+Published on 10.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n+Ler mais\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n+Ler mais\n+Reagendamento de atendimentos de 2 de dezembro\n+03.12.2026\n+Ler mais"
+      "candidate_sha256": "8e4cb89aa9f4c7e6dde44f72059a04425b96f5131d4042d7f107be774f8b86a3",
+      "diff_excerpt": "-Página não encontrada\n+Renovação do Título de Residente de Longa Duração\n+A AIMA esclarece que se encontra disponível o pedido de renovação do título de residente de longa duração no Portal das Renovações\n+(artigo 130, n.º 2º da Lei n.º 23/2007, de 04/07, na sua atual redação e art. 75º do Dec. Reg. N.º 84/2007, de 05/11, na sua atual redação)\n+Caso se encontre nesta situação, deverá renovar a sua Autorização de Residência no Portal das Renovações seguinte link:\n+portal-renovacoes.aima.gov.pt/ords/r/aima/aima-pr/pr-home\n+A AIMA relembra que:\n+• Para concluir o processo de renovação de Autorização de Residência com sucesso, é necessário o Número de Identificação da Segurança Social (NISS), podendo ser solicitado junto do Instituto da Segurança Social ou em algumas lojas do cidadão. Caso já possua NISS, mas não conste nos registos da AIMA, deverá proceder à sua atualização.\n+• Para receber o documento de Autorização de Residência na sua residência atual, é necessário que a sua morada esteja atualizada.\n+• Toda a informação deverá ser atualizada através do Formulário de Contacto (\n+https://contactenos.aima.gov.pt/contact-form\n+) .\n+Published on 10.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+Formulário de Contacto: artigo 122.º, n.º 1, alínea s)\n+14.12.2026\n+Nova opção para pedido de agendamento disponível\n+Ler mais\n+AIMA e Faculdade de Ciências da Universidade de Lisboa assinam Protocolo de Colaboração\n+10.12.2026\n+Ler mais\n+Dia Internacional contra a Corrupção | 9 de dezembro\n+09.12.2026\n+Ler mais"
     },
     "src_d7d25428293c": {
       "url": "https://www.gov.pt/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026",
       "domain": "www.gov.pt",
       "state": "baseline_pending_transient",
-      "checked_at": "2026-12-14T14:37:53Z",
+      "checked_at": "2026-12-15T12:33:11Z",
       "changed_at": null,
       "pages": [
         "rendimentos-proprios.html"
@@ -2973,7 +2988,7 @@
       "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-atualizado-para-nacionais-da-uniao-europeia-ue-e-familiares",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:13:03Z",
+      "checked_at": "2026-12-15T12:08:11Z",
       "changed_at": null,
       "pages": [
         "legalizacao.html",
@@ -2981,13 +2996,16 @@
         "ue-familiares.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "candidate_sha256": null,
+      "diff_excerpt": null,
+      "note": "AIMA related-news teaser-only change accepted automatically; article body unchanged"
     },
     "src_ef29c2230ffc": {
       "url": "https://aima.gov.pt/pt/decreto-regulamentar-da-lei-de-estrangeiros-alteracoes",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-14T14:12:02Z",
+      "checked_at": "2026-12-15T12:06:53Z",
       "changed_at": null,
       "pages": [
         "aima-agendamento-problemas.html",
@@ -3000,7 +3018,7 @@
       "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-14T14:37:50Z",
+      "checked_at": "2026-12-15T12:33:08Z",
       "changed_at": "2026-10-16T21:14:13Z",
       "pages": [
         "fora-de-portugal.html"
@@ -3013,25 +3031,24 @@
     "src_07b86f035fc9": {
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-trabalho-subordinado-ou-independente",
       "domain": "www.gov.pt",
-      "state": "fetch_error",
-      "checked_at": "2026-12-14T14:38:00Z",
-      "changed_at": null,
+      "state": "changed_pending_review",
+      "checked_at": "2026-12-15T12:33:19Z",
+      "changed_at": "2026-12-15T12:33:19Z",
       "pages": [
         "trabalho.html"
       ],
       "required": true,
-      "fetch_method": "browser",
-      "candidate_sha256": null,
-      "diff_excerpt": null,
-      "note": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+      "fetch_method": "requests",
+      "candidate_sha256": "70e994c450af1c58f076e38c248f5aad26c41026dbb4bb187263df806ab35b3a",
+      "diff_excerpt": "-27.03.2026\n+23.05.2025\n-Prazo\n+Qual o prazo pedir um visto de estada temporária para trabalho subordinado ou independente?\n-Outras informações\n-Legislação\n-Regulamenta a Lei que aprova o regime jurídico de entrada, permanência, saída e afastamento de cidadãos estrangeiros do território nacional\n-Regulamenta a entrada, permanência, saída e afastamento de cidadãos estrangeiros do território nacional\n-Altera a portaria dos meios de subsistência.\n-Regula os meios de subsistência.\n-Contingente Global de 2010.\n-Tabela de Emolumentos Consulares.\n-O serviço \"Pedir um visto de estada temporária para trabalho subordinado ou independente\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas.\n+O serviço \"Pedir um visto de estada temporária para trabalho subordinado ou independente\" é da responsabilidade da entidade Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
     }
   },
   "summary": {
     "checked": 184,
     "required_sources": 139,
     "new_baselines": 1,
-    "relevant_changes": 64,
-    "blocked_pages": 65,
+    "relevant_changes": 66,
+    "blocked_pages": 67,
     "errors": 56,
     "critical_errors": 0,
     "missing_required": 0,
@@ -3040,7 +3057,7 @@
     "browser_fallback_available": true,
     "dre_rss_ok": true,
     "dre_sources_covered_by_rss": 16,
-    "dre_rss_alerts": 0
+    "dre_rss_alerts": 1
   },
   "coverage_ok": true
 }

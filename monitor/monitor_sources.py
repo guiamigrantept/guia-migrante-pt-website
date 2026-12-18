@@ -153,7 +153,7 @@ LEGISLATIVE_CHANGE_TERMS = re.compile(
     re.I,
 )
 ADMINISTRATIVE_CHANGE_TERMS = re.compile(
-    r"\b(prazo|documentos?|requerimento|pedido|procedimento|procedimentos|taxa|pagamento|elegibilidade|requisitos?|formulário|formulario|agendamento|renovação|renovacao|validade|submissão|submissao|portal|atendimento|marcação|marcacao|appointment|deadline|fee|application|eligibility)\b",
+    r"\b(prazo|documentos?|requerimento|procedimento|procedimentos|taxa|pagamento|elegibilidade|requisitos?|formulário|formulario|agendamento|renovação|renovacao|validade|submissão|submissao|marcação|marcacao|appointment|deadline|fee|application|eligibility)\b",
     re.I,
 )
 

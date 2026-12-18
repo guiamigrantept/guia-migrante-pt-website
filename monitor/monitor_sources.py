@@ -16,7 +16,7 @@ SNAPS.mkdir(parents=True,exist_ok=True); CANDS.mkdir(parents=True,exist_ok=True)
 UA='GuiaMigrantePT-OfficialSourceMonitor/1.3 (+https://guia-migrante-pt.pages.dev/)'
 OFFICIAL={
 'aima.gov.pt','contactenos.aima.gov.pt','portal-renovacoes.aima.gov.pt','services.aima.gov.pt',
-'gov.pt','www.gov.pt','www2.gov.pt','justica.gov.pt','diariodarepublica.pt','info.portaldasfinancas.gov.pt',
+'gov.pt','www.gov.pt','www2.gov.pt','justica.gov.pt','irn.justica.gov.pt','diariodarepublica.pt','info.portaldasfinancas.gov.pt',
 'www.seg-social.pt','seg-social.pt','www.sns24.gov.pt','sns24.gov.pt','www.imt-ip.pt','imt-ip.pt',
 'www.dges.gov.pt','dges.gov.pt','www.anacom.pt','anacom.pt','www.erse.pt','erse.pt',
 'simuladorprecos.erse.pt','simuladorpotencia.erse.pt','www.portaldahabitacao.pt','portaldahabitacao.pt',

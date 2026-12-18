@@ -24,6 +24,9 @@ OFFICIAL={
 'www.cig.gov.pt','cig.gov.pt','www.cm-amadora.pt','cm-amadora.pt'}
 HIGH={'aima.gov.pt','justica.gov.pt','diariodarepublica.pt','gov.pt','www.gov.pt','www2.gov.pt'}
 INTERACTIVE={'contactenos.aima.gov.pt','portal-renovacoes.aima.gov.pt','services.aima.gov.pt','simuladorprecos.erse.pt','simuladorpotencia.erse.pt'}
+# IRN's published legal notice expressly prohibits automated web scraping.
+# For IRN links, monitor availability only; do not extract or compare page content.
+LINK_ONLY={'irn.justica.gov.pt'}
 STOP=set('a o os as de do da dos das e em no na nos nas por para com the of to and in for with official fonte source informação information acting agir antes before confirm confirme checked check'.split())
 MONTHS={'janeiro':1,'fevereiro':2,'março':3,'marco':3,'abril':4,'maio':5,'junho':6,'julho':7,'agosto':8,'setembro':9,'outubro':10,'novembro':11,'dezembro':12}
 class SourceRemovedError(RuntimeError): pass
@@ -119,6 +122,15 @@ def fetch(sess,u,allow_browser=True,fast_fail=False,try_removed_browser=False):
  try: return browser_fetch(u)
  except Exception as b: raise RuntimeError(f'primary fetch failed: {err}; browser fallback failed: {b}') from b
 
+def check_link_only(sess,u):
+ r=sess.get(u,timeout=(8,20),allow_redirects=True,stream=True,headers={'User-Agent':UA,'Accept':'text/html,*/*;q=0.5'})
+ try:
+  if r.status_code in (404,410): raise SourceRemovedError(f'official source returned HTTP {r.status_code}')
+  r.raise_for_status()
+  return r.url
+ finally:
+  r.close()
+
 def relevant(src,old,new):
  lines=[x for x in difflib.unified_diff(old.splitlines(),new.splitlines(),n=1) if x.startswith(('+','-')) and not x.startswith(('+++','---'))]; diff='\n'.join(lines)
  if not diff: return False,''
@@ -156,6 +168,10 @@ def main():
  for src in sources:
   i=src['id']; bp=SNAPS/f'{i}.json'; cp=CANDS/f'{i}.json'; old=json.loads(bp.read_text(encoding='utf-8')) if bp.exists() else None; prev=status.get('sources',{}).get(i,{})
   try:
+   if src['domain'] in LINK_ONLY:
+    final=check_link_only(sess,src['url']); ts=now(); cp.unlink(missing_ok=True)
+    status.setdefault('sources',{})[i]={'url':src['url'],'domain':src['domain'],'state':'link_available_content_not_monitored','checked_at':ts,'changed_at':None,'pages':src['pages'],'required':False,'monitoring_mode':'http_status_only','note':'IRN portal content is not scraped; official legal notice prohibits automated extraction.'}
+    continue
    repeated_optional=(not src['required'] and int(prev.get('failure_count',0))>=3)
    text,final,method=fetch(sess,src['url'],allow_browser=not repeated_optional,fast_fail=repeated_optional,try_removed_browser=(old is None and src['domain']=='aima.gov.pt')); h=hashlib.sha256(text.encode()).hexdigest(); ts=now()
    if old is None:

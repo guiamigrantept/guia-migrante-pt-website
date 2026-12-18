@@ -302,6 +302,8 @@ def clear_target(target: str, note: str, candidate: dict, status: dict, report: 
     entry = status.setdefault('sources', {}).setdefault(target, {})
     entry.update({
         'state': 'healthy',
+        'change_class': 'technical_editorial',
+        'review_required': False,
         'checked_at': candidate.get('checked_at') or entry.get('checked_at'),
         'changed_at': None,
         'candidate_sha256': None,

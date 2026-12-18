@@ -14,6 +14,11 @@ CHANGELOG = Path('site/data/change-log.json')
 
 MANUALLY_REVIEWED_CANDIDATES = {
     'src_1b8b2c1bcde6': '9b52a805d31bdb93394a1673a8b3011215121f0a93c51c9ab49d098dd919e690',
+    # The previously stored AIMA URL returned only a 404 page. On 18/12/2026
+    # it resolved to the official 14/02/2025 article; the article body was
+    # checked against the CPLP route already published on the site. No old fee
+    # amount or expiry date is accepted from that article.
+    'src_ac4c209d3df8': '393c611eb253ce0cf5b3e0cac1e44eb783197a1a05a9f4163b943fc3739e34aa',
 }
 
 
@@ -119,12 +124,43 @@ def is_service_metadata_only(old_text: str, new_text: str) -> bool:
     return old == new
 
 
+def normalize_aima_header_navigation(lines: list[str]) -> list[str]:
+    # AIMA added this global navigation item in December 2026. It appears
+    # before the page title on every section/article and is not page guidance.
+    # Remove it only from the header block, never from the body or link lists.
+    out = list(lines)
+    title_index = next(
+        (i for i, line in enumerate(out)
+         if line.casefold() not in {
+             'início', 'inicio', 'notícias | news', 'noticias | news',
+             'a aima', 'faqs', 'viver | living', 'estudar | studying',
+             'trabalhar | working', 'empreender | investing',
+             'língua portuguesa', 'lingua portuguesa',
+             'proteção temporária', 'protecao temporaria',
+             'brexit', 'contactos | contacts', 'nacionais ue e familiares',
+         }),
+        None,
+    )
+    if title_index is None:
+        return out
+    header = out[:title_index]
+    body = out[title_index:]
+    header = [x for x in header if x.casefold() != 'nacionais ue e familiares']
+    return header + body
+
+
 def canonical_aima_news_article(text: str) -> list[str]:
-    lines = compact_lines(text)
+    lines = normalize_aima_header_navigation(compact_lines(text))
     for i in range(len(lines) - 2, -1, -1):
         if lines[i].casefold() == 'notícias' and lines[i + 1].casefold() == 'ver tudo':
             return lines[:i]
     return []
+
+
+def is_aima_header_navigation_only(old_text: str, new_text: str) -> bool:
+    old = normalize_aima_header_navigation(compact_lines(old_text))
+    new = normalize_aima_header_navigation(compact_lines(new_text))
+    return bool(old and new and old == new)
 
 
 def is_aima_news_teasers_only(old_text: str, new_text: str) -> bool:
@@ -206,6 +242,11 @@ def main() -> None:
                 reason = 'only gov.pt service UI label/update-date metadata changed; substantive service guidance is unchanged'
                 note = 'gov.pt service metadata-only change accepted automatically; substantive service guidance unchanged'
 
+        if reason is None and url.startswith(('https://aima.gov.pt/', 'https://www.aima.gov.pt/')):
+            if is_aima_header_navigation_only(old_text, new_text):
+                reason = 'only AIMA global header navigation changed; page-specific content is byte-for-byte identical after header normalization'
+                note = 'AIMA global navigation-only change accepted; page-specific content unchanged'
+
         if reason is None and url.startswith(('https://aima.gov.pt/pt/noticias/', 'https://www.aima.gov.pt/pt/noticias/')):
             if is_aima_news_teasers_only(old_text, new_text):
                 reason = 'only AIMA related-news teaser cards changed; the monitored article body is unchanged'
@@ -219,11 +260,19 @@ def main() -> None:
         if reason is None:
             reviewed_sha = MANUALLY_REVIEWED_CANDIDATES.get(source_id)
             if reviewed_sha and candidate.get('sha256') == reviewed_sha:
-                reason = (
-                    'editorial review 2026-09-06: gov.pt simplified the physical complaints-book purchase page; '
-                    'Guia consumer claims remain supported and no removed price/order detail is published'
-                )
-                note = 'manually reviewed exact official-source revision; current Guia guidance remains valid'
+                if source_id == 'src_ac4c209d3df8':
+                    reason = (
+                        'editorial review 2026-12-18: the previously stored AIMA URL returned a 404; '
+                        'the restored official 14/02/2025 article was checked against the CPLP route. '
+                        'No historical fee amount or expiry date is accepted from this article.'
+                    )
+                    note = 'restored AIMA CPLP article reviewed; existing procedural summary retained and current CPLP FAQ remains linked'
+                else:
+                    reason = (
+                        'editorial review 2026-09-06: gov.pt simplified the physical complaints-book purchase page; '
+                        'Guia consumer claims remain supported and no removed price/order detail is published'
+                    )
+                    note = 'manually reviewed exact official-source revision; current Guia guidance remains valid'
 
         if reason is None:
             continue

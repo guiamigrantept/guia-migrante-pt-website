@@ -149,11 +149,11 @@ def update_facts(url,text,facts,changes):
 def write_snap(path,src,final,text,h,ts,method): path.write_text(json.dumps({'url':src['url'],'final_url':final,'sha256':h,'checked_at':ts,'fetch_method':method,'text':text},ensure_ascii=False),encoding='utf-8')
 
 LEGISLATIVE_CHANGE_TERMS = re.compile(
-    r"\\b(lei\\s+n\\.?º?|decreto[- ]lei|decreto\\s+regulamentar|portaria|regulamento|diretiva|regulamento\\s+ue|diário\\s+da\\s+república|diario\\s+da\\s+republica|artigo\\s+\\d+|n\\.?º?\\s*\\d{1,4}/\\d{4})\\b",
+    r"\b(lei\s+n\.?º?|decreto[- ]lei|decreto\s+regulamentar|portaria|regulamento|diretiva|regulamento\s+ue|diário\s+da\s+república|diario\s+da\s+republica|artigo\s+\d+|n\.?º?\s*\d{1,4}/\d{4})\b",
     re.I,
 )
 ADMINISTRATIVE_CHANGE_TERMS = re.compile(
-    r"\\b(prazo|documentos?|requerimento|pedido|procedimento|procedimentos|taxa|pagamento|elegibilidade|requisitos?|formulário|formulario|agendamento|renovação|renovacao|validade|submissão|submissao|portal|atendimento|marcação|marcacao|appointment|deadline|fee|application|eligibility)\\b",
+    r"\b(prazo|documentos?|requerimento|pedido|procedimento|procedimentos|taxa|pagamento|elegibilidade|requisitos?|formulário|formulario|agendamento|renovação|renovacao|validade|submissão|submissao|portal|atendimento|marcação|marcacao|appointment|deadline|fee|application|eligibility)\b",
     re.I,
 )
 
@@ -164,6 +164,7 @@ def classify_change(src, diff):
     if ADMINISTRATIVE_CHANGE_TERMS.search(diff):
         return 'administrative_procedural'
     return 'technical_editorial_candidate'
+
 
 def main():
  sources=registry(); Path('monitor/sources.json').write_text(json.dumps({'version':4,'sources':sources},ensure_ascii=False,indent=2),encoding='utf-8')

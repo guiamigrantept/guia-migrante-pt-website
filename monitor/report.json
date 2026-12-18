@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:18:46Z",
+  "generated_at": "2026-12-18T01:10:45Z",
   "baseline_complete": true,
   "coverage_ok": true,
   "browser_fallback_available": true,
@@ -61,7 +61,6 @@
     "src_cba148b16793",
     "src_cbed4d38b3bf",
     "src_d047de31a87b",
-    "src_d771f142ded7",
     "src_db343c2f6967",
     "src_e392a810f5d3",
     "src_e5000174ce7b",
@@ -72,7 +71,6 @@
     "src_ed371aefaa82",
     "src_f52860abec7d",
     "src_f6b1ed8a92fe",
-    "src_f85f411871fc",
     "src_f95c7a71032d"
   ],
   "blocked_pages": {
@@ -226,9 +224,7 @@
       "src_a21e2f4e0949",
       "src_b8fe052c05da",
       "src_bcb6fdeda2b8",
-      "src_d771f142ded7",
-      "src_e83566f7adcc",
-      "src_f85f411871fc"
+      "src_e83566f7adcc"
     ],
     "en/escola-familias.html": [
       "src_2b7fd322021d",
@@ -293,9 +289,7 @@
     ],
     "en/saude-completa.html": [
       "src_5c470c1c6222",
-      "src_94e2ebb14db9",
-      "src_d771f142ded7",
-      "src_f85f411871fc"
+      "src_94e2ebb14db9"
     ],
     "apoios-sociais.html": [
       "src_77ef0713e4c1",
@@ -378,7 +372,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
+      "failure_count": 428,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /documents/respostas-perguntas-frequentes-informacoes-032026.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -389,7 +383,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 225,
+      "failure_count": 226,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/2362d0cee2-1738969731/faqs-acolhimento_site-aima.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -400,7 +394,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
+      "failure_count": 428,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/65bdef72e3-1738778874/pi_portugues.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -411,7 +405,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 225,
+      "failure_count": 226,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/ae8d126274-1750428776/lei-27.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -422,7 +416,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 40,
+      "failure_count": 41,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://anacom.pt/render.jsp?contentId=1825544; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -433,7 +427,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 40,
+      "failure_count": 41,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://anacom.pt/render.jsp?contentId=1842813; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -444,8 +438,8 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x771abf714170>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 428,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x7f4b4d8cbfe0>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_32f173d0d4e1",
@@ -631,7 +625,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 246,
+      "failure_count": 247,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -642,7 +636,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
+      "failure_count": 428,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -653,7 +647,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
+      "failure_count": 428,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -664,7 +658,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
+      "failure_count": 428,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -675,7 +669,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 239,
+      "failure_count": 240,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -726,7 +720,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 246,
+      "failure_count": 247,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -737,8 +731,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d71a0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d384ce0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/']' timed out after 70 seconds"
     },
     {
       "id": "src_0ea9b0928bd2",
@@ -748,8 +742,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d4590>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d3855e0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos']' timed out after 70 seconds"
     },
     {
       "id": "src_10df7741dfe0",
@@ -759,8 +753,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d67b0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d3874d0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues']' timed out after 70 seconds"
     },
     {
       "id": "src_962f8edbc412",
@@ -770,8 +764,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d4890>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d387470>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal']' timed out after 70 seconds"
     },
     {
       "id": "src_ac02e2cb2311",
@@ -781,8 +775,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d7a10>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d385130>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues']' timed out after 70 seconds"
     },
     {
       "id": "src_aa440bba100b",
@@ -792,8 +786,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Registos/Nacionalidade/Nacionalidade-portuguesa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d76e0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Registos/Nacionalidade/Nacionalidade-portuguesa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d916210>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa']' timed out after 70 seconds"
     },
     {
       "id": "src_3c7634597430",
@@ -803,8 +797,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Apresentar-queixa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d4c80>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Apresentar-queixa']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Apresentar-queixa (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d915730>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Apresentar-queixa']' timed out after 70 seconds"
     },
     {
       "id": "src_2234ef846c7c",
@@ -814,8 +808,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Balcao-Nacional-do-Arrendamento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d7dd0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Balcao-Nacional-do-Arrendamento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d387ce0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento']' timed out after 70 seconds"
     },
     {
       "id": "src_1a10460aaa69",
@@ -825,8 +819,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Consultar-estado-do-processo-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d5af0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Consultar-estado-do-processo-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d387e90>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade']' timed out after 70 seconds"
     },
     {
       "id": "src_d3d76ad6c512",
@@ -836,8 +830,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Pedir-apoio-judiciario (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d5910>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Pedir-apoio-judiciario']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Pedir-apoio-judiciario (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d385be0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Pedir-apoio-judiciario']' timed out after 70 seconds"
     },
     {
       "id": "src_6de9d828fd49",
@@ -847,8 +841,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Protecao-juridica (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d4500>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Protecao-juridica']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Protecao-juridica (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d916a50>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Protecao-juridica']' timed out after 70 seconds"
     },
     {
       "id": "src_8075539b4165",
@@ -858,8 +852,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Submeter-pedido-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d5f40>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /Servicos/Submeter-pedido-de-nacionalidade (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d9147a0>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade']' timed out after 70 seconds"
     },
     {
       "id": "src_2e8500a7bec3",
@@ -869,8 +863,8 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 10,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /servicos/registar-nascimento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x771abf3d7620>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/servicos/registar-nascimento']' timed out after 70 seconds"
+      "failure_count": 11,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='justica.gov.pt', port=443): Max retries exceeded with url: /servicos/registar-nascimento (Caused by ConnectTimeoutError(<HTTPSConnection(host='justica.gov.pt', port=443) at 0x7f4b4d384f80>, 'Connection to justica.gov.pt timed out. (connect timeout=8)')); browser fallback failed: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://justica.gov.pt/servicos/registar-nascimento']' timed out after 70 seconds"
     },
     {
       "id": "src_0f7eff34ab40",
@@ -880,8 +874,8 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x771abf3d7170>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 428,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f4b4d9169f0>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_f52b4b71ccfa",
@@ -891,8 +885,8 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 246,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x771abf3d78f0>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 247,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f4b4d8c83b0>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_9ddecb880ea8",
@@ -902,7 +896,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 1,
+      "failure_count": 2,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://www.cm-amadora.pt/pt/intervencao-social/interculturalidade/10606-claim-centro-local-de-apoio-a-integracao-de-migrantes.html; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -913,7 +907,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 13,
+      "failure_count": 14,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/faq/faqs-reconhecimento-de-graus-e-diplomas (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -924,7 +918,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 13,
+      "failure_count": 14,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/pagina/reconhecimento?canal=Sou-Estudante (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -945,7 +939,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
+      "failure_count": 428,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -956,7 +950,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 245,
+      "failure_count": 246,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -967,7 +961,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 427,
+      "failure_count": 428,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -978,7 +972,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 1,
+      "failure_count": 2,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://www.parlamento.pt/Parlamento/Paginas/entidades-administrativas-independentes.aspx; browser fallback failed: browser-rendered source text too short"
     },
     {

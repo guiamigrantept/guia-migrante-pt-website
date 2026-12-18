@@ -260,11 +260,19 @@ def main() -> None:
         if reason is None:
             reviewed_sha = MANUALLY_REVIEWED_CANDIDATES.get(source_id)
             if reviewed_sha and candidate.get('sha256') == reviewed_sha:
-                reason = (
-                    'editorial review 2026-09-06: gov.pt simplified the physical complaints-book purchase page; '
-                    'Guia consumer claims remain supported and no removed price/order detail is published'
-                )
-                note = 'manually reviewed exact official-source revision; current Guia guidance remains valid'
+                if source_id == 'src_ac4c209d3df8':
+                    reason = (
+                        'editorial review 2026-12-18: the previously stored AIMA URL returned a 404; '
+                        'the restored official 14/02/2025 article was checked against the CPLP route. '
+                        'No historical fee amount or expiry date is accepted from this article.'
+                    )
+                    note = 'restored AIMA CPLP article reviewed; existing procedural summary retained and current CPLP FAQ remains linked'
+                else:
+                    reason = (
+                        'editorial review 2026-09-06: gov.pt simplified the physical complaints-book purchase page; '
+                        'Guia consumer claims remain supported and no removed price/order detail is published'
+                    )
+                    note = 'manually reviewed exact official-source revision; current Guia guidance remains valid'
 
         if reason is None:
             continue

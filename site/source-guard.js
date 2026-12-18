@@ -88,7 +88,17 @@
       const changedAt=relevant.map(x=>x.changed_at).filter(Boolean).sort().slice(-1)[0]||"";
       const dateText=changedAt?fmtDate(changedAt):"";
       const dateSuffix=dateText?` ${copy.on?copy.on+" ":""}${dateText}`:"";
-      const links=relevant.slice(0,3).map(x=>`<a href="${x.url}" target="_blank" rel="noopener">${x.domain||copy.source} ↗</a>`).join(" · ");
+      const linkLabel=(x)=>{
+        let path=""; try{path=new URL(x.url).pathname.toLowerCase();}catch{}
+        const labels={
+          "/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular":"NIF",
+          "/servicos/pedir-o-numero-de-identificacao-da-seguranca-social-niss-":"NISS",
+          "/servicos/pedir-os-numeros-de-identificacao-fiscal-seguranca-social-e-nacional-de-utente-saude-para-estrangeiros":"NIF, NISS e SNS",
+          "/servicos/pedir-o-numero-de-utente-do-sns":"N.º de utente SNS"
+        };
+        return labels[path]||x.domain||copy.source;
+      };
+      const links=relevant.slice(0,3).map(x=>`<a href="${x.url}" target="_blank" rel="noopener">${linkLabel(x)} · ${x.domain||copy.source} ↗</a>`).join(" · ");
       box.innerHTML=`<strong>${copy.changed}${dateSuffix}.</strong> ${copy.body}${links?` ${links}`:""}`;
 
       const first=main.querySelector(":scope > section");

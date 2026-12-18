@@ -76,6 +76,16 @@ def normalize_service_metadata(lines: list[str]) -> list[str]:
         if low in ignored_labels or any(re.fullmatch(p, low) for p in toc_heading_patterns):
             i += 1
             continue
+        # gov.pt service-page chrome: generic help prompt and CTA wording only.
+        # These lines are ignored only for the equality check; any change to the
+        # actual service body, eligibility, documents, fees or deadlines still fails.
+        if low == 'em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.':
+            i += 1
+            continue
+        if low in {'ir para a página da entidade', 'ir para a pagina da entidade', 'ver portal da entidade'}:
+            out.append('LINK PARA A ENTIDADE RESPONSÁVEL')
+            i += 1
+            continue
         if low in {'atualizado em', 'updated on'}:
             i += 1
             if i < len(lines) and re.fullmatch(r'\d{1,2}[./-]\d{1,2}[./-]\d{4}', lines[i]):
@@ -232,6 +242,8 @@ def main() -> None:
         candidate_path.unlink(missing_ok=True)
         entry.update({
             'state': 'healthy',
+            'change_class': 'technical_editorial',
+            'review_required': False,
             'checked_at': candidate.get('checked_at') or entry.get('checked_at'),
             'changed_at': None,
             'candidate_sha256': None,
@@ -244,6 +256,8 @@ def main() -> None:
             'source_id': source_id,
             'url': url,
             'state': 'non_substantive_change_accepted' if source_id not in MANUALLY_REVIEWED_CANDIDATES else 'editorial_review_accepted',
+            'change_class': 'technical_editorial',
+            'review_required': False,
             'reason': reason,
         })
         accepted.append(source_id)

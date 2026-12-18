@@ -14,6 +14,11 @@ CHANGELOG = Path('site/data/change-log.json')
 
 MANUALLY_REVIEWED_CANDIDATES = {
     'src_1b8b2c1bcde6': '9b52a805d31bdb93394a1673a8b3011215121f0a93c51c9ab49d098dd919e690',
+    # The previously stored AIMA URL returned only a 404 page. On 18/12/2026
+    # it resolved to the official 14/02/2025 article; the article body was
+    # checked against the CPLP route already published on the site. No old fee
+    # amount or expiry date is accepted from that article.
+    'src_ac4c209d3df8': '393c611eb253ce0cf5b3e0cac1e44eb783197a1a05a9f4163b943fc3739e34aa',
 }
 
 

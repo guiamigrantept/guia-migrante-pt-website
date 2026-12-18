@@ -71,6 +71,7 @@ def main() -> None:
         "dre_rss_ok": bool(report.get("dre_rss_ok")),
         "dre_alert_count": len(report.get("dre_rss_alerts") or []),
         "fact_updates": report.get("fact_updates") or [],
+        "pending_change_classifications": report.get("change_classifications") or {},
         "policy": {
             "objective_facts": "automatic",
             "ambiguous_legal_or_procedural_changes": "quarantine_and_review",

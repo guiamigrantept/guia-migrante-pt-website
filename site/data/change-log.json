@@ -2,6 +2,57 @@
   "version": 1,
   "changes": [
     {
+      "time": "2026-12-20T22:18:32Z",
+      "source_id": "src_5d9fd6dbb527",
+      "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
+      "state": "baseline_seeded_from_verified_official_listing",
+      "reason": "https://justica.gov.pt/Servicos?organismo=IRN&tematica=Registos"
+    },
+    {
+      "time": "2026-12-20T22:15:59Z",
+      "state": "invalid_baselines_rejected",
+      "source_ids": [
+        "src_d7d25428293c"
+      ],
+      "reason": "temporary WAF/maintenance/cookie-only content cannot be a baseline"
+    },
+    {
+      "time": "2026-12-20T22:15:59Z",
+      "source_id": "src_f85f411871fc",
+      "url": "https://www.sns24.gov.pt/pt/servico/servico-telefonico-de-callback",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/saude-completa.html",
+        "saude-completa.html"
+      ],
+      "candidate_sha256": "70062185322c5b41c0d5c58a09396db74837eb415bb7357b5412829601c2386d",
+      "diff_excerpt": "-Vm0weE5GWXhXWGxTV0d4VVYwZFNUMVpzWkc5V1ZteHlXa2M1YW1KSVFsaFpWVnBQVm0xS1IxWnFUbGROYmxGM1dWUkJlRmRXUm5KYVJtaG9UVlZ3VlZkV1dtRlRNazV6Vkc1V2FWSnRVbkJXYTFwaFYxWmtWMVZyWkZWTlZYQXdWa2QwYzFaWFNrZFRiR2hYWVd0YVRGWXhXbXRqYkZweldrZHdUbFpVVmtsV2JHTXhWakZrU0ZOc2FHeFRSVXBoV1ZSR1lVMHhjRWhsUm5Cc1VteGFlVlF4V21GVWJVcEdZMFJXV0ZZelVsaFpha1poVjBaT2RWUnRjRlJTVlhCb1YxZDBZVk15Vm5OVmJsSnNVak5TV0ZadGN6RldiRnBZVFZWa1ZXSkdjRmRaTUZaaFZqRktSbGRzVWxaV1JYQklWV3BHZDFKc2NFZFZiV3hwWVRCd1lWWXhaREJaVmtwMFZWaG9WbGRIVWxsWmJYTXhZMnhXYzFWdVRsaFdia0pIVjJ0U1UxWXdNVlpqUldoWFRXNVNhRlpxUVhoV01rNUpWMnhhYkdFelFsVlhWRWw0VXpGS2RGTnJaR0ZTTW1odlZGVm9RMDFzV25STldHUlZUV3RzTlZaV2FHOWhiRXAwWVVVNVYySkhVbFJaYWtaVFYwZFNTVlJyT1dsU2JGa3dWbXhqZDA1V1pFaFRiRnBxVTBkNFlWWnJWVEZVUmxwMFpVVjBXRkpzV25sYVZXUkhWakpLU1ZGclZsaFdSVzh3VjFaa1UxZEdVbkpoUjNSVFlYcFdVRlpYTUhkT1ZUQjRWMWhvWVZOSFVsWlVWbHBMWld4c2NWUnRPV2hXYTNCNlZUSjRUMWRzV1hwVmEzaGFUVlp3ZWxsNlJtRmtSa3AwWTBaT2FWWnJjRnBXYWtvd1ZURlZlVkpzV2s1V2JXaHpWVzAxUTFZeFVsZGFSazVxWWtkNFdWcFZWbmRoTURGWVZXNW9WMkpZYUhaV2FrcEhUbXhhY2xac2FHbFNia0p2VjJ0U1IyRXhXWGhXYmxaWFlsVmFWRlJYTlc5VlJtUlhXa1JTV2xZeFdsaFdNV2h6WWtaS05tSkdWbHBoTWsweFZHdGFjMk5zWkhSUFZscFRZVEozTVZac1l6RlNNVnBYVjFod2FGSXdXbWhXYkZwM1ZVWmFkRTFWWkZOaVJrb3dXV3R"
+    },
+    {
+      "time": "2026-12-20T22:15:59Z",
+      "source_id": "src_d771f142ded7",
+      "url": "https://www.sns24.gov.pt/pt/guia/direitos-e-deveres-do-utente",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/saude-completa.html",
+        "saude-completa.html"
+      ],
+      "candidate_sha256": "11fbb79e97af30d06881aad6e7fd01fc80972c004af16a8163cbc0fcaf37860d",
+      "diff_excerpt": "-Vm0weE5GWXhXWGxTV0d4VVYwZFNUMVpzWkc5V1ZteHlXa2M1YW1KSVFsaFpWVnBQVm0xS1IxWnFUbGROYmxGM1dWUkJlRmRXUm5KYVJtaG9UVlZ3VlZkV1dtRlRNazV6Vkc1V2FWSnRVbkJXYTFwaFYxWmtWMVZyWkZWTlZYQXdWa2QwYzFaWFNrZFRiR2hYWVd0YVRGWXhXbXRqYkZweldrZHdUbFpVVmtsV2JHTXhWakZrU0ZOc2FHeFRSVXBoV1ZSR1lVMHhjRWhsUm5Cc1VteGFlVlF4V21GVWJVcEdZMFJXV0ZZelVsaFpha1poVjBaT2RWUnRjRlJTVlhCb1YxZDBZVk15Vm5OVmJsSnNVak5TV0ZadGN6RldiRnBZVFZWa1ZXSkdjRmRaTUZaaFZqRktSbGRzVWxaV1JYQklWV3BHZDFKc2NFZFZiV3hwWVRCd1lWWXhaREJaVmtwMFZWaG9WbGRIVWxsWmJYTXhZMnhXYzFWdVRsaFdia0pIVjJ0U1UxWXdNVlpqUldoWFRXNVNhRlpxUVhoV01rNUpWMnhhYkdFelFsVlhWRWw0VXpGS2RGTnJaR0ZTTW1odlZGVm9RMDFzV25STldHUlZUV3RzTlZaV2FHOWhiRXAwWVVVNVYySkhVbFJaYWtaVFYwZFNTVlJyT1dsU2JGa3dWbXhqZDA1V1pFaFRiRnBxVTBkNFlWWnJWVEZVUmxwMFpVVjBXRkpzV25sYVZXUkhWakpLU1ZGclZsaFdSVzh3VjFaa1UxZEdVbkpoUjNSVFlYcFdVRlpYTUhkT1ZUQjRWMWhvWVZOSFVsWlVWbHBMWld4c2NWUnRPV2hXYTNCNlZUSjRUMWRzV1hwVmEzaGFUVlp3ZWxsNlJtRmtSa3AwWTBaT2FWWnJjRnBXYWtvd1ZURlZlVkpzV2s1V2JXaHpWVzAxUTFZeFVsZGFSazVxWWtkNFdWcFZWbmRoTURGWVZXNW9WMkpZYUhaV2FrcEhUbXhhY2xac2FHbFNia0p2VjJ0U1IyRXhXWGhXYmxaWFlsVmFWRlJYTlc5VlJtUlhXa1JTV2xZeFdsaFdNV2h6WWtaS05tSkdWbHBoTWsweFZHdGFjMk5zWkhSUFZscFRZVEozTVZac1l6RlNNVnBYVjFod2FGSXdXbWhXYkZwM1ZVWmFkRTFWWkZOaVJrb3dXV3R"
+    },
+    {
+      "time": "2026-12-20T22:15:51Z",
+      "source_id": "src_c56963332c91",
+      "url": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "state": "changed_pending_review",
+      "pages": [
+        "carta-conducao.html",
+        "en/carta-conducao.html"
+      ],
+      "candidate_sha256": "b9462bac6bd94c3b82283142e140b0855aa797f8e33c053c38b0b4934ed515da",
+      "diff_excerpt": "-06.03.2026\n+19.10.2026\n+Pedir a segunda via da carta de condução\n-Pedir a segunda via da carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
+    },
+    {
       "time": "2026-12-20T17:58:20Z",
       "source_id": "src_5d9fd6dbb527",
       "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
@@ -3028,69 +3079,6 @@
       ],
       "candidate_sha256": "be0ef6bd072a7490849b80ad5ad5149f737907c0ca059e1627f344cdec553bf0",
       "diff_excerpt": "-Serviços\n-Pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada\n-Atualizado em\n-27.03.2026\n-Nesta página\n-Sobre este serviço\n-Canais de atendimento\n-Quem pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Quando pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Onde pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Como pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-O que precisa para pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Prazo\n-Qual o preço pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Outras informações\n-Conteúdos relacionados\n-Entidade responsável\n-Informações sobre como e onde realizar o pedido de visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada c"
-    },
-    {
-      "time": "2026-12-13T22:07:59Z",
-      "source_id": "src_98fc5f38477c",
-      "url": "https://www.gov.pt/servicos/pedir-o-rendimento-social-de-insercao",
-      "state": "changed_pending_review",
-      "pages": [
-        "apoios-sociais.html"
-      ],
-      "candidate_sha256": "b385b38539fda2a5ba4d2b65fc8e3dc059c7537d4e244545f7dd85ec10acb1d4",
-      "diff_excerpt": "-14.09.2026\n+19.10.2026\n-O serviço \"Pedir o Rendimento Social de Inserção\" é da responsabilidade da entidade Instituto da Segurança Social.\n+O serviço \"Pedir o Rendimento Social de Inserção\" é da responsabilidade da entidade Instituto da Segurança Social. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
-    },
-    {
-      "time": "2026-12-13T22:07:59Z",
-      "source_id": "src_5677a3a829ee",
-      "url": "https://www.gov.pt/servicos/pedir-o-reconhecimento-de-graus-academicos-e-diplomas-de-ensino-superior-estrangeiros",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/qualificacoes.html",
-        "qualificacoes.html"
-      ],
-      "candidate_sha256": "76725b80b1ef53819e6fe5f4c299b5b45736cf769bb73d69306bf482e33aa9bb",
-      "diff_excerpt": "-08.05.2026\n+19.10.2026\n-O serviço \"Pedir o reconhecimento de graus académicos e diplomas de ensino superior estrangeiros\" é da responsabilidade da entidade Direção-Geral do Ensino Superior.\n+O serviço \"Pedir o reconhecimento de graus académicos e diplomas de ensino superior estrangeiros\" é da responsabilidade da entidade Direção-Geral do Ensino Superior. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
-    },
-    {
-      "time": "2026-12-13T22:07:58Z",
-      "source_id": "src_0d3e737b44ae",
-      "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular",
-      "state": "changed_pending_review",
-      "pages": [
-        "dia-a-dia.html",
-        "en/dia-a-dia.html",
-        "en/index.html",
-        "index.html"
-      ],
-      "candidate_sha256": "071eb6b0b43ee900a4325e4d805468f41625d8b07daffe29d7c6e31d8a0f0045",
-      "diff_excerpt": "-01.09.2026\n+19.10.2026\n-O serviço \"Pedir o Número de Identificação Fiscal (NIF) para pessoa singular\" é da responsabilidade da entidade Autoridade Tributária e Aduaneira.\n+O serviço \"Pedir o Número de Identificação Fiscal (NIF) para pessoa singular\" é da responsabilidade da entidade Autoridade Tributária e Aduaneira. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
-    },
-    {
-      "time": "2026-12-13T22:07:58Z",
-      "source_id": "src_b223c78629bb",
-      "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-da-seguranca-social-niss-",
-      "state": "changed_pending_review",
-      "pages": [
-        "dia-a-dia.html",
-        "en/dia-a-dia.html",
-        "en/index.html",
-        "index.html"
-      ],
-      "candidate_sha256": "74d17153a2c15acbc53122878c7fc9e2624348b5bab8ac9fe2b84d2e6f4c9d4f",
-      "diff_excerpt": "-03.09.2026\n+19.10.2026\n-O serviço \"Pedir o Número de Identificação da Segurança Social (NISS)\" é da responsabilidade da entidade Instituto da Segurança Social.\n+O serviço \"Pedir o Número de Identificação da Segurança Social (NISS)\" é da responsabilidade da entidade Instituto da Segurança Social. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
-    },
-    {
-      "time": "2026-12-13T22:07:58Z",
-      "source_id": "src_b4ac6b5d98df",
-      "url": "https://www.gov.pt/servicos/pedir-informacoes-a-autoridade-para-as-condicoes-do-trabalho-act-",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/trabalho-direitos.html",
-        "trabalho-direitos.html"
-      ],
-      "candidate_sha256": "41e9f665c7183cdf6666b1b6db5d68b4c59645949d1e91281639a49e6209529e",
-      "diff_excerpt": "-09.11.2026\n+10.11.2026\n-O serviço \"Pedir informações à Autoridade para as Condições do Trabalho (ACT)\" é da responsabilidade da entidade Autoridade para as Condições do Trabalho.\n+O serviço \"Pedir informações à Autoridade para as Condições do Trabalho (ACT)\" é da responsabilidade da entidade Autoridade para as Condições do Trabalho. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
     }
   ]
 }

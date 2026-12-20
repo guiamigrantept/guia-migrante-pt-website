@@ -148,6 +148,24 @@ def update_facts(url,text,facts,changes):
   if m and 1<=int(m.group(1))<=100: set_fact(facts,changes,'combined_id_locations',int(m.group(1)),url)
 def write_snap(path,src,final,text,h,ts,method): path.write_text(json.dumps({'url':src['url'],'final_url':final,'sha256':h,'checked_at':ts,'fetch_method':method,'text':text},ensure_ascii=False),encoding='utf-8')
 
+LEGISLATIVE_CHANGE_TERMS = re.compile(
+    r"\b(lei\s+n\.?º?|decreto[- ]lei|decreto\s+regulamentar|portaria|regulamento|diretiva|regulamento\s+ue|diário\s+da\s+república|diario\s+da\s+republica|artigo\s+\d+|n\.?º?\s*\d{1,4}/\d{4})\b",
+    re.I,
+)
+ADMINISTRATIVE_CHANGE_TERMS = re.compile(
+    r"\b(prazo|documentos?|requerimento|procedimento|procedimentos|taxa|pagamento|elegibilidade|requisitos?|formulário|formulario|agendamento|renovação|renovacao|validade|submissão|submissao|marcação|marcacao|appointment|deadline|fee|application|eligibility)\b",
+    re.I,
+)
+
+def classify_change(src, diff):
+    domain = (src.get('domain') or '').lower()
+    if domain == 'diariodarepublica.pt' or LEGISLATIVE_CHANGE_TERMS.search(diff):
+        return 'legislative_regulatory'
+    if ADMINISTRATIVE_CHANGE_TERMS.search(diff):
+        return 'administrative_procedural'
+    return 'technical_editorial_candidate'
+
+
 def main():
  sources=registry(); Path('monitor/sources.json').write_text(json.dumps({'version':4,'sources':sources},ensure_ascii=False,indent=2),encoding='utf-8')
  spath=SITE/'data/source-status.json'; fpath=SITE/'data/facts.json'; lpath=SITE/'data/change-log.json'
@@ -165,8 +183,9 @@ def main():
     cp.unlink(missing_ok=True); status.setdefault('sources',{})[i]={'url':src['url'],'domain':src['domain'],'state':'healthy','checked_at':ts,'changed_at':None,'pages':src['pages'],'required':src['required'],'fetch_method':method}; continue
    is_rel,diff=relevant(src,old.get('text',''),text); update_facts(src['url'],text,facts,fact_changes)
    if is_rel:
-    write_snap(cp,src,final,text,h,ts,method); changed.append(i); status.setdefault('sources',{})[i]={'url':src['url'],'domain':src['domain'],'state':'changed_pending_review','checked_at':ts,'changed_at':prev.get('changed_at') or ts,'pages':src['pages'],'required':src['required'],'fetch_method':method,'candidate_sha256':h,'diff_excerpt':diff}
-    if prev.get('candidate_sha256')!=h: log['changes'].insert(0,{'time':ts,'source_id':i,'url':src['url'],'state':'changed_pending_review','pages':src['pages'],'candidate_sha256':h,'diff_excerpt':diff[:1200]})
+    change_class=classify_change(src,diff)
+    write_snap(cp,src,final,text,h,ts,method); changed.append(i); status.setdefault('sources',{})[i]={'url':src['url'],'domain':src['domain'],'state':'changed_pending_review','change_class':change_class,'review_required':True,'checked_at':ts,'changed_at':prev.get('changed_at') or ts,'pages':src['pages'],'required':src['required'],'fetch_method':method,'candidate_sha256':h,'diff_excerpt':diff}
+    if prev.get('candidate_sha256')!=h: log['changes'].insert(0,{'time':ts,'source_id':i,'url':src['url'],'state':'changed_pending_review','change_class':change_class,'review_required':True,'pages':src['pages'],'candidate_sha256':h,'diff_excerpt':diff[:1200]})
    else:
     write_snap(bp,src,final,text,h,ts,method); cp.unlink(missing_ok=True); status.setdefault('sources',{})[i]={'url':src['url'],'domain':src['domain'],'state':'healthy','checked_at':ts,'changed_at':None,'pages':src['pages'],'required':src['required'],'fetch_method':method,'note':'non-relevant source change accepted automatically'}
   except SourceRemovedError as e:
@@ -223,5 +242,9 @@ def main():
  coverage=complete and not critical
  status.update(version=4,blocked_pages={k:sorted(set(v)) for k,v in blocked.items()},generated_at=now(),baseline_complete=complete,coverage_ok=coverage,summary={'checked':len(sources),'required_sources':len(req),'new_baselines':baseline,'relevant_changes':len(set(changed)),'blocked_pages':len(blocked),'errors':len(errors),'critical_errors':len(critical),'missing_required':len(missing),'pending_required_baselines':len(pending_required),'fact_updates':len(fact_changes),'browser_fallback_available':bool(chrome())})
  spath.write_text(json.dumps(status,ensure_ascii=False,indent=2),encoding='utf-8'); fpath.write_text(json.dumps(facts,ensure_ascii=False,indent=2),encoding='utf-8'); log['changes']=log.get('changes',[])[:300]; lpath.write_text(json.dumps(log,ensure_ascii=False,indent=2),encoding='utf-8')
- report={'generated_at':now(),'baseline_complete':complete,'coverage_ok':coverage,'browser_fallback_available':bool(chrome()),'required_sources':len(req),'missing_required':missing,'pending_required_baselines':sorted(pending_required),'changed_sources':sorted(set(changed)),'blocked_pages':status['blocked_pages'],'errors':errors,'critical_errors':critical,'fact_updates':fact_changes}; Path('monitor/report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); print(json.dumps(status['summary'],ensure_ascii=False))
+ class_counts={}
+ for entry in status.get('sources',{}).values():
+  if entry.get('state')=='changed_pending_review':
+   key=entry.get('change_class','unclassified'); class_counts[key]=class_counts.get(key,0)+1
+ report={'generated_at':now(),'baseline_complete':complete,'coverage_ok':coverage,'browser_fallback_available':bool(chrome()),'required_sources':len(req),'missing_required':missing,'pending_required_baselines':sorted(pending_required),'changed_sources':sorted(set(changed)),'change_classifications':class_counts,'blocked_pages':status['blocked_pages'],'errors':errors,'critical_errors':critical,'fact_updates':fact_changes}; Path('monitor/report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); print(json.dumps(status['summary'],ensure_ascii=False))
 if __name__=='__main__': main()

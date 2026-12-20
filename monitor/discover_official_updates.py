@@ -23,8 +23,11 @@ SOURCES = [
     {"name": "AIMA", "indexes": ["https://aima.gov.pt/pt/noticias", "https://aima.gov.pt/"], "host": "aima.gov.pt", "prefixes": ["/pt/noticias/"]},
     {"name": "gov.pt", "indexes": ["https://www.gov.pt/", "https://www.gov.pt/noticias"], "host": "www.gov.pt", "prefixes": ["/noticias/"]},
     {"name": "Justiça", "indexes": ["https://justica.gov.pt/", "https://justica.gov.pt/Noticias"], "host": "justica.gov.pt", "prefixes": ["/Noticias/", "/justicagovpt/ModuleID/"]},
-    {"name": "IRN", "indexes": ["https://irn.justica.gov.pt/", "https://irn.justica.gov.pt/Noticias-do-IRN"], "host": "irn.justica.gov.pt", "prefixes": ["/Noticias-do-IRN/"]},
 ]
+
+# IRN discovery is intentionally excluded from automated scraping. The IRN legal notice
+# prohibits web scraping; its linked pages are checked for HTTP availability only by
+# monitor_sources.py. IRN news must be reviewed through authorized/public channels.
 
 RELEVANT_TERMS = {
     "aima", "residência", "residencia", "renovação", "renovacao", "cartão", "cartao", "título", "titulo",
@@ -55,7 +58,7 @@ def chrome() -> str | None:
 def fetch_html(url: str) -> str:
     err = None
     try:
-        response = requests.get(url, timeout=(10, 35), allow_redirects=True, headers={"User-Agent": UA, "Accept": "text/html,*/*;q=0.8"})
+        response = requests.get(url, timeout=(20, 60), allow_redirects=True, headers={"User-Agent": UA, "Accept": "text/html,*/*;q=0.8"})
         response.raise_for_status()
         if len(response.text) >= 500:
             return response.text
@@ -68,7 +71,7 @@ def fetch_html(url: str) -> str:
         raise RuntimeError(f"primary fetch failed: {err}; browser fallback unavailable")
     proc = subprocess.run(
         [browser, "--headless=new", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage", "--disable-background-networking", "--dump-dom", url],
-        stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=70,
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=90,
     )
     raw = proc.stdout.decode("utf-8", errors="replace")
     if proc.returncode or len(raw) < 500:

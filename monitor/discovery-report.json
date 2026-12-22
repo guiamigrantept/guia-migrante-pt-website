@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:26:31Z",
+  "generated_at": "2026-12-22T00:40:59Z",
   "ok": false,
   "partial_ok": true,
   "sources_total": 4,
@@ -8,7 +8,7 @@
     {
       "source": "AIMA",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "index": "https://aima.gov.pt/pt/noticias",
       "fallback_errors": [],
       "error": null
@@ -38,8 +38,22 @@
       "error": "https://irn.justica.gov.pt/: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://irn.justica.gov.pt/']' timed out after 70 seconds | https://irn.justica.gov.pt/Noticias-do-IRN: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--disable-background-networking', '--dump-dom', 'https://irn.justica.gov.pt/Noticias-do-IRN']' timed out after 70 seconds"
     }
   ],
-  "count": 7,
-  "new_updates": [],
+  "count": 8,
+  "new_updates": [
+    {
+      "source": "AIMA",
+      "title": "Programa Integrar para a Construção abre candidaturas ao 2.º ciclo formativo",
+      "date": "2026-12-21",
+      "url": "https://aima.gov.pt/pt/noticias/programa-integrar-para-a-construcao-abre-candidaturas-ao-2-o-ciclo-formativo",
+      "pages": [
+        "atualizacoes.html",
+        "integracao.html",
+        "trabalho.html"
+      ],
+      "summary_pt": "Nova informação oficial publicada por AIMA com potencial impacto em procedimentos ou direitos de pessoas migrantes em Portugal. Confirme os detalhes na fonte oficial.",
+      "summary_en": "New official information published by AIMA that may affect procedures or rights for migrants in Portugal. Check the official source for details."
+    }
+  ],
   "error": "one or more official update indexes failed; fallbacks attempted and last known-good entries retained",
   "rejected_mismatched_updates": []
 }

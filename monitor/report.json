@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:30:42Z",
+  "generated_at": "2026-12-23T10:05:24Z",
   "baseline_complete": true,
   "coverage_ok": true,
   "browser_fallback_available": true,
@@ -50,7 +50,6 @@
     "src_c71b71d3bfa4",
     "src_cba148b16793",
     "src_d047de31a87b",
-    "src_d771f142ded7",
     "src_e5000174ce7b",
     "src_e7caf78e6e2a",
     "src_e83566f7adcc",
@@ -58,7 +57,6 @@
     "src_ed371aefaa82",
     "src_f52860abec7d",
     "src_f6b1ed8a92fe",
-    "src_f85f411871fc",
     "src_f95c7a71032d"
   ],
   "blocked_pages": {
@@ -127,9 +125,25 @@
     "portugues.html": [
       "src_c32f3c43a12c"
     ],
+    "en/situacoes-urgentes.html": [
+      "src_719747d5f007"
+    ],
+    "situacoes-urgentes.html": [
+      "src_20e086ae3712",
+      "src_719747d5f007"
+    ],
     "longa-duracao.html": [
       "src_52321d8bd72b",
       "src_c71b71d3bfa4"
+    ],
+    "en/mudanca-saida.html": [
+      "src_348272c45029"
+    ],
+    "mudanca-saida.html": [
+      "src_348272c45029"
+    ],
+    "protecao-temporaria.html": [
+      "src_c19276c8aef5"
     ],
     "consumidor.html": [
       "src_ed371aefaa82"
@@ -139,9 +153,7 @@
       "src_94e2ebb14db9",
       "src_a21e2f4e0949",
       "src_b8fe052c05da",
-      "src_d771f142ded7",
-      "src_e83566f7adcc",
-      "src_f85f411871fc"
+      "src_e83566f7adcc"
     ],
     "en/escola-familias.html": [
       "src_2e5a8d9c1488"
@@ -175,30 +187,14 @@
       "src_b4112d074e22",
       "src_b4ac6b5d98df"
     ],
-    "protecao-temporaria.html": [
-      "src_c19276c8aef5"
-    ],
     "independente-empreendedor.html": [
       "src_ad5fd491e054",
       "src_c1912bc0f3da"
-    ],
-    "en/mudanca-saida.html": [
-      "src_348272c45029"
-    ],
-    "mudanca-saida.html": [
-      "src_348272c45029"
     ],
     "discriminacao-apoio.html": [
       "src_719747d5f007"
     ],
     "en/discriminacao-apoio.html": [
-      "src_719747d5f007"
-    ],
-    "en/situacoes-urgentes.html": [
-      "src_719747d5f007"
-    ],
-    "situacoes-urgentes.html": [
-      "src_20e086ae3712",
       "src_719747d5f007"
     ],
     "dia-a-dia.html": [
@@ -217,9 +213,7 @@
     ],
     "en/saude-completa.html": [
       "src_5c470c1c6222",
-      "src_94e2ebb14db9",
-      "src_d771f142ded7",
-      "src_f85f411871fc"
+      "src_94e2ebb14db9"
     ],
     "apoios-sociais.html": [
       "src_77ef0713e4c1",
@@ -302,7 +296,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
+      "failure_count": 446,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /documents/respostas-perguntas-frequentes-informacoes-032026.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -313,7 +307,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 243,
+      "failure_count": 244,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/2362d0cee2-1738969731/faqs-acolhimento_site-aima.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -324,7 +318,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
+      "failure_count": 446,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/65bdef72e3-1738778874/pi_portugues.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -335,7 +329,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 243,
+      "failure_count": 244,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/ae8d126274-1750428776/lei-27.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -346,8 +340,8 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 58,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='anacom.pt', port=443): Max retries exceeded with url: /render.jsp?contentId=1825544 (Caused by ConnectTimeoutError(<HTTPSConnection(host='anacom.pt', port=443) at 0x7f50933641a0>, 'Connection to anacom.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 59,
+      "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://anacom.pt/render.jsp?contentId=1825544; browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_1d0d8bb32004",
@@ -357,8 +351,8 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 58,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='anacom.pt', port=443): Max retries exceeded with url: /render.jsp?contentId=1842813 (Caused by ConnectTimeoutError(<HTTPSConnection(host='anacom.pt', port=443) at 0x7f5093367380>, 'Connection to anacom.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 59,
+      "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://anacom.pt/render.jsp?contentId=1842813; browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_65c308f94048",
@@ -368,8 +362,8 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x7f50933743e0>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 446,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x7f0c6e1f96a0>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_32f173d0d4e1",
@@ -555,7 +549,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 264,
+      "failure_count": 265,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -566,7 +560,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
+      "failure_count": 446,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -577,7 +571,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
+      "failure_count": 446,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -588,7 +582,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
+      "failure_count": 446,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -599,7 +593,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 257,
+      "failure_count": 258,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -650,7 +644,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 264,
+      "failure_count": 265,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -661,7 +655,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -672,7 +666,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -683,7 +677,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -694,7 +688,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -705,7 +699,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -716,7 +710,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -727,7 +721,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Apresentar-queixa; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -738,7 +732,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -749,7 +743,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -760,7 +754,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Pedir-apoio-judiciario; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -771,7 +765,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Protecao-juridica; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -782,7 +776,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -793,7 +787,7 @@
       "required": true,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 28,
+      "failure_count": 29,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/servicos/registar-nascimento; browser fallback failed: browser-rendered source text too short"
     },
     {
@@ -804,8 +798,8 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f5093299850>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 446,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f0c6e263950>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_f52b4b71ccfa",
@@ -815,8 +809,8 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 264,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f5093298680>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 265,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f0c6e1f8860>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     {
       "id": "src_bede7315e9ef",
@@ -826,7 +820,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 31,
+      "failure_count": 32,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/faq/faqs-reconhecimento-de-graus-e-diplomas (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -837,7 +831,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 31,
+      "failure_count": 32,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/pagina/reconhecimento?canal=Sou-Estudante (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -858,7 +852,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
+      "failure_count": 446,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -869,7 +863,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 263,
+      "failure_count": 264,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -880,7 +874,7 @@
       "required": false,
       "had_baseline": false,
       "kind": "fetch_error",
-      "failure_count": 445,
+      "failure_count": 446,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -891,7 +885,7 @@
       "required": false,
       "had_baseline": true,
       "kind": "fetch_error",
-      "failure_count": 19,
+      "failure_count": 20,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://www.parlamento.pt/Parlamento/Paginas/entidades-administrativas-independentes.aspx; browser fallback skipped for repeatedly failing optional source"
     },
     {
@@ -915,6 +909,16 @@
       "error": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
     },
     {
+      "id": "src_2b928469124c",
+      "url": "https://simuladorprecos.erse.pt/",
+      "domain": "simuladorprecos.erse.pt",
+      "risk": "medium",
+      "required": false,
+      "had_baseline": true,
+      "kind": "temporary_source_response",
+      "error": "ERSE cookie-only render ignored; last known-good simulator baseline retained"
+    },
+    {
       "id": "src_bcb6fdeda2b8",
       "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
       "domain": "www.gov.pt",
@@ -933,26 +937,6 @@
       "had_baseline": true,
       "kind": "temporary_source_response",
       "error": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "id": "src_b65c4147496a",
-      "url": "https://www.seg-social.pt/documents/10152/729656/LINHA%2BNACIONAL%2BDE%2BEMERG%C3%8ANCIA%2BSOCIAL%2B-%2B144%2BLNES/597f3fad-9e5a-46ac-991d-9d375fb4610e",
-      "domain": "www.seg-social.pt",
-      "risk": "medium",
-      "required": false,
-      "had_baseline": true,
-      "kind": "temporary_source_response",
-      "error": "transient response rejected; last committed known-good baseline retained"
-    },
-    {
-      "id": "src_5e43ca0ff104",
-      "url": "https://www.seg-social.pt/",
-      "domain": "www.seg-social.pt",
-      "risk": "medium",
-      "required": false,
-      "had_baseline": true,
-      "kind": "temporary_source_response",
-      "error": "transient response rejected; last committed known-good baseline retained"
     }
   ],
   "critical_errors": [],

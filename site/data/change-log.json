@@ -2,6 +2,156 @@
   "version": 1,
   "changes": [
     {
+      "time": "2026-12-25T10:45:16Z",
+      "source_id": "src_5d9fd6dbb527",
+      "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
+      "state": "baseline_seeded_from_verified_official_listing",
+      "reason": "https://justica.gov.pt/Servicos?organismo=IRN&tematica=Registos"
+    },
+    {
+      "time": "2026-12-25T10:45:10Z",
+      "state": "invalid_baselines_rejected",
+      "source_ids": [
+        "src_d7d25428293c"
+      ],
+      "reason": "temporary WAF/maintenance/cookie-only content cannot be a baseline"
+    },
+    {
+      "time": "2026-12-25T10:45:10Z",
+      "source_id": "src_ea8e3c5afeca",
+      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2026-12-25T10:45:10Z",
+      "source_id": "src_bcb6fdeda2b8",
+      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2026-12-25T10:45:10Z",
+      "source_id": "src_62896b90e5a4",
+      "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2026-12-25T10:45:10Z",
+      "source_id": "src_cba148b16793",
+      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2026-12-25T10:45:10Z",
+      "source_id": "src_2b7fd322021d",
+      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2026-12-25T10:45:10Z",
+      "source_id": "src_87d4fe096076",
+      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2026-12-25T10:45:01Z",
+      "source_id": "src_c56963332c91",
+      "url": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "state": "changed_pending_review",
+      "pages": [
+        "carta-conducao.html",
+        "en/carta-conducao.html"
+      ],
+      "candidate_sha256": "291b6d772edec531534f028f5614fcbec58f617074169c1e871ae909def6b80b",
+      "diff_excerpt": "-06.03.2026\n+19.10.2026\n+Substituir a carta de condução\n+Pedir a segunda via da carta de condução\n-Pedir a segunda via da carta de condução\n-Substituir a carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+    },
+    {
+      "time": "2026-12-25T10:45:00Z",
+      "source_id": "src_62896b90e5a4",
+      "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
+      "state": "changed_pending_review",
+      "pages": [
+        "registos-civis.html"
+      ],
+      "candidate_sha256": "42d3f515edb10a4fffa407bac38b686b643f02fb6bab587d9e3c493be554729f",
+      "diff_excerpt": "-Serviços\n-Registar um nascimento no estrangeiro\n-Atualizado em\n-27.03.2026\n-Nesta página\n-Sobre este serviço\n-Canais de atendimento\n-Quem registar um nascimento no estrangeiro?\n-Quando registar um nascimento no estrangeiro?\n-Onde registar um nascimento no estrangeiro?\n-Como registar um nascimento no estrangeiro?\n-O que precisa para registar um nascimento no estrangeiro?\n-Prazo\n-Qual o preço registar um nascimento no estrangeiro?\n-Conteúdos relacionados\n-Entidade responsável\n-Informações sobre como e onde realizar o registo de nascimento no estrangeiro.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada canal\n-Cidadão com nacionalidade portuguesa residente no estrangeiro.\n-A qualquer momento, dentro do horário de atendimento.\n-Num Posto Consular português\n-Registo de nascimento no estrangeiro de cidadão com direito a nacionalidade portuguesa.\n-O registo de nascimento é feito:\n-Por inscrição, mediante declaração dos pais, (os quais devem estar inscritos nos serviços consulares);\n-ou\n-Por transcrição, com base em certidão de nascimento emitida pelas autoridades locais do país onde ocorreu o nascimento.\n-Bilhete de Identidade\n-ou\n-Certidão de nascimento dos pais, emitida"
+    },
+    {
+      "time": "2026-12-25T10:44:55Z",
+      "source_id": "src_cba148b16793",
+      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
+      "state": "changed_pending_review",
+      "pages": [
+        "altamente-qualificado.html"
+      ],
+      "candidate_sha256": "9a405ec5d0cbc0505e5288cc65633aa083a5187bb5bc2a2822bf65a6327ef9ea",
+      "diff_excerpt": "-Serviços\n-Pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada\n-Atualizado em\n-27.03.2026\n-Nesta página\n-Sobre este serviço\n-Canais de atendimento\n-Quem pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Quando pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Onde pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Como pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-O que precisa para pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Prazo\n-Qual o preço pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Outras informações\n-Conteúdos relacionados\n-Entidade responsável\n-Informações sobre como e onde realizar o pedido de visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada c"
+    },
+    {
+      "time": "2026-12-25T10:44:49Z",
+      "source_id": "src_b8fe052c05da",
+      "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
+      "state": "changed_pending_review",
+      "pages": [
+        "saude-completa.html"
+      ],
+      "candidate_sha256": "bd8083ee86107ff1675973cd5564cb81d3b53ff33f9f5cedaf4db292fadae48b",
+      "diff_excerpt": "-05.06.2025\n+19.10.2026\n+Consultar a área pessoal do portal SNS 24\n-Consultar a área pessoal do portal SNS 24\n-O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde.\n+O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+    },
+    {
+      "time": "2026-12-25T10:44:43Z",
+      "source_id": "src_ea8e3c5afeca",
+      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
+      "state": "changed_pending_review",
+      "pages": [
+        "fora-de-portugal.html"
+      ],
+      "candidate_sha256": "93c6af7103f3e681dfd2925844e47bc6371e76fc736e8f069476bf5b0229c060",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: vistos e autorizações para entrar e viver em Portugal\n-Atualizado em\n-02/09/2026\n-Nesta página\n-Entrada e permanência em Portugal de cidadãos nacionais de países terceiros\n-Obtenção de vistos para entrar em Portugal\n-Autorização de residência para cidadãos estrangeiros\n-Apoio jurídico aos migrantes\n-Esta página pode estar desatualizada\n-O Serviço de Estrangeiros e Fronteiras (SEF) foi extinto em outubro de 2023 e substituído, em algumas competências, pela Agência para a Integração Migrações e Asilo (AIMA). Devido a esta alteração, os procedimentos podem estar desatualizados. Estamos a trabalhar em conjunto com a AIMA para atualizar o portal gov.pt.\n-Aceda ao portal da AIMA para consultar informação mais atualizada.\n-Condições que deve ter para entrar em Portugal\n-Para entrar em Portugal para efeitos de residência, deverá reunir as seguintes condições:\n-Ter o Passaporte com validade superior, a pelo menos três meses, à duração do tempo de permanência\n-Ter um visto válido e adequado à finalidade da estada -\n-alguns países estão isentos de visto para estadias de curta duração\n-Ter meios de subsistência suficientes para o período da estada\n-Não ter nenhum im"
+    },
+    {
+      "time": "2026-12-25T10:44:42Z",
+      "source_id": "src_87d4fe096076",
+      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/integracao.html",
+        "en/trabalho.html",
+        "integracao.html",
+        "trabalho.html"
+      ],
+      "candidate_sha256": "70d13ae193a1fa4042940d6a2c1848c4c299f4488a278f6a1eb297c10a60660a",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: trabalhar e criar um negócio em Portugal\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Trabalhar e criar um negócio em Portugal\n-Procurar emprego em Portugal\n-Trabalhar em Portugal - direitos e deveres\n-Criar um negócio em Portugal\n-Qualificação profissional, estágios e formação\n-Guias relacionados\n-Se é natural de um país fora do Espaço Económico Europeu e pretende exercer uma profissão em Portugal, vai precisar de um título de residência que lhe permita ter acesso ao emprego em território nacional.\n-Pode trabalhar por conta de outrem ou como trabalhador/a independente (por exemplo, como freelancer ou criar o seu próprio negócio). Para isso deve\n-pedir um visto de residência específico para atividade profissional subordinada ou atividade profissional independente\n-Nota\n-: O visto de residência para exercício de uma atividade profissional subordinada ou os vistos de curta duração e de estada temporária para trabalho sazonal dependem da existência de contrato de trabalho ou promessa de contrato de trabalho (que devem ser entregues logo no pedido de instrução do visto ainda no país de origem).\n-Para informações relacionadas com a situação de conflito na Ucrâni"
+    },
+    {
+      "time": "2026-12-25T10:44:41Z",
+      "source_id": "src_2b7fd322021d",
+      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/escola-familias.html",
+        "escola-familias.html"
+      ],
+      "candidate_sha256": "82e246f4108462e509bdfa3656ecdadb0d5bb03a7684856edbd782d6229ecb82",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: ensino em Portugal para crianças, jovens e adultos\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Ensino em Portugal para crianças, jovens e adultos\n-Sistema de ensino em Portugal\n-Educação das crianças e jovens refugiados\n-Oferta de Português Língua Não Materna (PLNM)\n-Ensino escolar e profissional para jovens e adultos\n-Recursos de apoio para alunos migrantes\n-Guias relacionados\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte a página \"Ucrânia: Informações e apoios disponíveis em Portugal\"\n-A educação está presente em todas as fases da vida. Caso esteja a considerar vir viver para Portugal, saiba que todas as pessoas têm direito à educação, bem como o acesso à formação profissional e contínua.\n-A entrada no ensino em Portugal só acontece a partir dos 3 anos. Caso pretenda saber quais os apoios existentes para as crianças menores de 3 anos, consulte o\n-Guia Prático Apoio à Família\n-Após completarem 3 anos, as crianças já podem ingressar no sistema educativo português, que está organizado em diferentes níveis:\n-Educação pré-escolar, frequentada por crianças entre os 3 e os 6 anos\n-1.º ciclo do ensino básico, do 1.º ao 4.º anos\n"
+    },
+    {
+      "time": "2026-12-25T10:44:40Z",
+      "source_id": "src_bcb6fdeda2b8",
+      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
+      "state": "changed_pending_review",
+      "pages": [
+        "saude-completa.html"
+      ],
+      "candidate_sha256": "a16735d34a8d47dd9926de656d7cf7739b93968840a2037a80f8919946f2f918",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: cuidados de saúde em Portugal\n-Atualizado em\n-23/06/2026\n-Nesta página\n-Cuidados de saúde em Portugal\n-Número de utente do Serviço Nacional de Saúde (SNS)\n-Cartão Europeu de Seguro de Doença (CESD)\n-Cuidados primários de saúde (centros de saúde)\n-Cuidados hospitalares\n-Saúde preventiva em Portugal\n-Lares residenciais em Portugal para idosos e pessoas com deficiência\n-Contactos de emergência em Portugal\n-Guias relacionados\n-Quer esteja a viver ou de viagem em Portugal, qualquer pessoa estrangeira que se sinta doente ou precise de qualquer tipo de cuidados de saúde, tem o direito a ser assistido num centro de saúde ou hospital.\n-Em Portugal, os cuidados de saúde no sistema público são prestados pelo Serviço Nacional de Saúde (SNS). Se tiver residência no país, com inscrição no SNS e no sistema da Segurança Social, tem ainda direito ao\n-Cartão Europeu de Seguro de Doença\n-, que pode utilizar numa estada temporária em qualquer Estado-membro da União Europeia.\n-Conheça os\n-direitos e deveres do utente no portal SNS24\n-, incluindo o\n-direito ao acompanhamento nos serviços de saúde\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte "
+    },
+    {
       "time": "2026-12-25T01:32:33Z",
       "source_id": "src_5d9fd6dbb527",
       "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
@@ -2955,133 +3105,6 @@
       ],
       "candidate_sha256": "ba47745029332eb325eb0242209e1a02342bd40ed981ace9fa50853b3888214d",
       "diff_excerpt": "-Consultar corpo diplomático acreditado em Lisboa\n+Consultar corpo diplomático acreditado em Portugal\n+Este serviço permite consultar informação sobre o corpo diplomático acreditado em Portugal, incluindo as missões diplomáticas e os representantes diplomáticos.\n-27.03.2026\n+30.11.2026\n-Sobre este serviço\n-Canais de atendimento\n-Quem consultar corpo diplomático acreditado em Lisboa?\n-Quando consultar corpo diplomático acreditado em Lisboa?\n-Onde consultar corpo diplomático acreditado em Lisboa?\n-Como consultar corpo diplomático acreditado em Lisboa?\n-Qual o preço consultar corpo diplomático acreditado em Lisboa?\n+Quem pode consultar\n+Como e onde se pode consultar\n-Informações e possibilidade de realizar\n-online\n-a consulta do corpo diplomático acreditado em Lisboa.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada canal\n-Qualquer cidadão.\n-A qualquer momento.\n-Através da Internet\n-Consulta da lista do corpo diplomático acreditado em Lisboa com todos os contactos das missões diplomáticas acreditadas em Portugal, incluindo:\n-Embaixadas\n-Consulados\n-Organizações internacionais com sede em Lisboa\n-Organizações internacionais com representação em Lisboa.\n-É gratuito.\n+Qua"
-    },
-    {
-      "time": "2026-12-20T12:48:18Z",
-      "source_id": "src_348272c45029",
-      "url": "https://www.gov.pt/servicos/alterar-a-morada-e-outros-dados-registados-na-seguranca-social",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/mudanca-saida.html",
-        "mudanca-saida.html"
-      ],
-      "candidate_sha256": "8f101903178988718e9b5bbb39a221ad3cb1b20d1a44c63878814f38d1e2d0aa",
-      "diff_excerpt": "-10.09.2026\n+19.10.2026\n-O serviço \"Alterar a morada e outros dados registados na Segurança Social\" é da responsabilidade da entidade Instituto da Segurança Social.\n+O serviço \"Alterar a morada e outros dados registados na Segurança Social\" é da responsabilidade da entidade Instituto da Segurança Social. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
-    },
-    {
-      "time": "2026-12-20T12:48:18Z",
-      "source_id": "src_ad5fd491e054",
-      "url": "https://www.gov.pt/servicos/abrir-atividade-nas-financas",
-      "state": "changed_pending_review",
-      "pages": [
-        "independente-empreendedor.html"
-      ],
-      "candidate_sha256": "59c6a500b5318871f52e84ae1a25646442ffb4a453d3e7a88e361daf15ece839",
-      "diff_excerpt": "-08.07.2026\n+18.12.2026\n-O serviço \"Abrir atividade nas finanças\" é da responsabilidade da entidade Autoridade Tributária e Aduaneira.\n+O serviço \"Abrir atividade nas finanças\" é da responsabilidade da entidade Autoridade Tributária e Aduaneira. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade.\n-Ir para a página da entidade\n+Ver portal da entidade"
-    },
-    {
-      "time": "2026-12-20T12:47:49Z",
-      "source_id": "src_2b928469124c",
-      "url": "https://simuladorprecos.erse.pt/",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/servicos-casa.html",
-        "servicos-casa.html"
-      ],
-      "candidate_sha256": "e4cd7ea61b769bbc9d5fc95321badfaba46a29e1c5769445bb7745bf1eddddf3",
-      "diff_excerpt": "-Compare os preços das ofertas comerciais de eletricidade e gás natural\n-O simulador de preços de energia da ERSE compara todas as ofertas comerciais disponíveis para os clientes de eletricidade (Baixa Tensão Normal) e de gás natural (Baixa Pressão) em Portugal continental.\n-Eletricidade\n-Gás Natural\n-Eletricidade e Gás Natural\n-Perguntas frequentes sobre este simulador ↗\n-Ofertas comerciais (CSV) - Atualizado em 18-12-2026 ↗\n-Boletim das ofertas comerciais de eletricidade ↗\n-Boletim das ofertas comerciais de gás natural ↗"
-    },
-    {
-      "time": "2026-12-20T05:33:55Z",
-      "source_id": "src_5d9fd6dbb527",
-      "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
-      "state": "baseline_seeded_from_verified_official_listing",
-      "reason": "https://justica.gov.pt/Servicos?organismo=IRN&tematica=Registos"
-    },
-    {
-      "time": "2026-12-20T05:31:23Z",
-      "state": "invalid_baselines_rejected",
-      "source_ids": [
-        "src_d7d25428293c"
-      ],
-      "reason": "temporary WAF/maintenance/cookie-only content cannot be a baseline"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_b223c78629bb",
-      "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-da-seguranca-social-niss-",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_0d3e737b44ae",
-      "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_b8fe052c05da",
-      "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_51345bfaef9d",
-      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_e9c2fda70bd4",
-      "url": "https://www.gov.pt/servicos/consultar-corpo-diplomatico-acreditado-em-lisboa",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_8066e6d33e60",
-      "url": "https://www.gov.pt/servicos/contactar-linha-telefonica-de-informacao-as-vitimas-de-violencia-domestica",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_20e086ae3712",
-      "url": "https://www.gov.pt/servicos/pedir-apoio-para-as-vitimas-de-trafico-de-pessoas",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_33c397772684",
-      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_e5000174ce7b",
-      "url": "https://www.gov.pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_62896b90e5a4",
-      "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-20T05:31:22Z",
-      "source_id": "src_07b86f035fc9",
-      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-trabalho-subordinado-ou-independente",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary maintenance/unavailable page ignored; last known-good baseline retained"
     }
   ]
 }

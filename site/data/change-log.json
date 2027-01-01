@@ -2,6 +2,344 @@
   "version": 1,
   "changes": [
     {
+      "time": "2027-01-01T07:00:44Z",
+      "source_id": "src_5d9fd6dbb527",
+      "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
+      "state": "baseline_seeded_from_verified_official_listing",
+      "reason": "https://justica.gov.pt/Servicos?organismo=IRN&tematica=Registos"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "source_id": "src_8fe207c2a621",
+      "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-atualizado-para-nacionais-da-uniao-europeia-ue-e-familiares",
+      "state": "non_substantive_change_accepted",
+      "reason": "only AIMA related-news teaser cards changed; the monitored article body is unchanged"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "source_id": "src_7c058712b7c1",
+      "url": "https://aima.gov.pt/pt/noticias/protecao-temporaria-para-pessoas-deslocados-da-ucrania-prorrogada-ate-2027",
+      "state": "non_substantive_change_accepted",
+      "reason": "only AIMA related-news teaser cards changed; the monitored article body is unchanged"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "source_id": "src_2b0880736b8a",
+      "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-certificados-e-cartoes-de-residencia-permanentes-de-nacionais-ue-e-familiares",
+      "state": "non_substantive_change_accepted",
+      "reason": "only AIMA related-news teaser cards changed; the monitored article body is unchanged"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "state": "invalid_baselines_rejected",
+      "source_ids": [
+        "src_d7d25428293c"
+      ],
+      "reason": "temporary WAF/maintenance/cookie-only content cannot be a baseline"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "source_id": "src_87d4fe096076",
+      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "source_id": "src_ea8e3c5afeca",
+      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "source_id": "src_bcb6fdeda2b8",
+      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2027-01-01T07:00:37Z",
+      "source_id": "src_2b7fd322021d",
+      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
+      "state": "temporary_source_response_ignored",
+      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
+    },
+    {
+      "time": "2027-01-01T07:00:29Z",
+      "source_id": "src_c56963332c91",
+      "url": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "state": "changed_pending_review",
+      "pages": [
+        "carta-conducao.html",
+        "en/carta-conducao.html"
+      ],
+      "candidate_sha256": "dd6776c200c3e8593e6d4412fcf31d0215c2dc66331e04fc7390173a87f26b84",
+      "diff_excerpt": "-06.03.2026\n+19.10.2026\n-Pedir a segunda via da carta de condução\n+Pedir a segunda via da carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+    },
+    {
+      "time": "2027-01-01T07:00:27Z",
+      "source_id": "src_42ae5fe404b9",
+      "url": "https://www.gov.pt/servicos/registar-um-nascimento",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/registos-civis.html",
+        "registos-civis.html"
+      ],
+      "candidate_sha256": "86b498a3efeb4bc1f8af1d33a324dc4db119728948ceaea182f8b1eb4359e479",
+      "diff_excerpt": "-Registar\n+Realizar serviço\n-25.06.2026\n+27.11.2026\n-Informação à sua medida\n-Quem pode registar um nascimento\n-Quando se pode registar um nascimento\n-Como e onde se pode registar um nascimento\n-Quanto tempo demora a receber o registo?\n+Quem pode realizar o serviço\n+Quando se pode realizar o serviço\n+Como e onde se pode realizar o serviço\n+Prazo\n-Informação à sua medida\n-Responda a um breve questionário e veja apenas a informação que lhe interessa.\n-de\n-Quem vai registar o nascimento?\n-Um ou ambos os pais\n-Outra pessoa\n-Anterior\n-Próximo\n-O serviço \"Registar um nascimento\" é da responsabilidade da entidade Instituto dos Registos e do Notariado.\n+O serviço \"Registar um nascimento\" é da responsabilidade da entidade Instituto dos Registos e do Notariado. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+    },
+    {
+      "time": "2027-01-01T07:00:18Z",
+      "source_id": "src_b8fe052c05da",
+      "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
+      "state": "changed_pending_review",
+      "pages": [
+        "saude-completa.html"
+      ],
+      "candidate_sha256": "2d9e96647de3e59db18580ee89a4a27f4f904321813fa36e46592126ceec06cd",
+      "diff_excerpt": "-05.06.2025\n+19.10.2026\n+Consultar a área pessoal do portal SNS 24\n+Obter o número nacional de utente do Serviço Nacional de Saúde (SNS)\n-Obter o número nacional de utente do Serviço Nacional de Saúde (SNS)\n-Consultar a área pessoal do portal SNS 24\n-O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde.\n+O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+    },
+    {
+      "time": "2027-01-01T07:00:12Z",
+      "source_id": "src_ea8e3c5afeca",
+      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
+      "state": "changed_pending_review",
+      "pages": [
+        "fora-de-portugal.html"
+      ],
+      "candidate_sha256": "06c81507e38ad4c6ad01f98746ab592030447420fbc1dcbd142f82dfb40afd70",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: vistos e autorizações para entrar e viver em Portugal\n-Atualizado em\n-02/09/2026\n-Nesta página\n-Entrada e permanência em Portugal de cidadãos nacionais de países terceiros\n-Obtenção de vistos para entrar em Portugal\n-Autorização de residência para cidadãos estrangeiros\n-Apoio jurídico aos migrantes\n-Esta página pode estar desatualizada\n-O Serviço de Estrangeiros e Fronteiras (SEF) foi extinto em outubro de 2023 e substituído, em algumas competências, pela Agência para a Integração Migrações e Asilo (AIMA). Devido a esta alteração, os procedimentos podem estar desatualizados. Estamos a trabalhar em conjunto com a AIMA para atualizar o portal gov.pt.\n-Aceda ao portal da AIMA para consultar informação mais atualizada.\n-Condições que deve ter para entrar em Portugal\n-Para entrar em Portugal para efeitos de residência, deverá reunir as seguintes condições:\n-Ter o Passaporte com validade superior, a pelo menos três meses, à duração do tempo de permanência\n-Ter um visto válido e adequado à finalidade da estada -\n-alguns países estão isentos de visto para estadias de curta duração\n-Ter meios de subsistência suficientes para o período da estada\n-Não ter nenhum im"
+    },
+    {
+      "time": "2027-01-01T07:00:10Z",
+      "source_id": "src_87d4fe096076",
+      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/integracao.html",
+        "en/trabalho.html",
+        "integracao.html",
+        "trabalho.html"
+      ],
+      "candidate_sha256": "d0db321da42dd0153cc016da510514dea4fe13d031cbc52d8014189e63812fa4",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: trabalhar e criar um negócio em Portugal\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Trabalhar e criar um negócio em Portugal\n-Procurar emprego em Portugal\n-Trabalhar em Portugal - direitos e deveres\n-Criar um negócio em Portugal\n-Qualificação profissional, estágios e formação\n-Guias relacionados\n-Se é natural de um país fora do Espaço Económico Europeu e pretende exercer uma profissão em Portugal, vai precisar de um título de residência que lhe permita ter acesso ao emprego em território nacional.\n-Pode trabalhar por conta de outrem ou como trabalhador/a independente (por exemplo, como freelancer ou criar o seu próprio negócio). Para isso deve\n-pedir um visto de residência específico para atividade profissional subordinada ou atividade profissional independente\n-Nota\n-: O visto de residência para exercício de uma atividade profissional subordinada ou os vistos de curta duração e de estada temporária para trabalho sazonal dependem da existência de contrato de trabalho ou promessa de contrato de trabalho (que devem ser entregues logo no pedido de instrução do visto ainda no país de origem).\n-Para informações relacionadas com a situação de conflito na Ucrâni"
+    },
+    {
+      "time": "2027-01-01T07:00:09Z",
+      "source_id": "src_2b7fd322021d",
+      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/escola-familias.html",
+        "escola-familias.html"
+      ],
+      "candidate_sha256": "fdf0fee54ecd1bda7f6d686bc69e02a5c3439c7e876920845571512b732f3ff2",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: ensino em Portugal para crianças, jovens e adultos\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Ensino em Portugal para crianças, jovens e adultos\n-Sistema de ensino em Portugal\n-Educação das crianças e jovens refugiados\n-Oferta de Português Língua Não Materna (PLNM)\n-Ensino escolar e profissional para jovens e adultos\n-Recursos de apoio para alunos migrantes\n-Guias relacionados\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte a página \"Ucrânia: Informações e apoios disponíveis em Portugal\"\n-A educação está presente em todas as fases da vida. Caso esteja a considerar vir viver para Portugal, saiba que todas as pessoas têm direito à educação, bem como o acesso à formação profissional e contínua.\n-A entrada no ensino em Portugal só acontece a partir dos 3 anos. Caso pretenda saber quais os apoios existentes para as crianças menores de 3 anos, consulte o\n-Guia Prático Apoio à Família\n-Após completarem 3 anos, as crianças já podem ingressar no sistema educativo português, que está organizado em diferentes níveis:\n-Educação pré-escolar, frequentada por crianças entre os 3 e os 6 anos\n-1.º ciclo do ensino básico, do 1.º ao 4.º anos\n"
+    },
+    {
+      "time": "2027-01-01T07:00:08Z",
+      "source_id": "src_bcb6fdeda2b8",
+      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
+      "state": "changed_pending_review",
+      "pages": [
+        "saude-completa.html"
+      ],
+      "candidate_sha256": "3cf80ab2c1398bebcac13e9b7fc1c5b1227ff99f0ba6adcec4b3040ac5d2a033",
+      "diff_excerpt": "-Guias práticos\n-Migrantes: cuidados de saúde em Portugal\n-Atualizado em\n-23/06/2026\n-Nesta página\n-Cuidados de saúde em Portugal\n-Número de utente do Serviço Nacional de Saúde (SNS)\n-Cartão Europeu de Seguro de Doença (CESD)\n-Cuidados primários de saúde (centros de saúde)\n-Cuidados hospitalares\n-Saúde preventiva em Portugal\n-Lares residenciais em Portugal para idosos e pessoas com deficiência\n-Contactos de emergência em Portugal\n-Guias relacionados\n-Quer esteja a viver ou de viagem em Portugal, qualquer pessoa estrangeira que se sinta doente ou precise de qualquer tipo de cuidados de saúde, tem o direito a ser assistido num centro de saúde ou hospital.\n-Em Portugal, os cuidados de saúde no sistema público são prestados pelo Serviço Nacional de Saúde (SNS). Se tiver residência no país, com inscrição no SNS e no sistema da Segurança Social, tem ainda direito ao\n-Cartão Europeu de Seguro de Doença\n-, que pode utilizar numa estada temporária em qualquer Estado-membro da União Europeia.\n-Conheça os\n-direitos e deveres do utente no portal SNS24\n-, incluindo o\n-direito ao acompanhamento nos serviços de saúde\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte "
+    },
+    {
+      "time": "2027-01-01T06:56:51Z",
+      "source_id": "src_c71b71d3bfa4",
+      "url": "https://aima.gov.pt/pt/noticias/renovacao-do-titulo-de-residente-de-longa-duracao",
+      "state": "changed_pending_review",
+      "pages": [
+        "longa-duracao.html"
+      ],
+      "candidate_sha256": "0e8da9314a01bb61cd88224a8742fe5c3cd5553ac3799401cbe08036458de252",
+      "diff_excerpt": "-Página não encontrada\n+Renovação do Título de Residente de Longa Duração\n+A AIMA esclarece que se encontra disponível o pedido de renovação do título de residente de longa duração no Portal das Renovações\n+(artigo 130, n.º 2º da Lei n.º 23/2007, de 04/07, na sua atual redação e art. 75º do Dec. Reg. N.º 84/2007, de 05/11, na sua atual redação)\n+Caso se encontre nesta situação, deverá renovar a sua Autorização de Residência no Portal das Renovações seguinte link:\n+portal-renovacoes.aima.gov.pt/ords/r/aima/aima-pr/pr-home\n+A AIMA relembra que:\n+• Para concluir o processo de renovação de Autorização de Residência com sucesso, é necessário o Número de Identificação da Segurança Social (NISS), podendo ser solicitado junto do Instituto da Segurança Social ou em algumas lojas do cidadão. Caso já possua NISS, mas não conste nos registos da AIMA, deverá proceder à sua atualização.\n+• Para receber o documento de Autorização de Residência na sua residência atual, é necessário que a sua morada esteja atualizada.\n+• Toda a informação deverá ser atualizada através do Formulário de Contacto (\n+https://contactenos.aima.gov.pt/contact-form\n+) .\n-2026\n+Published on 10.12.2025 by AIMA\n+Notícias\n+Ver"
+    },
+    {
+      "time": "2027-01-01T06:56:48Z",
+      "source_id": "src_7c058712b7c1",
+      "url": "https://aima.gov.pt/pt/noticias/protecao-temporaria-para-pessoas-deslocados-da-ucrania-prorrogada-ate-2027",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/protecao-temporaria.html",
+        "protecao-temporaria.html"
+      ],
+      "candidate_sha256": "78893f821942cc8397c4839a58f04f2c060f0e087e9c1677485d97c7ac0faf5d",
+      "diff_excerpt": "-2026\n+2027"
+    },
+    {
+      "time": "2027-01-01T06:56:45Z",
+      "source_id": "src_2b0880736b8a",
+      "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-certificados-e-cartoes-de-residencia-permanentes-de-nacionais-ue-e-familiares",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/legalizacao.html",
+        "en/titulo-residencia-renovacao-segunda-via.html",
+        "legalizacao.html",
+        "titulo-residencia-renovacao-segunda-via.html"
+      ],
+      "candidate_sha256": "0e9818e6e407ec5747a09d457ac1480286934cd59e64dd00e5c7ed3d69435db2",
+      "diff_excerpt": "-2026\n+2027"
+    },
+    {
+      "time": "2027-01-01T06:56:43Z",
+      "source_id": "src_8fe207c2a621",
+      "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-atualizado-para-nacionais-da-uniao-europeia-ue-e-familiares",
+      "state": "changed_pending_review",
+      "pages": [
+        "legalizacao.html",
+        "titulo-residencia-renovacao-segunda-via.html",
+        "ue-familiares.html"
+      ],
+      "candidate_sha256": "291d2ae11de6ec89f8fd9fd62d479bd1f9dd5342a5a106a0c340c95ab576c64a",
+      "diff_excerpt": "-2026\n+2027"
+    },
+    {
+      "time": "2027-01-01T06:56:34Z",
+      "source_id": "src_52321d8bd72b",
+      "url": "https://aima.gov.pt/pt/noticias/formulario-agendamento-para-aquisicao-do-estatuto-de-residente-de-longa-duracao",
+      "state": "changed_pending_review",
+      "pages": [
+        "longa-duracao.html"
+      ],
+      "candidate_sha256": "4cb49a8067b3a5b323b29712db017840a78d97b8c38f4fc12a437c1373b11ea1",
+      "diff_excerpt": "-Página não encontrada\n+Formulário: Agendamento para Aquisição do Estatuto de Residente de Longa Duração\n+A AIMA lança hoje o\n+formulário de agendamento para aquisição do estatuto de residente de longa duração\n+que se encontra disponível no seguinte link: contactenos.aima.gov.pt/contact-form.\n+Os\n+documentos obrigatórios\n+e que têm de ser submetidos são os seguintes:\n+• Cópia digitalizada do Título de Residência;\n+• Cópia digitalizada do Passaporte integral;\n+• Cópia digitalizada declaração de IRS dos últimos 5 anos;\n+• Estrato da carreira contributiva da Segurança Social.\n+Os\n+requisitos legais\n+para a aquisição do estatuto de residente de longa duração incluem:\n+Residência Legal e Ininterrupta:\n+O nacional de um país terceiro deve ter residência legal e ininterrupta em território nacional durante os cinco anos imediatamente anteriores à apresentação do requerimento. Para beneficiários de proteção internacional, o período é contado desde a data da apresentação do pedido que resultou na concessão da proteção.\n+Recursos Estáveis e Regulares:\n+O requerente deve dispor de recursos estáveis e regulares que sejam suficientes para a sua própria subsistência e para a dos seus familiares, "
+    },
+    {
+      "time": "2027-01-01T06:56:13Z",
+      "source_id": "src_24d035e3352c",
+      "url": "https://aima.gov.pt/pt/estudar/mobilidade-de-estudantes-do-ensino-superior-art-91-o-a",
+      "state": "changed_pending_review",
+      "pages": [
+        "estudantes.html"
+      ],
+      "candidate_sha256": "de06bafd5ba370f5ad7ca3adb9b79e49034f17c0257bb336796fc21c076fb38e",
+      "diff_excerpt": "-Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º-A do REPSAE, conjugado com o artigo 58.º-A do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º-A do REPSAE, conjugado com o artigo 58.º-A do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-o Formulário Modelo 6: (\n+Formulário Modelo 6: (\n-o Cópia do título de residência emitido pelo Estado Membro que concedeu a autorização de residência com a menção na rubrica ‘tipo de título’ «Estudante do Ensino Superior», com data de validade que cubra integralmente o período de duração do programa de estudos em Portugal;\n-o Cópia do Passaporte válido (todas as páginas com inscrições: dados biográficos e outros elementos relevantes como carimbos, vistos);\n-o Comprovativo de admissão em instituição de ensino superior ao abrigo de um programa da União Europeia ou multilateral com medidas de mobilida"
+    },
+    {
+      "time": "2027-01-01T06:56:10Z",
+      "source_id": "src_5372b7055017",
+      "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-voluntarios-art-94-o",
+      "state": "changed_pending_review",
+      "pages": [
+        "estudantes.html"
+      ],
+      "candidate_sha256": "85b7d96beccbf006fc4866f7ad6bf86d03417652e9353f638f31d4764925f318",
+      "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 94.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 94.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido;\n-• Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, usufrutuário, comodatário, entre outros) (\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido;\n+Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, u"
+    },
+    {
+      "time": "2027-01-01T06:56:08Z",
+      "source_id": "src_31ab41788719",
+      "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-investigadores-art-91-o-b",
+      "state": "changed_pending_review",
+      "pages": [
+        "estudantes.html"
+      ],
+      "candidate_sha256": "f00e10dd66747e496fd8ca38151073d38b4c5ab0f723e8bd9e47ff3b088cdaa3",
+      "diff_excerpt": "-Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º-B do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º-B do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 9 do artigo 91.º B do REPSAE);\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 9 do artigo 91.º B do REPSAE);\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve\n+Nas situações "
+    },
+    {
+      "time": "2027-01-01T06:56:05Z",
+      "source_id": "src_428c67712ce8",
+      "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-estagiarios-art-93-o",
+      "state": "changed_pending_review",
+      "pages": [
+        "estudantes.html"
+      ],
+      "candidate_sha256": "febb386c8294b629c4273cd1faa9ed34632267a2cfe1ca01bf55f031dd1e026b",
+      "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 93.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 93.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-Ao estagiário que não seja titular de visto de residência emitido nos termos do artigo 62.º pode ser concedida autorização de residência, se tiver entrado e permaneça legalmente em território nacional (cf. n.º 2 do artigo 93.º do REPSAE)\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 3 do artigo 93.º do REPSAE);\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE;\n-o N"
+    },
+    {
+      "time": "2027-01-01T06:56:02Z",
+      "source_id": "src_f52860abec7d",
+      "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
+      "state": "changed_pending_review",
+      "pages": [
+        "estudantes.html"
+      ],
+      "candidate_sha256": "e1c16db91f18e6143036a89c3581eb810516e4c04a991946d4f3538e8f08d3be",
+      "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-Pode ser concedida autorização de residência ao estudante de ensino superior que não seja titular de visto de residência emitido nos termos do artigo 62.º, desde que tenha entrado legalmente em território nacional e preencha as demais condições estabelecidas no artigo 91.º (cf. n.º 4 do artigo 91.º do REPSAE).\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 4 do artigo 91.º do REPSAE);\n-"
+    },
+    {
+      "time": "2027-01-01T06:55:59Z",
+      "source_id": "src_863b5ed4598b",
+      "url": "https://aima.gov.pt/pt/estudar",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/legalizacao.html",
+        "legalizacao.html"
+      ],
+      "candidate_sha256": "7260a8846c4bef0bde86ae0f75aa2f150dfad811e9ae5438a20dce5b45174a0e",
+      "diff_excerpt": "+Nacionais UE e Familiares\n+Nacionais UE e Familiares\n+Direitos Schengen | Schengen Rights\n-2026\n+2027"
+    },
+    {
+      "time": "2027-01-01T06:55:42Z",
+      "source_id": "src_c32f3c43a12c",
+      "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/rede-claim",
+      "state": "changed_pending_review",
+      "pages": [
+        "contactos.html",
+        "en/contactos.html",
+        "en/integracao.html",
+        "en/portugues.html",
+        "en/situacoes-especiais.html",
+        "integracao.html",
+        "portugues.html",
+        "situacoes-especiais.html"
+      ],
+      "candidate_sha256": "559d5d7bf14982e310cff784600860c20431b7fd8e82da0ce9dfc0d3ed815617",
+      "diff_excerpt": "-Centros Locais de Apoio à Integração de Migrantes (CLAIM)\n+Página não encontrada\n-Versão Portuguesa\n-Respostas às Questões mais Frequentes\n-English Version\n-Answers to the most frequently asked Quetions\n-Version Francaise\n-Réponses aux questions les plus fréquentes\n-Українська версія\n-відповіді на поширені запитання\n-النسخة العربية\n-إجابات على الأسئلة المتداولة\n-हिन्दी संस्करण\n-अक्सर पूछे जाने वाले प्रश्नों के उत्तर\n-國語版\n-常见问题解答\n-2026\n+2027"
+    },
+    {
+      "time": "2027-01-01T06:55:34Z",
+      "source_id": "src_d3b88e353cf6",
+      "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/autorizacao-de-residencia-para-investimento-ari",
+      "state": "changed_pending_review",
+      "pages": [
+        "investimento.html",
+        "legalizacao.html",
+        "titulo-residencia-renovacao-segunda-via.html"
+      ],
+      "candidate_sha256": "d0d1777dcb2dd51fe074b036e98d9f4146aa8f370dd9cb53d2ed41ca8deb1397",
+      "diff_excerpt": "-2026\n+2027"
+    },
+    {
+      "time": "2027-01-01T06:55:32Z",
+      "source_id": "src_6be8c3783532",
+      "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/estudantes.html",
+        "en/integracao.html",
+        "en/legalizacao.html",
+        "en/pais-terceiro.html",
+        "en/situacoes-especiais.html",
+        "estudantes.html",
+        "integracao.html",
+        "legalizacao.html",
+        "pais-terceiro.html",
+        "situacoes-especiais.html"
+      ],
+      "candidate_sha256": "01ed2bac681d204c249fb4b569d4cd10248b34602607ce2b7b98fddae50dc29c",
+      "diff_excerpt": "-Centros Locais de Apoio à Integração de Migrantes (CLAIM)\n-Saber mais\n-2026\n+2027"
+    },
+    {
+      "time": "2027-01-01T06:55:22Z",
+      "source_id": "src_12250e4f5a61",
+      "url": "https://aima.gov.pt/",
+      "state": "changed_pending_review",
+      "pages": [
+        "en/transportes.html",
+        "transportes.html"
+      ],
+      "candidate_sha256": "7068ad115db1eeeb400411d888581c9b790ff4d9442e1bdf86a5befcd4a586c4",
+      "diff_excerpt": "+Pedido de certidão de contagem do tempo de residência legal\n+Exclusivamente online\n+certidao.aima.gov.pt\n+Candidaturas ao 2.º ciclo formativo\n+Até 15 de janeiro de 2027\n+Saiba mais\n+Título de Residência Digital\n+Concretiza a Medida 26 do Plano Nacional de Integração\n+Saiba mais\n+CLAIM\n+Atendimento, informação e apoio | Face-to-face services, information and support\n+Moradas e e-mails | Addresses and e-mails\n+Reagrupamento familiar Family Reunification\n+Pedidos de agendamento no Formulário de Contacto | Appointment requests via Contact Form\n+Aceda aqui | Click Here\n-AR caducadas após 30 de junho 2025 | Residence Permits experied after 30 June 2025\n+AR caducadas após 1 de julho de 2025 | Residence Permits experied after 1 July 2025\n-Reagrupamento familiar Family Reunification\n-Crianças e jovens com menos de 18 anos | Children and young people under 18\n-Aceda aqui | Click Here\n-Coimbra acolhe o 5.º Encontro Regional AIMA em Rede e reforça cooperação territorial para a integração\n-06.11.2026\n+Mais de 83% dos utentes inquiridos em 10 Lojas AIMA satisfeitos com o atendimento recebido\n+30.12.2026\n-Formulário de Contacto: Autorização de Residência Permanente\n-05.11.2026\n-Nova opção dispon"
+    },
+    {
       "time": "2026-12-31T23:42:30Z",
       "source_id": "src_5d9fd6dbb527",
       "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
@@ -2579,294 +2917,6 @@
     },
     {
       "time": "2026-12-26T10:03:23Z",
-      "source_id": "src_b8fe052c05da",
-      "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
-      "state": "changed_pending_review",
-      "pages": [
-        "saude-completa.html"
-      ],
-      "candidate_sha256": "a29530cd2137bd697e8c6af32ce7bc35b3219a048b279e7bbe0f405a6af74db2",
-      "diff_excerpt": "-05.06.2025\n+19.10.2026\n+Consultar a área pessoal do portal SNS 24\n-Consultar a área pessoal do portal SNS 24\n-O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde.\n+O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
-    },
-    {
-      "time": "2026-12-26T10:03:17Z",
-      "source_id": "src_ea8e3c5afeca",
-      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
-      "state": "changed_pending_review",
-      "pages": [
-        "fora-de-portugal.html"
-      ],
-      "candidate_sha256": "aa2e0c550e19f3a7007c880ce324519c994ce1e54f045b602fe5b6acaa214dab",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: vistos e autorizações para entrar e viver em Portugal\n-Atualizado em\n-02/09/2026\n-Nesta página\n-Entrada e permanência em Portugal de cidadãos nacionais de países terceiros\n-Obtenção de vistos para entrar em Portugal\n-Autorização de residência para cidadãos estrangeiros\n-Apoio jurídico aos migrantes\n-Esta página pode estar desatualizada\n-O Serviço de Estrangeiros e Fronteiras (SEF) foi extinto em outubro de 2023 e substituído, em algumas competências, pela Agência para a Integração Migrações e Asilo (AIMA). Devido a esta alteração, os procedimentos podem estar desatualizados. Estamos a trabalhar em conjunto com a AIMA para atualizar o portal gov.pt.\n-Aceda ao portal da AIMA para consultar informação mais atualizada.\n-Condições que deve ter para entrar em Portugal\n-Para entrar em Portugal para efeitos de residência, deverá reunir as seguintes condições:\n-Ter o Passaporte com validade superior, a pelo menos três meses, à duração do tempo de permanência\n-Ter um visto válido e adequado à finalidade da estada -\n-alguns países estão isentos de visto para estadias de curta duração\n-Ter meios de subsistência suficientes para o período da estada\n-Não ter nenhum im"
-    },
-    {
-      "time": "2026-12-26T10:03:16Z",
-      "source_id": "src_87d4fe096076",
-      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/integracao.html",
-        "en/trabalho.html",
-        "integracao.html",
-        "trabalho.html"
-      ],
-      "candidate_sha256": "4516f8dfb2334475afe63125859f9f06947b9b791ace8e5418c71aea83f4ed0a",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: trabalhar e criar um negócio em Portugal\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Trabalhar e criar um negócio em Portugal\n-Procurar emprego em Portugal\n-Trabalhar em Portugal - direitos e deveres\n-Criar um negócio em Portugal\n-Qualificação profissional, estágios e formação\n-Guias relacionados\n-Se é natural de um país fora do Espaço Económico Europeu e pretende exercer uma profissão em Portugal, vai precisar de um título de residência que lhe permita ter acesso ao emprego em território nacional.\n-Pode trabalhar por conta de outrem ou como trabalhador/a independente (por exemplo, como freelancer ou criar o seu próprio negócio). Para isso deve\n-pedir um visto de residência específico para atividade profissional subordinada ou atividade profissional independente\n-Nota\n-: O visto de residência para exercício de uma atividade profissional subordinada ou os vistos de curta duração e de estada temporária para trabalho sazonal dependem da existência de contrato de trabalho ou promessa de contrato de trabalho (que devem ser entregues logo no pedido de instrução do visto ainda no país de origem).\n-Para informações relacionadas com a situação de conflito na Ucrâni"
-    },
-    {
-      "time": "2026-12-26T10:03:15Z",
-      "source_id": "src_2b7fd322021d",
-      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/escola-familias.html",
-        "escola-familias.html"
-      ],
-      "candidate_sha256": "40a18dcd63f894489b92d1543e61904ffb9beebe1b809767de0058e2779aec88",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: ensino em Portugal para crianças, jovens e adultos\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Ensino em Portugal para crianças, jovens e adultos\n-Sistema de ensino em Portugal\n-Educação das crianças e jovens refugiados\n-Oferta de Português Língua Não Materna (PLNM)\n-Ensino escolar e profissional para jovens e adultos\n-Recursos de apoio para alunos migrantes\n-Guias relacionados\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte a página \"Ucrânia: Informações e apoios disponíveis em Portugal\"\n-A educação está presente em todas as fases da vida. Caso esteja a considerar vir viver para Portugal, saiba que todas as pessoas têm direito à educação, bem como o acesso à formação profissional e contínua.\n-A entrada no ensino em Portugal só acontece a partir dos 3 anos. Caso pretenda saber quais os apoios existentes para as crianças menores de 3 anos, consulte o\n-Guia Prático Apoio à Família\n-Após completarem 3 anos, as crianças já podem ingressar no sistema educativo português, que está organizado em diferentes níveis:\n-Educação pré-escolar, frequentada por crianças entre os 3 e os 6 anos\n-1.º ciclo do ensino básico, do 1.º ao 4.º anos\n"
-    },
-    {
-      "time": "2026-12-26T10:03:14Z",
-      "source_id": "src_bcb6fdeda2b8",
-      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
-      "state": "changed_pending_review",
-      "pages": [
-        "saude-completa.html"
-      ],
-      "candidate_sha256": "d460d20c973183ec2ffc3a26b948f2544e3a212354198069cee0da748ac329e7",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: cuidados de saúde em Portugal\n-Atualizado em\n-23/06/2026\n-Nesta página\n-Cuidados de saúde em Portugal\n-Número de utente do Serviço Nacional de Saúde (SNS)\n-Cartão Europeu de Seguro de Doença (CESD)\n-Cuidados primários de saúde (centros de saúde)\n-Cuidados hospitalares\n-Saúde preventiva em Portugal\n-Lares residenciais em Portugal para idosos e pessoas com deficiência\n-Contactos de emergência em Portugal\n-Guias relacionados\n-Quer esteja a viver ou de viagem em Portugal, qualquer pessoa estrangeira que se sinta doente ou precise de qualquer tipo de cuidados de saúde, tem o direito a ser assistido num centro de saúde ou hospital.\n-Em Portugal, os cuidados de saúde no sistema público são prestados pelo Serviço Nacional de Saúde (SNS). Se tiver residência no país, com inscrição no SNS e no sistema da Segurança Social, tem ainda direito ao\n-Cartão Europeu de Seguro de Doença\n-, que pode utilizar numa estada temporária em qualquer Estado-membro da União Europeia.\n-Conheça os\n-direitos e deveres do utente no portal SNS24\n-, incluindo o\n-direito ao acompanhamento nos serviços de saúde\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte "
-    },
-    {
-      "time": "2026-12-26T01:17:12Z",
-      "source_id": "src_5d9fd6dbb527",
-      "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
-      "state": "baseline_seeded_from_verified_official_listing",
-      "reason": "https://justica.gov.pt/Servicos?organismo=IRN&tematica=Registos"
-    },
-    {
-      "time": "2026-12-26T01:17:05Z",
-      "state": "invalid_baselines_rejected",
-      "source_ids": [
-        "src_d7d25428293c"
-      ],
-      "reason": "temporary WAF/maintenance/cookie-only content cannot be a baseline"
-    },
-    {
-      "time": "2026-12-26T01:17:05Z",
-      "source_id": "src_ea8e3c5afeca",
-      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-26T01:17:05Z",
-      "source_id": "src_62896b90e5a4",
-      "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-26T01:17:05Z",
-      "source_id": "src_bcb6fdeda2b8",
-      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-26T01:17:05Z",
-      "source_id": "src_87d4fe096076",
-      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-26T01:17:05Z",
-      "source_id": "src_2b7fd322021d",
-      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-26T01:17:05Z",
-      "source_id": "src_cba148b16793",
-      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-26T01:16:58Z",
-      "source_id": "src_c56963332c91",
-      "url": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
-      "state": "changed_pending_review",
-      "pages": [
-        "carta-conducao.html",
-        "en/carta-conducao.html"
-      ],
-      "candidate_sha256": "8303003e5d69fcaf3c96155ea2ab803d63d9838840a5c26de9592e6df9a37ff9",
-      "diff_excerpt": "-06.03.2026\n+19.10.2026\n-Tirar a carta de condução\n+Tirar a carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
-    },
-    {
-      "time": "2026-12-26T01:16:56Z",
-      "source_id": "src_62896b90e5a4",
-      "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
-      "state": "changed_pending_review",
-      "pages": [
-        "registos-civis.html"
-      ],
-      "candidate_sha256": "10f139f9098e57fe7e576d0976d8d8a551e31315758d7f2f0cacc95ec3ec0ff1",
-      "diff_excerpt": "-Serviços\n-Registar um nascimento no estrangeiro\n-Atualizado em\n-27.03.2026\n-Nesta página\n-Sobre este serviço\n-Canais de atendimento\n-Quem registar um nascimento no estrangeiro?\n-Quando registar um nascimento no estrangeiro?\n-Onde registar um nascimento no estrangeiro?\n-Como registar um nascimento no estrangeiro?\n-O que precisa para registar um nascimento no estrangeiro?\n-Prazo\n-Qual o preço registar um nascimento no estrangeiro?\n-Conteúdos relacionados\n-Entidade responsável\n-Informações sobre como e onde realizar o registo de nascimento no estrangeiro.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada canal\n-Cidadão com nacionalidade portuguesa residente no estrangeiro.\n-A qualquer momento, dentro do horário de atendimento.\n-Num Posto Consular português\n-Registo de nascimento no estrangeiro de cidadão com direito a nacionalidade portuguesa.\n-O registo de nascimento é feito:\n-Por inscrição, mediante declaração dos pais, (os quais devem estar inscritos nos serviços consulares);\n-ou\n-Por transcrição, com base em certidão de nascimento emitida pelas autoridades locais do país onde ocorreu o nascimento.\n-Bilhete de Identidade\n-ou\n-Certidão de nascimento dos pais, emitida"
-    },
-    {
-      "time": "2026-12-26T01:16:51Z",
-      "source_id": "src_cba148b16793",
-      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
-      "state": "changed_pending_review",
-      "pages": [
-        "altamente-qualificado.html"
-      ],
-      "candidate_sha256": "ea7acb301c63ce41a39ca3f1cf6f4fe993ce4717f75e482f4f372b5065a81007",
-      "diff_excerpt": "-Serviços\n-Pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada\n-Atualizado em\n-27.03.2026\n-Nesta página\n-Sobre este serviço\n-Canais de atendimento\n-Quem pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Quando pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Onde pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Como pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-O que precisa para pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Prazo\n-Qual o preço pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Outras informações\n-Conteúdos relacionados\n-Entidade responsável\n-Informações sobre como e onde realizar o pedido de visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada c"
-    },
-    {
-      "time": "2026-12-26T01:16:44Z",
-      "source_id": "src_b8fe052c05da",
-      "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
-      "state": "changed_pending_review",
-      "pages": [
-        "saude-completa.html"
-      ],
-      "candidate_sha256": "7349c821113b81cc1fdca8b30c954de863a2df4a4e8f9d11f4b459d5bfdde40e",
-      "diff_excerpt": "-05.06.2025\n+19.10.2026\n+Consultar a área pessoal do portal SNS 24\n+Obter o número nacional de utente do Serviço Nacional de Saúde (SNS)\n-Obter o número nacional de utente do Serviço Nacional de Saúde (SNS)\n-Consultar a área pessoal do portal SNS 24\n-O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde.\n+O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
-    },
-    {
-      "time": "2026-12-26T01:16:37Z",
-      "source_id": "src_ea8e3c5afeca",
-      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
-      "state": "changed_pending_review",
-      "pages": [
-        "fora-de-portugal.html"
-      ],
-      "candidate_sha256": "5cd8fc8ddd4691592805fe9f8bab7fd16902a600d6b580ee4b3573f4c98f3502",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: vistos e autorizações para entrar e viver em Portugal\n-Atualizado em\n-02/09/2026\n-Nesta página\n-Entrada e permanência em Portugal de cidadãos nacionais de países terceiros\n-Obtenção de vistos para entrar em Portugal\n-Autorização de residência para cidadãos estrangeiros\n-Apoio jurídico aos migrantes\n-Esta página pode estar desatualizada\n-O Serviço de Estrangeiros e Fronteiras (SEF) foi extinto em outubro de 2023 e substituído, em algumas competências, pela Agência para a Integração Migrações e Asilo (AIMA). Devido a esta alteração, os procedimentos podem estar desatualizados. Estamos a trabalhar em conjunto com a AIMA para atualizar o portal gov.pt.\n-Aceda ao portal da AIMA para consultar informação mais atualizada.\n-Condições que deve ter para entrar em Portugal\n-Para entrar em Portugal para efeitos de residência, deverá reunir as seguintes condições:\n-Ter o Passaporte com validade superior, a pelo menos três meses, à duração do tempo de permanência\n-Ter um visto válido e adequado à finalidade da estada -\n-alguns países estão isentos de visto para estadias de curta duração\n-Ter meios de subsistência suficientes para o período da estada\n-Não ter nenhum im"
-    },
-    {
-      "time": "2026-12-26T01:16:36Z",
-      "source_id": "src_87d4fe096076",
-      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/integracao.html",
-        "en/trabalho.html",
-        "integracao.html",
-        "trabalho.html"
-      ],
-      "candidate_sha256": "823e87244ab74aecaf758a46312b937d0cb4ba69f9c12833bf5ba504d23e46d8",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: trabalhar e criar um negócio em Portugal\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Trabalhar e criar um negócio em Portugal\n-Procurar emprego em Portugal\n-Trabalhar em Portugal - direitos e deveres\n-Criar um negócio em Portugal\n-Qualificação profissional, estágios e formação\n-Guias relacionados\n-Se é natural de um país fora do Espaço Económico Europeu e pretende exercer uma profissão em Portugal, vai precisar de um título de residência que lhe permita ter acesso ao emprego em território nacional.\n-Pode trabalhar por conta de outrem ou como trabalhador/a independente (por exemplo, como freelancer ou criar o seu próprio negócio). Para isso deve\n-pedir um visto de residência específico para atividade profissional subordinada ou atividade profissional independente\n-Nota\n-: O visto de residência para exercício de uma atividade profissional subordinada ou os vistos de curta duração e de estada temporária para trabalho sazonal dependem da existência de contrato de trabalho ou promessa de contrato de trabalho (que devem ser entregues logo no pedido de instrução do visto ainda no país de origem).\n-Para informações relacionadas com a situação de conflito na Ucrâni"
-    },
-    {
-      "time": "2026-12-26T01:16:34Z",
-      "source_id": "src_2b7fd322021d",
-      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
-      "state": "changed_pending_review",
-      "pages": [
-        "en/escola-familias.html",
-        "escola-familias.html"
-      ],
-      "candidate_sha256": "ac54881c5daffba74b7bb8597fcc89a75c4c60a9305599989aa02f104a7e7426",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: ensino em Portugal para crianças, jovens e adultos\n-Atualizado em\n-05/05/2026\n-Nesta página\n-Ensino em Portugal para crianças, jovens e adultos\n-Sistema de ensino em Portugal\n-Educação das crianças e jovens refugiados\n-Oferta de Português Língua Não Materna (PLNM)\n-Ensino escolar e profissional para jovens e adultos\n-Recursos de apoio para alunos migrantes\n-Guias relacionados\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte a página \"Ucrânia: Informações e apoios disponíveis em Portugal\"\n-A educação está presente em todas as fases da vida. Caso esteja a considerar vir viver para Portugal, saiba que todas as pessoas têm direito à educação, bem como o acesso à formação profissional e contínua.\n-A entrada no ensino em Portugal só acontece a partir dos 3 anos. Caso pretenda saber quais os apoios existentes para as crianças menores de 3 anos, consulte o\n-Guia Prático Apoio à Família\n-Após completarem 3 anos, as crianças já podem ingressar no sistema educativo português, que está organizado em diferentes níveis:\n-Educação pré-escolar, frequentada por crianças entre os 3 e os 6 anos\n-1.º ciclo do ensino básico, do 1.º ao 4.º anos\n"
-    },
-    {
-      "time": "2026-12-26T01:16:33Z",
-      "source_id": "src_bcb6fdeda2b8",
-      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
-      "state": "changed_pending_review",
-      "pages": [
-        "saude-completa.html"
-      ],
-      "candidate_sha256": "60b3f33ed34bf5952168835c7f5bdce9fea3ae67c590685edb47cec8649f41b9",
-      "diff_excerpt": "-Guias práticos\n-Migrantes: cuidados de saúde em Portugal\n-Atualizado em\n-23/06/2026\n-Nesta página\n-Cuidados de saúde em Portugal\n-Número de utente do Serviço Nacional de Saúde (SNS)\n-Cartão Europeu de Seguro de Doença (CESD)\n-Cuidados primários de saúde (centros de saúde)\n-Cuidados hospitalares\n-Saúde preventiva em Portugal\n-Lares residenciais em Portugal para idosos e pessoas com deficiência\n-Contactos de emergência em Portugal\n-Guias relacionados\n-Quer esteja a viver ou de viagem em Portugal, qualquer pessoa estrangeira que se sinta doente ou precise de qualquer tipo de cuidados de saúde, tem o direito a ser assistido num centro de saúde ou hospital.\n-Em Portugal, os cuidados de saúde no sistema público são prestados pelo Serviço Nacional de Saúde (SNS). Se tiver residência no país, com inscrição no SNS e no sistema da Segurança Social, tem ainda direito ao\n-Cartão Europeu de Seguro de Doença\n-, que pode utilizar numa estada temporária em qualquer Estado-membro da União Europeia.\n-Conheça os\n-direitos e deveres do utente no portal SNS24\n-, incluindo o\n-direito ao acompanhamento nos serviços de saúde\n-Para informações relacionadas com a situação de conflito na Ucrânia,\n-consulte "
-    },
-    {
-      "time": "2026-12-25T18:48:54Z",
-      "source_id": "src_5d9fd6dbb527",
-      "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
-      "state": "baseline_seeded_from_verified_official_listing",
-      "reason": "https://justica.gov.pt/Servicos?organismo=IRN&tematica=Registos"
-    },
-    {
-      "time": "2026-12-25T18:48:49Z",
-      "state": "invalid_baselines_rejected",
-      "source_ids": [
-        "src_d7d25428293c"
-      ],
-      "reason": "temporary WAF/maintenance/cookie-only content cannot be a baseline"
-    },
-    {
-      "time": "2026-12-25T18:48:48Z",
-      "source_id": "src_ea8e3c5afeca",
-      "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-25T18:48:48Z",
-      "source_id": "src_bcb6fdeda2b8",
-      "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-25T18:48:48Z",
-      "source_id": "src_62896b90e5a4",
-      "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-25T18:48:48Z",
-      "source_id": "src_cba148b16793",
-      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-25T18:48:48Z",
-      "source_id": "src_2b7fd322021d",
-      "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-25T18:48:48Z",
-      "source_id": "src_87d4fe096076",
-      "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
-      "state": "temporary_source_response_ignored",
-      "reason": "temporary anti-bot/WAF response ignored; last known-good baseline retained"
-    },
-    {
-      "time": "2026-12-25T18:48:37Z",
-      "source_id": "src_62896b90e5a4",
-      "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
-      "state": "changed_pending_review",
-      "pages": [
-        "registos-civis.html"
-      ],
-      "candidate_sha256": "913fcc8eb7232bd924885c4c258cf84af26e6c8b0bd525acc892c5d6c2e99c84",
-      "diff_excerpt": "-Serviços\n-Registar um nascimento no estrangeiro\n-Atualizado em\n-27.03.2026\n-Nesta página\n-Sobre este serviço\n-Canais de atendimento\n-Quem registar um nascimento no estrangeiro?\n-Quando registar um nascimento no estrangeiro?\n-Onde registar um nascimento no estrangeiro?\n-Como registar um nascimento no estrangeiro?\n-O que precisa para registar um nascimento no estrangeiro?\n-Prazo\n-Qual o preço registar um nascimento no estrangeiro?\n-Conteúdos relacionados\n-Entidade responsável\n-Informações sobre como e onde realizar o registo de nascimento no estrangeiro.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada canal\n-Cidadão com nacionalidade portuguesa residente no estrangeiro.\n-A qualquer momento, dentro do horário de atendimento.\n-Num Posto Consular português\n-Registo de nascimento no estrangeiro de cidadão com direito a nacionalidade portuguesa.\n-O registo de nascimento é feito:\n-Por inscrição, mediante declaração dos pais, (os quais devem estar inscritos nos serviços consulares);\n-ou\n-Por transcrição, com base em certidão de nascimento emitida pelas autoridades locais do país onde ocorreu o nascimento.\n-Bilhete de Identidade\n-ou\n-Certidão de nascimento dos pais, emitida"
-    },
-    {
-      "time": "2026-12-25T18:48:32Z",
-      "source_id": "src_cba148b16793",
-      "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
-      "state": "changed_pending_review",
-      "pages": [
-        "altamente-qualificado.html"
-      ],
-      "candidate_sha256": "b694bdc85b2eb657451b4b0036a7ec24d5f29bd5592b053cbf3753a5b3fb15f1",
-      "diff_excerpt": "-Serviços\n-Pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada\n-Atualizado em\n-27.03.2026\n-Nesta página\n-Sobre este serviço\n-Canais de atendimento\n-Quem pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Quando pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Onde pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Como pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-O que precisa para pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Prazo\n-Qual o preço pedir um visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada?\n-Outras informações\n-Conteúdos relacionados\n-Entidade responsável\n-Informações sobre como e onde realizar o pedido de visto de estada temporária para o exercício de atividade de investigação ou altamente qualificada.\n-Saiba onde pode realizar o serviço e quais as vantagens de cada c"
-    },
-    {
-      "time": "2026-12-25T18:48:25Z",
       "source_id": "src_b8fe052c05da",
       "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
       "state": "changed_pending_review",

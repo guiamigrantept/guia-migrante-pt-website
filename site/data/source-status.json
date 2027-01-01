@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-31T23:42:31Z",
+  "generated_at": "2027-01-01T07:00:45Z",
   "baseline_complete": true,
   "blocked_pages": {
     "en/transportes.html": [
@@ -45,7 +45,8 @@
     ],
     "legalizacao.html": [
       "src_6be8c3783532",
-      "src_863b5ed4598b"
+      "src_863b5ed4598b",
+      "src_d3b88e353cf6"
     ],
     "pais-terceiro.html": [
       "src_6be8c3783532"
@@ -53,6 +54,12 @@
     "situacoes-especiais.html": [
       "src_6be8c3783532",
       "src_c32f3c43a12c"
+    ],
+    "investimento.html": [
+      "src_d3b88e353cf6"
+    ],
+    "titulo-residencia-renovacao-segunda-via.html": [
+      "src_d3b88e353cf6"
     ],
     "contactos.html": [
       "src_c32f3c43a12c",
@@ -71,6 +78,9 @@
     "longa-duracao.html": [
       "src_52321d8bd72b",
       "src_c71b71d3bfa4"
+    ],
+    "protecao-temporaria.html": [
+      "src_c19276c8aef5"
     ],
     "consumidor.html": [
       "src_ed371aefaa82"
@@ -115,9 +125,6 @@
       "src_719747d5f007",
       "src_b4112d074e22",
       "src_b4ac6b5d98df"
-    ],
-    "protecao-temporaria.html": [
-      "src_c19276c8aef5"
     ],
     "independente-empreendedor.html": [
       "src_ad5fd491e054",
@@ -239,7 +246,7 @@
       "url": "https://aima.gov.pt/documents/respostas-perguntas-frequentes-informacoes-032026.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:37:28Z",
+      "checked_at": "2027-01-01T06:55:23Z",
       "changed_at": null,
       "pages": [
         "en/mudanca-saida.html",
@@ -247,41 +254,42 @@
         "titulo-residencia-renovacao-segunda-via.html"
       ],
       "required": false,
-      "failure_count": 472,
+      "failure_count": 473,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /documents/respostas-perguntas-frequentes-informacoes-032026.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_3504f1eb6b62": {
       "url": "https://aima.gov.pt/en/lojas-aima",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:30Z",
+      "checked_at": "2027-01-01T06:55:26Z",
       "changed_at": null,
       "pages": [
         "contactos.html",
         "en/contactos.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_076880484ab9": {
       "url": "https://aima.gov.pt/media/pages/documents/65bdef72e3-1738778874/pi_portugues.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:37:32Z",
+      "checked_at": "2027-01-01T06:55:28Z",
       "changed_at": null,
       "pages": [
         "asilo.html",
         "en/asilo.html"
       ],
       "required": false,
-      "failure_count": 472,
+      "failure_count": 473,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/65bdef72e3-1738778874/pi_portugues.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_6be8c3783532": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:37:35Z",
+      "checked_at": "2027-01-01T06:55:32Z",
       "changed_at": "2026-12-04T20:51:19Z",
       "pages": [
         "en/estudantes.html",
@@ -297,40 +305,42 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "5a5e2a3466098221f1e83f64bc653a89158e45163de281e8d2f8a2efbce71edf",
-      "diff_excerpt": "-Centros Locais de Apoio à Integração de Migrantes (CLAIM)\n-Saber mais"
+      "candidate_sha256": "01ed2bac681d204c249fb4b569d4cd10248b34602607ce2b7b98fddae50dc29c",
+      "diff_excerpt": "-Centros Locais de Apoio à Integração de Migrantes (CLAIM)\n-Saber mais\n-2026\n+2027"
     },
     "src_2c926c8cea06": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/concessao-de-autorizacao-de-residencia-cplp",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:40Z",
+      "checked_at": "2027-01-01T06:55:37Z",
       "changed_at": null,
       "pages": [
         "cplp.html",
         "en/cplp.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_db2bf0a41ff1": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/protecao-temporaria",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:43Z",
+      "checked_at": "2027-01-01T06:55:39Z",
       "changed_at": null,
       "pages": [
         "en/protecao-temporaria.html",
         "protecao-temporaria.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_c32f3c43a12c": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/rede-claim",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:37:45Z",
+      "checked_at": "2027-01-01T06:55:42Z",
       "changed_at": "2026-12-04T20:51:30Z",
       "pages": [
         "contactos.html",
@@ -344,14 +354,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "82877d70535978508b882cf2ccc6b698196c6c61b5cb32ba3dd7bc68986d3eb3",
-      "diff_excerpt": "-Centros Locais de Apoio à Integração de Migrantes (CLAIM)\n+Página não encontrada\n-Versão Portuguesa\n-Respostas às Questões mais Frequentes\n-English Version\n-Answers to the most frequently asked Quetions\n-Version Francaise\n-Réponses aux questions les plus fréquentes\n-Українська версія\n-відповіді на поширені запитання\n-النسخة العربية\n-إجابات على الأسئلة المتداولة\n-हिन्दी संस्करण\n-अक्सर पूछे जाने वाले प्रश्नों के उत्तर\n-國語版\n-常见问题解答"
+      "candidate_sha256": "559d5d7bf14982e310cff784600860c20431b7fd8e82da0ce9dfc0d3ed815617",
+      "diff_excerpt": "-Centros Locais de Apoio à Integração de Migrantes (CLAIM)\n+Página não encontrada\n-Versão Portuguesa\n-Respostas às Questões mais Frequentes\n-English Version\n-Answers to the most frequently asked Quetions\n-Version Francaise\n-Réponses aux questions les plus fréquentes\n-Українська версія\n-відповіді на поширені запитання\n-النسخة العربية\n-إجابات على الأسئلة المتداولة\n-हिन्दी संस्करण\n-अक्सर पूछे जाने वाले प्रश्नों के उत्तर\n-國語版\n-常见问题解答\n-2026\n+2027"
     },
     "src_f0b1b75348f3": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/regime-transitorio",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:48Z",
+      "checked_at": "2027-01-01T06:55:45Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -359,38 +369,41 @@
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_66b58cce4354": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/renovacao-de-titulo-de-residencia-cplp",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:50Z",
+      "checked_at": "2027-01-01T06:55:47Z",
       "changed_at": null,
       "pages": [
         "cplp.html",
         "en/cplp.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_064cff7e6d52": {
       "url": "https://aima.gov.pt/pt/a-aima/sobre-nos/estatutos",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:53Z",
+      "checked_at": "2027-01-01T06:55:50Z",
       "changed_at": null,
       "pages": [
         "contactos.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_81f1d1f37f02": {
       "url": "https://aima.gov.pt/pt/decreto-regulamentar-da-lei-de-estrangeiros-alteracoes/perguntas-frequentes",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:58Z",
+      "checked_at": "2027-01-01T06:55:56Z",
       "changed_at": null,
       "pages": [
         "aima-agendamento-problemas.html",
@@ -400,13 +413,14 @@
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_863b5ed4598b": {
       "url": "https://aima.gov.pt/pt/estudar",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:01Z",
+      "checked_at": "2027-01-01T06:55:59Z",
       "changed_at": "2026-09-28T21:15:02Z",
       "pages": [
         "en/legalizacao.html",
@@ -414,27 +428,28 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "1b64b92c03dddbc6984f740cd62bf78fee6b151c5a454114f31b20f3fcb1b66c",
-      "diff_excerpt": "+Nacionais UE e Familiares\n+Nacionais UE e Familiares\n+Direitos Schengen | Schengen Rights"
+      "candidate_sha256": "7260a8846c4bef0bde86ae0f75aa2f150dfad811e9ae5438a20dce5b45174a0e",
+      "diff_excerpt": "+Nacionais UE e Familiares\n+Nacionais UE e Familiares\n+Direitos Schengen | Schengen Rights\n-2026\n+2027"
     },
     "src_996c678197f2": {
       "url": "https://aima.gov.pt/pt/lingua-portuguesa/cursos-de-portugues-lingua-de-acolhimento-pla",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:16Z",
+      "checked_at": "2027-01-01T06:56:16Z",
       "changed_at": null,
       "pages": [
         "en/portugues.html",
         "portugues.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_e392a810f5d3": {
       "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares/familiares-de-nacionais-ue",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:18Z",
+      "checked_at": "2027-01-01T06:56:19Z",
       "changed_at": null,
       "pages": [
         "en/familia.html",
@@ -443,26 +458,28 @@
         "ue-familiares.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_4fb71a74680c": {
       "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares/nacionais-ue/certificado-de-registo-para-nacionais-ue",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:21Z",
+      "checked_at": "2027-01-01T06:56:22Z",
       "changed_at": null,
       "pages": [
         "en/ue-familiares.html",
         "ue-familiares.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_553e19536460": {
       "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares/nacionais-ue/certificado-de-residencia-permanente-para-nacionais-ue",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:23Z",
+      "checked_at": "2027-01-01T06:56:25Z",
       "changed_at": null,
       "pages": [
         "en/longa-duracao.html",
@@ -471,13 +488,14 @@
         "ue-familiares.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_cbed4d38b3bf": {
       "url": "https://aima.gov.pt/pt/noticias/aima-lanca-novo-servico-online",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:26Z",
+      "checked_at": "2027-01-01T06:56:28Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-urgentes.html",
@@ -486,26 +504,28 @@
         "titulo-residencia-renovacao-segunda-via.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_48b0a401cee7": {
       "url": "https://aima.gov.pt/pt/noticias/atualizacao-da-tabela-de-taxas",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:29Z",
+      "checked_at": "2027-01-01T06:56:31Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_984aab257167": {
       "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:34Z",
+      "checked_at": "2027-01-01T06:56:37Z",
       "changed_at": null,
       "pages": [
         "aima-agendamento-problemas.html",
@@ -514,26 +534,28 @@
         "ue-familiares.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_0bb3fdad0761": {
       "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-cartao-titulo-de-residencia",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:37Z",
+      "checked_at": "2027-01-01T06:56:40Z",
       "changed_at": null,
       "pages": [
         "en/mudanca-saida.html",
         "mudanca-saida.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_2b0880736b8a": {
       "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-certificados-e-cartoes-de-residencia-permanentes-de-nacionais-ue-e-familiares",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:42Z",
+      "checked_at": "2027-01-01T06:56:45Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -542,193 +564,212 @@
         "titulo-residencia-renovacao-segunda-via.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "candidate_sha256": null,
+      "diff_excerpt": null,
+      "note": "AIMA related-news teaser-only change accepted automatically; article body unchanged"
     },
     "src_7c058712b7c1": {
       "url": "https://aima.gov.pt/pt/noticias/protecao-temporaria-para-pessoas-deslocados-da-ucrania-prorrogada-ate-2027",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:45Z",
+      "checked_at": "2027-01-01T06:56:48Z",
       "changed_at": null,
       "pages": [
         "en/protecao-temporaria.html",
         "protecao-temporaria.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "candidate_sha256": null,
+      "diff_excerpt": null,
+      "note": "AIMA related-news teaser-only change accepted automatically; article body unchanged"
     },
     "src_7ef818918ee4": {
       "url": "https://aima.gov.pt/pt/pesquisa?q=artigo+122",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:53Z",
+      "checked_at": "2027-01-01T06:56:56Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_f7af44a4f429": {
       "url": "https://aima.gov.pt/pt/trabalhar",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:58Z",
+      "checked_at": "2027-01-01T06:57:02Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_136e595aa025": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-art-90-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:00Z",
+      "checked_at": "2027-01-01T06:57:04Z",
       "changed_at": null,
       "pages": [
         "altamente-qualificado.html",
         "en/altamente-qualificado.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_0bac1c39c7d8": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-exercida-para-empresa-certificada-art-90-o-tech-visa",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:03Z",
+      "checked_at": "2027-01-01T06:57:07Z",
       "changed_at": null,
       "pages": [
         "altamente-qualificado.html",
         "en/altamente-qualificado.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_8673ad284f9a": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-independente-com-dispensa-de-visto-de-residencia-art-89-o-n-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:05Z",
+      "checked_at": "2027-01-01T06:57:11Z",
       "changed_at": null,
       "pages": [
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_2c93b8684649": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-independente-com-visto-de-residencia-art-89-o-n-o1",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:08Z",
+      "checked_at": "2027-01-01T06:57:14Z",
       "changed_at": null,
       "pages": [
         "en/independente-empreendedor.html",
         "independente-empreendedor.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_482b94cf7722": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-dispensa-de-visto-de-residencia-art-88-o-n-o-",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:10Z",
+      "checked_at": "2027-01-01T06:57:17Z",
       "changed_at": null,
       "pages": [
         "legalizacao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_7e11330093ac": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-para-procura-de-trabalho-art-88-o-n-o7",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:15Z",
+      "checked_at": "2027-01-01T06:57:23Z",
       "changed_at": null,
       "pages": [
         "en/trabalho.html",
         "trabalho.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_485a932adf3e": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:18Z",
+      "checked_at": "2027-01-01T06:57:26Z",
       "changed_at": null,
       "pages": [
         "en/nomada-digital.html",
         "nomada-digital.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_b5f7c69a3a4d": {
       "url": "https://aima.gov.pt/pt/viver/aquisicao-do-estatuto-de-residente-de-longa-duracao-erld-art-125-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:25Z",
+      "checked_at": "2027-01-01T06:57:33Z",
       "changed_at": null,
       "pages": [
         "en/longa-duracao.html",
         "longa-duracao.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_3b1a39e98563": {
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:28Z",
+      "checked_at": "2027-01-01T06:57:36Z",
       "changed_at": null,
       "pages": [
         "en/investimento.html",
         "investimento.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_eab89101abb0": {
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a/portal-ari",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:30Z",
+      "checked_at": "2027-01-01T06:57:39Z",
       "changed_at": null,
       "pages": [
         "en/investimento.html",
         "investimento.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_139f74e2e14d": {
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-vitimas-de-trafico-de-pessoas-ou-de-acao-de-auxilio-a-imigracao-ilegal-art-109-o",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:33Z",
+      "checked_at": "2027-01-01T06:57:41Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-especiais.html",
         "situacoes-especiais.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_f1f0aab11199": {
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-regime-e-requisitos-gerais-art-o-77-o-n-o-1",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:35Z",
+      "checked_at": "2027-01-01T06:57:44Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -737,33 +778,36 @@
         "pais-terceiro.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_1108a2df22fa": {
       "url": "https://aima.gov.pt/pt/viver/concessao-de-cartao-azul-ue-e-autorizacao-de-residencia-para-titulares-de-cartao-azul-ue-noutro-estado-membro-art-121-o-a-e-segu",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:38Z",
+      "checked_at": "2027-01-01T06:57:46Z",
       "changed_at": null,
       "pages": [
         "altamente-qualificado.html",
         "en/altamente-qualificado.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_a4c0a29d56f8": {
       "url": "https://aima.gov.pt/pt/viver/menores-filhos-de-cidadaos-estrangeiros-titulares-de-autorizacao-de-residencia-nascidos-em-portugal-art-122-o-1-al-a",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:40Z",
+      "checked_at": "2027-01-01T06:57:49Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-especiais.html",
         "situacoes-especiais.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_46b89dc01528": {
       "url": "https://aima.gov.pt/pt/viver/reagrupamento-familiar",
@@ -782,7 +826,7 @@
       "url": "https://aima.gov.pt/pt/viver/reagrupamento-familiar-com-familiar-em-territorio-nacional-art-98-o-n-o-2",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:45Z",
+      "checked_at": "2027-01-01T06:57:54Z",
       "changed_at": null,
       "pages": [
         "en/familia.html",
@@ -790,13 +834,14 @@
         "familia.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_db343c2f6967": {
       "url": "https://aima.gov.pt/pt/viver/reagrupamento-familiar-com-familiar-fora-de-territorio-nacional-art-98-o-n-o-1",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:48Z",
+      "checked_at": "2027-01-01T06:57:56Z",
       "changed_at": null,
       "pages": [
         "en/familia.html",
@@ -805,41 +850,42 @@
         "reagrupamento-familiar.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_1a5a6913096f": {
       "url": "https://anacom.pt/render.jsp?contentId=1825544",
       "domain": "anacom.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:39:56Z",
+      "checked_at": "2027-01-01T06:58:05Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
         "servicos-casa.html"
       ],
       "required": false,
-      "failure_count": 85,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='anacom.pt', port=443): Max retries exceeded with url: /render.jsp?contentId=1825544 (Caused by ConnectTimeoutError(<HTTPSConnection(host='anacom.pt', port=443) at 0x7f05a49e0920>, 'Connection to anacom.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 86,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='anacom.pt', port=443): Max retries exceeded with url: /render.jsp?contentId=1825544 (Caused by ConnectTimeoutError(<HTTPSConnection(host='anacom.pt', port=443) at 0x7fd8dd3051f0>, 'Connection to anacom.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_1d0d8bb32004": {
       "url": "https://anacom.pt/render.jsp?contentId=1842813",
       "domain": "anacom.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:40:04Z",
+      "checked_at": "2027-01-01T06:58:13Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
         "servicos-casa.html"
       ],
       "required": false,
-      "failure_count": 85,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='anacom.pt', port=443): Max retries exceeded with url: /render.jsp?contentId=1842813 (Caused by ConnectTimeoutError(<HTTPSConnection(host='anacom.pt', port=443) at 0x7f05a49e39b0>, 'Connection to anacom.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 86,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='anacom.pt', port=443): Max retries exceeded with url: /render.jsp?contentId=1842813 (Caused by ConnectTimeoutError(<HTTPSConnection(host='anacom.pt', port=443) at 0x7fd8dd304500>, 'Connection to anacom.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_5c8489b0954a": {
       "url": "https://clientebancario.bportugal.pt/pt-pt/o-que-sao",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:40:15Z",
+      "checked_at": "2027-01-01T06:58:24Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html",
@@ -853,7 +899,7 @@
       "url": "https://clientebancario.bportugal.pt/pt-pt/perguntas-frequentes",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:40:17Z",
+      "checked_at": "2027-01-01T06:58:27Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html",
@@ -867,7 +913,7 @@
       "url": "https://contactenos.aima.gov.pt/contact-form",
       "domain": "contactenos.aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:26Z",
+      "checked_at": "2027-01-01T06:58:35Z",
       "changed_at": null,
       "pages": [
         "aima-agendamento-problemas.html",
@@ -879,14 +925,14 @@
         "titulo-residencia-renovacao-segunda-via.html"
       ],
       "required": false,
-      "failure_count": 472,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x7f05a5017470>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 473,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='contactenos.aima.gov.pt', port=443): Max retries exceeded with url: /contact-form (Caused by ConnectTimeoutError(<HTTPSConnection(host='contactenos.aima.gov.pt', port=443) at 0x7fd8dcdd9d00>, 'Connection to contactenos.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_e36005383a29": {
       "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
@@ -901,7 +947,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/lei/3-2024-836604892",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
@@ -930,21 +976,21 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Arrendamento/Recibos/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:50Z",
+      "checked_at": "2027-01-01T06:58:59Z",
       "changed_at": null,
       "pages": [
         "en/habitacao.html",
         "habitacao.html"
       ],
       "required": false,
-      "failure_count": 472,
+      "failure_count": 473,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_6400da2dbb70": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Dados_pessoais_familia/Dados_pessoais/Morada/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:50Z",
+      "checked_at": "2027-01-01T06:58:59Z",
       "changed_at": null,
       "pages": [
         "en/impostos.html",
@@ -953,98 +999,98 @@
         "mudanca-saida.html"
       ],
       "required": false,
-      "failure_count": 472,
+      "failure_count": 473,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_cac85a755325": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Residir_em_Portugal/Alteracao_nao_residente_para_residente/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:50Z",
+      "checked_at": "2027-01-01T06:59:00Z",
       "changed_at": null,
       "pages": [
         "en/impostos.html",
         "impostos.html"
       ],
       "required": false,
-      "failure_count": 472,
+      "failure_count": 473,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_0ea9b0928bd2": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:40:54Z",
+      "checked_at": "2027-01-01T06:59:04Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos; browser fallback failed: browser-rendered source text too short"
     },
     "src_10df7741dfe0": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:40:56Z",
+      "checked_at": "2027-01-01T06:59:06Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues; browser fallback failed: browser-rendered source text too short"
     },
     "src_962f8edbc412": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:40:57Z",
+      "checked_at": "2027-01-01T06:59:07Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-em-Portugal; browser fallback failed: browser-rendered source text too short"
     },
     "src_ac02e2cb2311": {
       "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:40:58Z",
+      "checked_at": "2027-01-01T06:59:09Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues; browser fallback failed: browser-rendered source text too short"
     },
     "src_aa440bba100b": {
       "url": "https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:00Z",
+      "checked_at": "2027-01-01T06:59:10Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa; browser fallback failed: browser-rendered source text too short"
     },
     "src_3c7634597430": {
       "url": "https://justica.gov.pt/Servicos/Apresentar-queixa",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:01Z",
+      "checked_at": "2027-01-01T06:59:12Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
@@ -1053,35 +1099,35 @@
         "situacoes-urgentes.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Apresentar-queixa; browser fallback failed: browser-rendered source text too short"
     },
     "src_1a10460aaa69": {
       "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:04Z",
+      "checked_at": "2027-01-01T06:59:15Z",
       "changed_at": null,
       "pages": [
         "en/nacionalidade.html",
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade; browser fallback failed: browser-rendered source text too short"
     },
     "src_fb82d424d16e": {
       "url": "https://justica.gov.pt/Servicos/Iniciar-processo-de-casamento",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:05Z",
+      "checked_at": "2027-01-01T06:59:16Z",
       "changed_at": null,
       "pages": [
         "en/registos-civis.html",
         "registos-civis.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Iniciar-processo-de-casamento; browser fallback failed: browser-rendered source text too short",
       "candidate_sha256": null,
       "diff_excerpt": null,
@@ -1091,48 +1137,48 @@
       "url": "https://justica.gov.pt/Servicos/Pedir-apoio-judiciario",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:07Z",
+      "checked_at": "2027-01-01T06:59:18Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
         "en/discriminacao-apoio.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Pedir-apoio-judiciario; browser fallback failed: browser-rendered source text too short"
     },
     "src_8075539b4165": {
       "url": "https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:11Z",
+      "checked_at": "2027-01-01T06:59:22Z",
       "changed_at": null,
       "pages": [
         "nacionalidade.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade; browser fallback failed: browser-rendered source text too short"
     },
     "src_2e8500a7bec3": {
       "url": "https://justica.gov.pt/servicos/registar-nascimento",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:12Z",
+      "checked_at": "2027-01-01T06:59:24Z",
       "changed_at": null,
       "pages": [
         "en/registos-civis.html",
         "registos-civis.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/servicos/registar-nascimento; browser fallback failed: browser-rendered source text too short"
     },
     "src_ea73d986f525": {
       "url": "https://portal-renovacoes.aima.gov.pt/",
       "domain": "portal-renovacoes.aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:41:14Z",
+      "checked_at": "2027-01-01T06:59:26Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
@@ -1150,21 +1196,21 @@
       "url": "https://services.aima.gov.pt/",
       "domain": "services.aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:41:23Z",
+      "checked_at": "2027-01-01T06:59:34Z",
       "changed_at": null,
       "pages": [
         "en/legalizacao.html",
         "legalizacao.html"
       ],
       "required": false,
-      "failure_count": 472,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f05a5015280>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 473,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7fd8dcdd9b50>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_7373fed611f4": {
       "url": "https://simuladorpotencia.erse.pt/",
       "domain": "simuladorpotencia.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:41:32Z",
+      "checked_at": "2027-01-01T06:59:43Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
@@ -1177,21 +1223,21 @@
       "url": "https://simuladorprecos.erse.pt/",
       "domain": "simuladorprecos.erse.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:33Z",
+      "checked_at": "2027-01-01T06:59:44Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
         "servicos-casa.html"
       ],
       "required": false,
-      "failure_count": 23,
+      "failure_count": 24,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_60492ffd3a5c": {
       "url": "https://www.cig.gov.pt/area-portal-da-violencia/portal-violencia-domestica/apoio-vitimas-violencia-domestica",
       "domain": "www.cig.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:41:35Z",
+      "checked_at": "2027-01-01T06:59:46Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-urgentes.html",
@@ -1203,35 +1249,36 @@
     "src_9ddecb880ea8": {
       "url": "https://www.cm-amadora.pt/pt/intervencao-social/interculturalidade/10606-claim-centro-local-de-apoio-a-integracao-de-migrantes.html",
       "domain": "www.cm-amadora.pt",
-      "state": "healthy",
-      "checked_at": "2026-12-31T23:41:37Z",
+      "state": "fetch_error",
+      "checked_at": "2027-01-01T06:59:48Z",
       "changed_at": null,
       "pages": [
         "contactos.html",
         "en/contactos.html"
       ],
       "required": false,
-      "fetch_method": "requests"
+      "failure_count": 1,
+      "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://www.cm-amadora.pt/pt/intervencao-social/interculturalidade/10606-claim-centro-local-de-apoio-a-integracao-de-migrantes.html; browser fallback failed: browser-rendered source text too short"
     },
     "src_558a74079aff": {
       "url": "https://www.dges.gov.pt/pt/pagina/reconhecimento?canal=Sou-Estudante",
       "domain": "www.dges.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:53Z",
+      "checked_at": "2027-01-01T07:00:05Z",
       "changed_at": null,
       "pages": [
         "en/qualificacoes.html",
         "qualificacoes.html"
       ],
       "required": false,
-      "failure_count": 58,
+      "failure_count": 59,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/pagina/reconhecimento?canal=Sou-Estudante (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     "src_a819c8428bc5": {
       "url": "https://www.erse.pt/consumidores-de-energia/destaques/mudanca-de-comercializador",
       "domain": "www.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:41:54Z",
+      "checked_at": "2027-01-01T07:00:06Z",
       "changed_at": null,
       "pages": [
         "en/servicos-casa.html",
@@ -1244,7 +1291,7 @@
       "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
       "domain": "www.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:58Z",
+      "checked_at": "2027-01-01T07:00:09Z",
       "changed_at": null,
       "pages": [
         "en/escola-familias.html",
@@ -1260,7 +1307,7 @@
       "url": "https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal",
       "domain": "www.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:59Z",
+      "checked_at": "2027-01-01T07:00:10Z",
       "changed_at": null,
       "pages": [
         "en/integracao.html",
@@ -1278,7 +1325,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:01Z",
+      "checked_at": "2027-01-01T07:00:13Z",
       "changed_at": "2026-11-18T01:01:54Z",
       "pages": [
         "en/trabalho-direitos.html",
@@ -1293,7 +1340,7 @@
       "url": "https://www.gov.pt/servicos/alterar-a-morada-e-outros-dados-registados-na-seguranca-social",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:04Z",
+      "checked_at": "2027-01-01T07:00:15Z",
       "changed_at": "2026-12-20T12:48:18Z",
       "pages": [
         "en/mudanca-saida.html",
@@ -1308,7 +1355,7 @@
       "url": "https://www.gov.pt/servicos/consultar-corpo-diplomatico-acreditado-em-lisboa",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:04Z",
+      "checked_at": "2027-01-01T07:00:16Z",
       "changed_at": "2026-12-20T12:48:19Z",
       "pages": [
         "contactos.html",
@@ -1323,7 +1370,7 @@
       "url": "https://www.gov.pt/servicos/contactar-linha-telefonica-de-informacao-as-vitimas-de-violencia-domestica",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:04Z",
+      "checked_at": "2027-01-01T07:00:16Z",
       "changed_at": null,
       "pages": [
         "en/situacoes-urgentes.html",
@@ -1336,7 +1383,7 @@
       "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:05Z",
+      "checked_at": "2027-01-01T07:00:18Z",
       "changed_at": "2026-12-20T12:48:24Z",
       "pages": [
         "dia-a-dia.html",
@@ -1353,7 +1400,7 @@
       "url": "https://www.gov.pt/servicos/livro-de-reclamacoes-compra",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:05Z",
+      "checked_at": "2027-01-01T07:00:18Z",
       "changed_at": null,
       "pages": [
         "consumidor.html",
@@ -1366,7 +1413,7 @@
       "url": "https://www.gov.pt/servicos/mudar-de-centro-de-saude",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:06Z",
+      "checked_at": "2027-01-01T07:00:19Z",
       "changed_at": "2026-12-20T12:48:26Z",
       "pages": [
         "en/saude-completa.html",
@@ -1381,7 +1428,7 @@
       "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:08Z",
+      "checked_at": "2027-01-01T07:00:20Z",
       "changed_at": "2026-12-20T12:48:27Z",
       "pages": [
         "en/nacionalidade.html",
@@ -1396,7 +1443,7 @@
       "url": "https://www.gov.pt/servicos/pedir-equivalencia-de-habilitacoes-estrangeiras-do-ensino-basico-e-secundario",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:08Z",
+      "checked_at": "2027-01-01T07:00:21Z",
       "changed_at": "2026-12-20T12:48:32Z",
       "pages": [
         "en/escola-familias.html",
@@ -1411,7 +1458,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-da-seguranca-social-niss-",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:09Z",
+      "checked_at": "2027-01-01T07:00:22Z",
       "changed_at": "2026-12-20T12:48:33Z",
       "pages": [
         "dia-a-dia.html",
@@ -1428,7 +1475,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:09Z",
+      "checked_at": "2027-01-01T07:00:22Z",
       "changed_at": "2026-12-20T12:48:34Z",
       "pages": [
         "dia-a-dia.html",
@@ -1445,7 +1492,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-numero-de-utente-do-sns",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:10Z",
+      "checked_at": "2027-01-01T07:00:22Z",
       "changed_at": "2026-12-20T12:48:35Z",
       "pages": [
         "dia-a-dia.html",
@@ -1462,7 +1509,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-reconhecimento-de-graus-academicos-e-diplomas-de-ensino-superior-estrangeiros",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:10Z",
+      "checked_at": "2027-01-01T07:00:23Z",
       "changed_at": "2026-12-20T12:48:35Z",
       "pages": [
         "en/qualificacoes.html",
@@ -1477,7 +1524,7 @@
       "url": "https://www.gov.pt/servicos/pedir-os-numeros-de-identificacao-fiscal-seguranca-social-e-nacional-de-utente-saude-para-estrangeiros",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:11Z",
+      "checked_at": "2027-01-01T07:00:24Z",
       "changed_at": "2026-12-20T12:48:36Z",
       "pages": [
         "dia-a-dia.html",
@@ -1494,7 +1541,7 @@
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:12Z",
+      "checked_at": "2027-01-01T07:00:25Z",
       "changed_at": "2026-12-20T12:48:38Z",
       "pages": [
         "en/estudantes.html",
@@ -1511,7 +1558,7 @@
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:13Z",
+      "checked_at": "2027-01-01T07:00:26Z",
       "changed_at": "2026-12-20T12:48:39Z",
       "pages": [
         "altamente-qualificado.html",
@@ -1528,7 +1575,7 @@
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-trabalho-dependente",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:13Z",
+      "checked_at": "2027-01-01T07:00:26Z",
       "changed_at": "2026-12-20T12:48:40Z",
       "pages": [
         "en/fora-de-portugal.html",
@@ -1545,7 +1592,7 @@
       "url": "https://www.gov.pt/servicos/pedir-visto-de-residencia-para-o-exercicio-de-atividade-profissional-independente-ou-para-imigrantes-empreendedores",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:13Z",
+      "checked_at": "2027-01-01T07:00:26Z",
       "changed_at": "2026-12-20T12:48:40Z",
       "pages": [
         "en/fora-de-portugal.html",
@@ -1562,7 +1609,7 @@
       "url": "https://www.gov.pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:14Z",
+      "checked_at": "2027-01-01T07:00:27Z",
       "changed_at": "2026-12-20T12:48:41Z",
       "pages": [
         "en/registos-civis.html",
@@ -1577,7 +1624,7 @@
       "url": "https://www.gov.pt/servicos/registar-um-nascimento",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:14Z",
+      "checked_at": "2027-01-01T07:00:27Z",
       "changed_at": "2026-12-20T12:48:41Z",
       "pages": [
         "en/registos-civis.html",
@@ -1585,56 +1632,56 @@
       ],
       "required": true,
       "fetch_method": "requests",
-      "candidate_sha256": "5ca996dde860168187d63fdfed848043be7da2be84c8d72b55a3f769f4a79ce0",
-      "diff_excerpt": "-Registar\n+Realizar serviço\n-25.06.2026\n+27.11.2026\n-Informação à sua medida\n-Quem pode registar um nascimento\n-Quando se pode registar um nascimento\n-Como e onde se pode registar um nascimento\n-Quanto tempo demora a receber o registo?\n+Quem pode realizar o serviço\n+Quando se pode realizar o serviço\n+Como e onde se pode realizar o serviço\n+Prazo\n-Informação à sua medida\n-Responda a um breve questionário e veja apenas a informação que lhe interessa.\n-de\n-Quem vai registar o nascimento?\n-Um ou ambos os pais\n-Outra pessoa\n-Anterior\n-Próximo\n+Pedir uma certidão de nascimento\n-Pedir uma certidão de nascimento\n-O serviço \"Registar um nascimento\" é da responsabilidade da entidade Instituto dos Registos e do Notariado.\n+O serviço \"Registar um nascimento\" é da responsabilidade da entidade Instituto dos Registos e do Notariado. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+      "candidate_sha256": "86b498a3efeb4bc1f8af1d33a324dc4db119728948ceaea182f8b1eb4359e479",
+      "diff_excerpt": "-Registar\n+Realizar serviço\n-25.06.2026\n+27.11.2026\n-Informação à sua medida\n-Quem pode registar um nascimento\n-Quando se pode registar um nascimento\n-Como e onde se pode registar um nascimento\n-Quanto tempo demora a receber o registo?\n+Quem pode realizar o serviço\n+Quando se pode realizar o serviço\n+Como e onde se pode realizar o serviço\n+Prazo\n-Informação à sua medida\n-Responda a um breve questionário e veja apenas a informação que lhe interessa.\n-de\n-Quem vai registar o nascimento?\n-Um ou ambos os pais\n-Outra pessoa\n-Anterior\n-Próximo\n-O serviço \"Registar um nascimento\" é da responsabilidade da entidade Instituto dos Registos e do Notariado.\n+O serviço \"Registar um nascimento\" é da responsabilidade da entidade Instituto dos Registos e do Notariado. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
     },
     "src_6262714f7433": {
       "url": "https://www.imt-ip.pt/condutores/informacoes-gerais/quero-ser-condutor/tenho-carta-de-conducao-estrangeira",
       "domain": "www.imt-ip.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:42:17Z",
+      "checked_at": "2027-01-01T07:00:31Z",
       "changed_at": null,
       "pages": [
         "carta-conducao.html",
         "en/carta-conducao.html"
       ],
       "required": false,
-      "failure_count": 472,
+      "failure_count": 473,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_d5d7259f1e55": {
       "url": "https://www.livroreclamacoes.pt/",
       "domain": "www.livroreclamacoes.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:42:18Z",
+      "checked_at": "2027-01-01T07:00:32Z",
       "changed_at": null,
       "pages": [
         "consumidor.html",
         "en/consumidor.html"
       ],
       "required": false,
-      "failure_count": 472,
+      "failure_count": 473,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_768fda908f67": {
       "url": "https://www.parlamento.pt/Parlamento/Paginas/entidades-administrativas-independentes.aspx",
       "domain": "www.parlamento.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:42:20Z",
+      "checked_at": "2027-01-01T07:00:32Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
         "en/discriminacao-apoio.html"
       ],
       "required": false,
-      "failure_count": 46,
+      "failure_count": 47,
       "error": "primary fetch failed: 403 Client Error: Forbidden for url: https://www.parlamento.pt/Parlamento/Paginas/entidades-administrativas-independentes.aspx; browser fallback skipped for repeatedly failing optional source"
     },
     "src_576f835cf78e": {
       "url": "https://www.portaldahabitacao.pt/porta-65-jovem",
       "domain": "www.portaldahabitacao.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:21Z",
+      "checked_at": "2027-01-01T07:00:34Z",
       "changed_at": null,
       "pages": [
         "apoios-sociais.html",
@@ -1649,7 +1696,7 @@
       "url": "https://www.portaldahabitacao.pt/porta-65mais",
       "domain": "www.portaldahabitacao.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:21Z",
+      "checked_at": "2027-01-01T07:00:34Z",
       "changed_at": null,
       "pages": [
         "en/habitacao.html",
@@ -1662,7 +1709,7 @@
       "url": "https://www.seg-social.pt/",
       "domain": "www.seg-social.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:42:22Z",
+      "checked_at": "2027-01-01T07:00:35Z",
       "changed_at": null,
       "pages": [
         "apoios-sociais.html",
@@ -1671,14 +1718,14 @@
         "transportes.html"
       ],
       "required": false,
-      "failure_count": 26,
+      "failure_count": 27,
       "error": "primary fetch failed: 513 Server Error:  for url: https://www.seg-social.pt/; browser fallback skipped for repeatedly failing optional source"
     },
     "src_d771f142ded7": {
       "url": "https://www.sns24.gov.pt/pt/guia/direitos-e-deveres-do-utente",
       "domain": "www.sns24.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:24Z",
+      "checked_at": "2027-01-01T07:00:36Z",
       "changed_at": "2026-12-28T01:10:25Z",
       "pages": [
         "en/saude-completa.html",
@@ -1693,7 +1740,7 @@
       "url": "https://www.sns24.gov.pt/pt/servico/servico-telefonico-de-callback",
       "domain": "www.sns24.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:24Z",
+      "checked_at": "2027-01-01T07:00:37Z",
       "changed_at": "2026-12-28T01:10:25Z",
       "pages": [
         "en/saude-completa.html",
@@ -1792,7 +1839,7 @@
       "url": "https://www.gov.pt/guias/qualificacoes-profissionais",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:00Z",
+      "checked_at": "2027-01-01T07:00:12Z",
       "changed_at": null,
       "pages": [
         "en/qualificacoes.html",
@@ -1805,7 +1852,7 @@
       "url": "https://www.gov.pt/servicos/fazer-uma-queixa-a-autoridade-para-as-condicoes-do-trabalho-act-",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:05Z",
+      "checked_at": "2027-01-01T07:00:17Z",
       "changed_at": "2026-12-20T12:48:23Z",
       "pages": [
         "discriminacao-apoio.html",
@@ -1824,7 +1871,7 @@
       "url": "https://www.gov.pt/servicos/pedir-informacoes-a-autoridade-para-as-condicoes-do-trabalho-act-",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:09Z",
+      "checked_at": "2027-01-01T07:00:21Z",
       "changed_at": "2026-12-20T12:48:33Z",
       "pages": [
         "en/trabalho-direitos.html",
@@ -1839,7 +1886,7 @@
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:12Z",
+      "checked_at": "2027-01-01T07:00:25Z",
       "changed_at": "2026-12-20T12:48:39Z",
       "pages": [
         "en/fora-de-portugal.html",
@@ -1856,7 +1903,7 @@
       "url": "https://www.gov.pt/servicos/requerer-o-abono-de-familia-para-criancas-e-jovens",
       "domain": "www.gov.pt",
       "state": "source_removed",
-      "checked_at": "2026-12-31T23:42:15Z",
+      "checked_at": "2027-01-01T07:00:28Z",
       "changed_at": "2026-12-20T12:48:42Z",
       "pages": [
         "apoios-sociais.html",
@@ -1869,7 +1916,7 @@
       "url": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:16Z",
+      "checked_at": "2027-01-01T07:00:29Z",
       "changed_at": "2026-12-20T12:48:44Z",
       "pages": [
         "carta-conducao.html",
@@ -1877,8 +1924,8 @@
       ],
       "required": true,
       "fetch_method": "requests",
-      "candidate_sha256": "291b6d772edec531534f028f5614fcbec58f617074169c1e871ae909def6b80b",
-      "diff_excerpt": "-06.03.2026\n+19.10.2026\n+Substituir a carta de condução\n+Pedir a segunda via da carta de condução\n-Pedir a segunda via da carta de condução\n-Substituir a carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+      "candidate_sha256": "dd6776c200c3e8593e6d4412fcf31d0215c2dc66331e04fc7390173a87f26b84",
+      "diff_excerpt": "-06.03.2026\n+19.10.2026\n-Pedir a segunda via da carta de condução\n+Pedir a segunda via da carta de condução\n-O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP.\n+O serviço \"Trocar carta de condução estrangeira por portuguesa\" é da responsabilidade da entidade Instituto da Mobilidade e dos Transportes, IP. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
     },
     "src_d1df42ba74b1": {
       "url": "https://aima.gov.pt/pt/perguntas-frequentes-faq-s",
@@ -1897,7 +1944,7 @@
       "url": "https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:56Z",
+      "checked_at": "2027-01-01T06:56:59Z",
       "changed_at": null,
       "pages": [
         "en/reagrupamento-familiar.html",
@@ -1905,38 +1952,41 @@
         "rendimentos-proprios.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_9826216c7f46": {
       "url": "https://aima.gov.pt/pt/viver/perguntas-frequentes-portal-de-servicos",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:43Z",
+      "checked_at": "2027-01-01T06:57:51Z",
       "changed_at": null,
       "pages": [
         "en/reagrupamento-familiar.html",
         "reagrupamento-familiar.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_7550184ea06d": {
       "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:13Z",
+      "checked_at": "2027-01-01T06:57:20Z",
       "changed_at": null,
       "pages": [
         "trabalho.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_38d2ecb1321b": {
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-48303975",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "nacionalidade.html"
@@ -1950,31 +2000,33 @@
       "url": "https://aima.gov.pt/pt/noticias/veja-conhecer-as-regras-para-renovacao-do-titulo-de-residencia-cplp",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:51Z",
+      "checked_at": "2027-01-01T06:56:54Z",
       "changed_at": null,
       "pages": [
         "cplp.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_e17cf1ff2121": {
       "url": "https://aima.gov.pt/pt/trabalhar/protocolo-de-cooperacao-para-a-migracao-laboral-regulada",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:20Z",
+      "checked_at": "2027-01-01T06:57:28Z",
       "changed_at": null,
       "pages": [
         "trabalho.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_fe50511a824a": {
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-1112898475",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
@@ -1988,7 +2040,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-122540646",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
@@ -2002,7 +2054,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "mudanca-saida.html",
@@ -2017,7 +2069,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445-946245941",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "reagrupamento-familiar.html"
@@ -2031,41 +2083,41 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Arrendamento/Contrato%20urbano/Paginas/default.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:49Z",
+      "checked_at": "2027-01-01T06:58:59Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
       ],
       "required": false,
-      "failure_count": 291,
+      "failure_count": 292,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_7273b7756241": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:51Z",
+      "checked_at": "2027-01-01T06:59:01Z",
       "changed_at": null,
       "pages": [
         "impostos.html",
         "independente-empreendedor.html"
       ],
       "required": false,
-      "failure_count": 291,
+      "failure_count": 292,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_5d9fd6dbb527": {
       "url": "https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada",
       "domain": "justica.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:30Z",
+      "checked_at": "2027-01-01T07:00:44Z",
       "changed_at": null,
       "pages": [
         "habitacao.html",
         "seguranca.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Pedir-informacao-predial-simplificada; browser fallback failed: browser-rendered source text too short",
       "candidate_sha256": null,
       "diff_excerpt": null,
@@ -2076,20 +2128,20 @@
       "url": "https://services.aima.gov.pt/CPLP",
       "domain": "services.aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:41:31Z",
+      "checked_at": "2027-01-01T06:59:42Z",
       "changed_at": null,
       "pages": [
         "cplp.html"
       ],
       "required": false,
-      "failure_count": 291,
-      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7f05a5015b20>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
+      "failure_count": 292,
+      "error": "primary fetch failed: HTTPSConnectionPool(host='services.aima.gov.pt', port=443): Max retries exceeded with url: /CPLP (Caused by ConnectTimeoutError(<HTTPSConnection(host='services.aima.gov.pt', port=443) at 0x7fd8dd0bb020>, 'Connection to services.aima.gov.pt timed out. (connect timeout=4)')); browser fallback skipped for repeatedly failing optional source"
     },
     "src_bcb6fdeda2b8": {
       "url": "https://www.gov.pt/guias/migrantes-cuidados-de-saude-em-portugal",
       "domain": "www.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:57Z",
+      "checked_at": "2027-01-01T07:00:08Z",
       "changed_at": null,
       "pages": [
         "saude-completa.html"
@@ -2104,7 +2156,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:01Z",
+      "checked_at": "2027-01-01T07:00:13Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2116,7 +2168,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes/obrigacoes-fiscais-e-pagamentos-impostos-e-contribuicoes",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:01Z",
+      "checked_at": "2027-01-01T07:00:13Z",
       "changed_at": null,
       "pages": [
         "impostos.html",
@@ -2129,7 +2181,7 @@
       "url": "https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes/trabalhador-independente",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:01Z",
+      "checked_at": "2027-01-01T07:00:13Z",
       "changed_at": null,
       "pages": [
         "independente-empreendedor.html"
@@ -2141,7 +2193,7 @@
       "url": "https://www.gov.pt/noticias/contratos-de-trabalho-para-pessoas-estrangeiras",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:02Z",
+      "checked_at": "2027-01-01T07:00:14Z",
       "changed_at": "2026-10-20T14:23:50Z",
       "pages": [
         "trabalho-direitos.html",
@@ -2156,7 +2208,7 @@
       "url": "https://www.gov.pt/servicos/abrir-atividade-nas-financas",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:03Z",
+      "checked_at": "2027-01-01T07:00:15Z",
       "changed_at": "2026-12-20T12:48:18Z",
       "pages": [
         "independente-empreendedor.html"
@@ -2170,7 +2222,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/17-2026-1123539997",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "nacionalidade.html"
@@ -2184,7 +2236,7 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00054.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:50Z",
+      "checked_at": "2027-01-01T06:59:00Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2196,7 +2248,7 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00307.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:51Z",
+      "checked_at": "2027-01-01T06:59:00Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2208,7 +2260,7 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00505.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:51Z",
+      "checked_at": "2027-01-01T06:59:00Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2220,20 +2272,20 @@
       "url": "https://www.dges.gov.pt/pt/faq/faqs-reconhecimento-de-graus-e-diplomas",
       "domain": "www.dges.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:45Z",
+      "checked_at": "2027-01-01T06:59:57Z",
       "changed_at": null,
       "pages": [
         "qualificacoes.html"
       ],
       "required": false,
-      "failure_count": 58,
+      "failure_count": 59,
       "error": "primary fetch failed: HTTPSConnectionPool(host='www.dges.gov.pt', port=443): Max retries exceeded with url: /pt/faq/faqs-reconhecimento-de-graus-e-diplomas (Caused by NewConnectionError(\"HTTPSConnection(host='www.dges.gov.pt', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser fallback skipped for repeatedly failing optional source"
     },
     "src_06fc81b77210": {
       "url": "https://www.gov.pt/guias/ter-uma-crianca/licenca-parental",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:01Z",
+      "checked_at": "2027-01-01T07:00:13Z",
       "changed_at": null,
       "pages": [
         "apoios-sociais.html"
@@ -2245,7 +2297,7 @@
       "url": "https://www.gov.pt/servicos/obter-informacoes-sobre-o-subsidio-de-doenca",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:07Z",
+      "checked_at": "2027-01-01T07:00:19Z",
       "changed_at": "2026-12-20T12:48:26Z",
       "pages": [
         "apoios-sociais.html"
@@ -2259,7 +2311,7 @@
       "url": "https://www.gov.pt/servicos/pedir-o-rendimento-social-de-insercao",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:10Z",
+      "checked_at": "2027-01-01T07:00:23Z",
       "changed_at": "2026-12-20T12:48:36Z",
       "pages": [
         "apoios-sociais.html"
@@ -2273,7 +2325,7 @@
       "url": "https://www.gov.pt/servicos/requerer-o-subsidio-de-desemprego",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:15Z",
+      "checked_at": "2027-01-01T07:00:28Z",
       "changed_at": "2026-12-20T12:48:42Z",
       "pages": [
         "apoios-sociais.html"
@@ -2287,20 +2339,20 @@
       "url": "https://www.imt-ip.pt/condutores/reconhecimento/troca-de-titulo-de-conducao-estrangeiro/cartas-de-conducao-emitidas-pelos-paises-da-ocde-e-cplp",
       "domain": "www.imt-ip.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:42:18Z",
+      "checked_at": "2027-01-01T07:00:31Z",
       "changed_at": null,
       "pages": [
         "carta-conducao.html"
       ],
       "required": false,
-      "failure_count": 290,
+      "failure_count": 291,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_7d91211809f3": {
       "url": "https://clientebancario.bportugal.pt/pt-pt/encargos",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:40:07Z",
+      "checked_at": "2027-01-01T06:58:16Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html"
@@ -2313,7 +2365,7 @@
       "url": "https://clientebancario.bportugal.pt/pt-pt/encerramento-de-conta",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:40:09Z",
+      "checked_at": "2027-01-01T06:58:19Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html"
@@ -2326,7 +2378,7 @@
       "url": "https://clientebancario.bportugal.pt/pt-pt/mudanca-de-conta",
       "domain": "clientebancario.bportugal.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:40:12Z",
+      "checked_at": "2027-01-01T06:58:22Z",
       "changed_at": null,
       "pages": [
         "banco-pagamentos.html"
@@ -2339,7 +2391,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445-222587916",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "mudanca-saida.html"
@@ -2353,7 +2405,7 @@
       "url": "https://aima.gov.pt/",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:37:27Z",
+      "checked_at": "2027-01-01T06:55:22Z",
       "changed_at": "2026-12-03T17:18:02Z",
       "pages": [
         "en/transportes.html",
@@ -2361,14 +2413,14 @@
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "cbc749ea2292721046d6547b5e441a64e0773f309502fbf0061082f9e04607e0",
-      "diff_excerpt": "+Pedido de certidão de contagem do tempo de residência legal\n+Exclusivamente online\n+certidao.aima.gov.pt\n+Candidaturas ao 2.º ciclo formativo\n+Até 15 de janeiro de 2027\n+Saiba mais\n+Título de Residência Digital\n+Concretiza a Medida 26 do Plano Nacional de Integração\n+Saiba mais\n+CLAIM\n+Atendimento, informação e apoio | Face-to-face services, information and support\n+Moradas e e-mails | Addresses and e-mails\n+Reagrupamento familiar Family Reunification\n+Pedidos de agendamento no Formulário de Contacto | Appointment requests via Contact Form\n+Aceda aqui | Click Here\n-AR caducadas após 30 de junho 2025 | Residence Permits experied after 30 June 2025\n+AR caducadas após 1 de julho de 2025 | Residence Permits experied after 1 July 2025\n-Reagrupamento familiar Family Reunification\n-Crianças e jovens com menos de 18 anos | Children and young people under 18\n-Aceda aqui | Click Here\n-Coimbra acolhe o 5.º Encontro Regional AIMA em Rede e reforça cooperação territorial para a integração\n-06.11.2026\n+Mais de 83% dos utentes inquiridos em 10 Lojas AIMA satisfeitos com o atendimento recebido\n+30.12.2026\n-Formulário de Contacto: Autorização de Residência Permanente\n-05.11.2026\n-Nova opção disponível\n+Conselho Diretivo da AIMA em reunião com Grupo de Trabalho para o Diálogo Inter-religioso\n+28.12.2026\n-4.º Encontro Regional AIMA em Rede reforça cooperação para a integração na Região Centro\n-07.10.2026\n+AIMA e IMT reforçam cooperação institucional para promover a integração dos cidadãos estrangeiros\n+23.12.2026"
+      "candidate_sha256": "7068ad115db1eeeb400411d888581c9b790ff4d9442e1bdf86a5befcd4a586c4",
+      "diff_excerpt": "+Pedido de certidão de contagem do tempo de residência legal\n+Exclusivamente online\n+certidao.aima.gov.pt\n+Candidaturas ao 2.º ciclo formativo\n+Até 15 de janeiro de 2027\n+Saiba mais\n+Título de Residência Digital\n+Concretiza a Medida 26 do Plano Nacional de Integração\n+Saiba mais\n+CLAIM\n+Atendimento, informação e apoio | Face-to-face services, information and support\n+Moradas e e-mails | Addresses and e-mails\n+Reagrupamento familiar Family Reunification\n+Pedidos de agendamento no Formulário de Contacto | Appointment requests via Contact Form\n+Aceda aqui | Click Here\n-AR caducadas após 30 de junho 2025 | Residence Permits experied after 30 June 2025\n+AR caducadas após 1 de julho de 2025 | Residence Permits experied after 1 July 2025\n-Reagrupamento familiar Family Reunification\n-Crianças e jovens com menos de 18 anos | Children and young people under 18\n-Aceda aqui | Click Here\n-Coimbra acolhe o 5.º Encontro Regional AIMA em Rede e reforça cooperação territorial para a integração\n-06.11.2026\n+Mais de 83% dos utentes inquiridos em 10 Lojas AIMA satisfeitos com o atendimento recebido\n+30.12.2026\n-Formulário de Contacto: Autorização de Residência Permanente\n-05.11.2026\n-Nova opção disponível\n+Conselho Diretivo da AIMA em reunião com Grupo de Trabalho para o Diálogo Inter-religioso\n+28.12.2026\n-4.º Encontro Regional AIMA em Rede reforça cooperação para a integração na Região Centro\n-07.10.2026\n+AIMA e IMT reforçam cooperação institucional para promover a integração dos cidadãos estrangeiros\n+23.12.2026\n-2026\n+2027"
     },
     "src_79e0a2f33906": {
       "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2026-1164281329",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "en/transportes.html",
@@ -2383,7 +2435,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2006-108134506",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "en/transportes.html",
@@ -2398,21 +2450,21 @@
       "url": "https://justica.gov.pt/",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:40:53Z",
+      "checked_at": "2027-01-01T06:59:03Z",
       "changed_at": null,
       "pages": [
         "en/transportes.html",
         "transportes.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/; browser fallback failed: browser-rendered source text too short"
     },
     "src_26f04e98a644": {
       "url": "https://www.erse.pt/consumidores-de-energia/eletricidade/contratarmudar-de-comercializador",
       "domain": "www.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:41:55Z",
+      "checked_at": "2027-01-01T07:00:06Z",
       "changed_at": null,
       "pages": [
         "servicos-casa.html"
@@ -2424,7 +2476,7 @@
       "url": "https://www.erse.pt/consumidores-de-energia/eletricidade/o-que-esta-incluido-no-preco",
       "domain": "www.erse.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:41:55Z",
+      "checked_at": "2027-01-01T07:00:06Z",
       "changed_at": null,
       "pages": [
         "servicos-casa.html"
@@ -2436,7 +2488,7 @@
       "url": "https://www.gov.pt/",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:41:55Z",
+      "checked_at": "2027-01-01T07:00:07Z",
       "changed_at": "2026-11-28T23:45:04Z",
       "pages": [
         "en/transportes.html",
@@ -2451,7 +2503,7 @@
       "url": "https://www.gov.pt/guias/garantia-de-produtos-comprados-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:41:56Z",
+      "checked_at": "2027-01-01T07:00:07Z",
       "changed_at": "2026-10-16T21:14:12Z",
       "pages": [
         "consumidor.html"
@@ -2465,7 +2517,7 @@
       "url": "https://www.gov.pt/guias/resolucao-de-conflitos-de-consumo",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:00Z",
+      "checked_at": "2027-01-01T07:00:12Z",
       "changed_at": null,
       "pages": [
         "consumidor.html"
@@ -2477,7 +2529,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2026-M-1033291312",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2491,7 +2543,7 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2025-992879809",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2505,7 +2557,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475-211441912",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2519,7 +2571,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475-211441930",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2533,7 +2585,7 @@
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475-213560866",
       "domain": "diariodarepublica.pt",
       "state": "covered_by_official_rss",
-      "checked_at": "2026-12-31T23:42:31Z",
+      "checked_at": "2027-01-01T07:00:45Z",
       "changed_at": null,
       "pages": [
         "trabalho-direitos.html"
@@ -2547,7 +2599,7 @@
       "url": "https://www.gov.pt/guias/pedir-o-divorcio-ou-a-separacao",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:00Z",
+      "checked_at": "2027-01-01T07:00:12Z",
       "changed_at": null,
       "pages": [
         "registos-civis.html"
@@ -2559,7 +2611,7 @@
       "url": "https://www.gov.pt/guias/saude-preventiva-em-portugal-vacinas-e-programas-de-rastreio",
       "domain": "www.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:42:01Z",
+      "checked_at": "2027-01-01T07:00:12Z",
       "changed_at": null,
       "pages": [
         "saude-completa.html"
@@ -2571,21 +2623,21 @@
       "url": "https://www.gov.pt/servicos/marcar-uma-consulta-no-centro-de-saude",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:06Z",
+      "checked_at": "2027-01-01T07:00:18Z",
       "changed_at": "2026-12-20T12:48:25Z",
       "pages": [
         "saude-completa.html"
       ],
       "required": true,
       "fetch_method": "requests",
-      "candidate_sha256": "b146b980057afa4402afda43c4853e0d7dbd3d5eb1595ad111b7b55947fc4282",
-      "diff_excerpt": "-05.06.2025\n+19.10.2026\n-O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde.\n+O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
+      "candidate_sha256": "2d9e96647de3e59db18580ee89a4a27f4f904321813fa36e46592126ceec06cd",
+      "diff_excerpt": "-05.06.2025\n+19.10.2026\n+Consultar a área pessoal do portal SNS 24\n+Obter o número nacional de utente do Serviço Nacional de Saúde (SNS)\n-Obter o número nacional de utente do Serviço Nacional de Saúde (SNS)\n-Consultar a área pessoal do portal SNS 24\n-O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde.\n+O serviço \"Marcar uma consulta no centro de saúde\" é da responsabilidade da entidade Administração Central do Sistema de Saúde. Em caso de dúvidas, utilize todos os contactos disponíveis para entrar em contacto com esta entidade."
     },
     "src_a21e2f4e0949": {
       "url": "https://www.gov.pt/servicos/pedir-a-isencao-de-taxas-moderadoras-por-insuficiencia-economica",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:07Z",
+      "checked_at": "2027-01-01T07:00:20Z",
       "changed_at": "2026-12-20T12:48:27Z",
       "pages": [
         "saude-completa.html"
@@ -2599,7 +2651,7 @@
       "url": "https://www.gov.pt/servicos/registar-um-nascimento-no-estrangeiro",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:14Z",
+      "checked_at": "2027-01-01T07:00:27Z",
       "changed_at": "2026-12-26T21:56:17Z",
       "pages": [
         "registos-civis.html"
@@ -2613,20 +2665,20 @@
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/IRS/Pages/Rendimentos_estrangeiro.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:50Z",
+      "checked_at": "2027-01-01T06:59:00Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
       ],
       "required": false,
-      "failure_count": 284,
+      "failure_count": 285,
       "error": "primary fetch failed: source text too short; browser fallback skipped for repeatedly failing optional source"
     },
     "src_03a4843a0b8f": {
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-01018.aspx",
       "domain": "info.portaldasfinancas.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:40:51Z",
+      "checked_at": "2027-01-01T06:59:01Z",
       "changed_at": null,
       "pages": [
         "impostos.html"
@@ -2638,33 +2690,33 @@
       "url": "https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:03Z",
+      "checked_at": "2027-01-01T06:59:13Z",
       "changed_at": null,
       "pages": [
         "habitacao.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Balcao-Nacional-do-Arrendamento; browser fallback failed: browser-rendered source text too short"
     },
     "src_6de9d828fd49": {
       "url": "https://justica.gov.pt/Servicos/Protecao-juridica",
       "domain": "justica.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:41:10Z",
+      "checked_at": "2027-01-01T06:59:21Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html"
       ],
       "required": true,
-      "failure_count": 55,
+      "failure_count": 56,
       "error": "primary fetch failed: 517 Server Error:  for url: https://justica.gov.pt/Servicos/Protecao-juridica; browser fallback failed: browser-rendered source text too short"
     },
     "src_52cdd04300b4": {
       "url": "https://www.cig.gov.pt/area-portal-da-violencia/portal-violencia-domestica/servico-de-informacao-as-vitimas-de-violencia-domestica",
       "domain": "www.cig.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:41:36Z",
+      "checked_at": "2027-01-01T06:59:47Z",
       "changed_at": null,
       "pages": [
         "discriminacao-apoio.html",
@@ -2677,7 +2729,7 @@
       "url": "https://www.gov.pt/servicos/requerer-o-subsidio-social-de-desemprego",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:15Z",
+      "checked_at": "2027-01-01T07:00:29Z",
       "changed_at": "2026-12-20T12:48:43Z",
       "pages": [
         "apoios-sociais.html"
@@ -2691,7 +2743,7 @@
       "url": "https://www.gov.pt/servicos/pedir-apoio-para-as-vitimas-de-trafico-de-pessoas",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:08Z",
+      "checked_at": "2027-01-01T07:00:21Z",
       "changed_at": "2026-12-20T12:48:32Z",
       "pages": [
         "situacoes-urgentes.html"
@@ -2705,102 +2757,103 @@
       "url": "https://www.seg-social.pt/documents/10152/729656/LINHA%2BNACIONAL%2BDE%2BEMERG%C3%8ANCIA%2BSOCIAL%2B-%2B144%2BLNES/597f3fad-9e5a-46ac-991d-9d375fb4610e",
       "domain": "www.seg-social.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:42:22Z",
+      "checked_at": "2027-01-01T07:00:35Z",
       "changed_at": null,
       "pages": [
         "situacoes-urgentes.html"
       ],
       "required": false,
-      "failure_count": 26,
+      "failure_count": 27,
       "error": "primary fetch failed: 513 Server Error:  for url: https://www.seg-social.pt/documents/10152/729656/LINHA%2BNACIONAL%2BDE%2BEMERG%C3%8ANCIA%2BSOCIAL%2B-%2B144%2BLNES/597f3fad-9e5a-46ac-991d-9d375fb4610e; browser fallback skipped for repeatedly failing optional source"
     },
     "src_f52860abec7d": {
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:03Z",
+      "checked_at": "2027-01-01T06:56:02Z",
       "changed_at": "2026-10-20T14:19:35Z",
       "pages": [
         "estudantes.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "ccf79db8ba58733d480cdd3248278eb9d45354074d71d42468dcbe2b30f5c78a",
+      "candidate_sha256": "e1c16db91f18e6143036a89c3581eb810516e4c04a991946d4f3538e8f08d3be",
       "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-Pode ser concedida autorização de residência ao estudante de ensino superior que não seja titular de visto de residência emitido nos termos do artigo 62.º, desde que tenha entrado legalmente em território nacional e preencha as demais condições estabelecidas no artigo 91.º (cf. n.º 4 do artigo 91.º do REPSAE).\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 4 do artigo 91.º do REPSAE);\n-• Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, usufrutuário, comodatário, entre outros) (\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE;\n+Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, usufrutuário, comodatário, entre outros) (\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n-o Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n-• Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n+Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n+Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n+Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n-• Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal (\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal (\n-• Comprovativo da entrada legal em território nacional, nos casos do nº 4 do artigo 91.º da Lei 23/2007 – REPSAE (dispensa de visto de residência).\n-• Comprovativo da matrícula em instituição de ensino superior;\n-• Comprovativo do pagamento de propinas exigidas pelo estabelecimento de ensino superior; se aplicável, a atestar por meio de declaração da Instituição de Ensino;\n-• Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n+Comprovativo da matrícula em instituição de ensino superior;\n+Comprovativo do pagamento de propinas exigidas pelo estabelecimento de ensino superior; se aplicável, a atestar por meio de declaração da Instituição de Ensino;\n+Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n-• Ao estudante do ensino superior admitido em estabelecimento de ensino superior aprovado nos termos do n.º 5 do artigo 91.º do REPSAE é dispensada a apresentação dos meios de subsistência e o comprovativo do pagamento de propinas.\n-• Ao estudante do ensino superior que seja beneficiário de bolsa de estudo atribuída pelo Instituto Camões - Instituto da Cooperação e da Língua, I. P., é dispensada a apresentação do comprovativo de matrícula, do pagamento de propinas, o seguro de saúde e o comprovativo dos meios de subsistência (n.º 2 do artigo 57.º do Decreto Regulamentar n.º 84/2007 de 5/11, na sua atual redação).\n-• A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n+Ao estudante do ensino superior que seja beneficiário de bolsa de estudo atribuída pelo Instituto Camões - Instituto da Cooperação e da Língua, I. P., é dispensada a apresentação do comprovativo de matrícula, do pagamento de propinas, o seguro de saúde e o comprovativo dos meios de subsistência (n.º 2 do artigo 57.º do Decreto Regulamentar n.º 84/2007 de 5/11, na sua atual redação).\n+A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n-• A autorização de residência concedida ao abrigo do artigo 91.º a estudantes do ensino superior é válida por três anos, renovável por iguais períodos e, nos casos em que a duração do programa de estudos seja inferior a três anos, é emitida pelo prazo da sua duração (n.º 2 do artigo 91.º REPSAE).\n-• A autorização de residência concedida a estudantes do ensino superior abrangidos por programas da União Europeia ou multilaterais que incluam medidas de mobilidade, ou por um acordo entre duas ou mais instituições do ensino superior, é de dois anos ou tem a duração do programa de estudos se for inferior, podendo ser de um ano no caso de não se encontra"
     },
     "src_428c67712ce8": {
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-estagiarios-art-93-o",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:06Z",
+      "checked_at": "2027-01-01T06:56:05Z",
       "changed_at": "2026-10-20T14:19:38Z",
       "pages": [
         "estudantes.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "d528ed188ef718b6879c57469bf3a60a3130556301164c51ecba3dc9e89e9fe6",
-      "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 93.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 93.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-Ao estagiário que não seja titular de visto de residência emitido nos termos do artigo 62.º pode ser concedida autorização de residência, se tiver entrado e permaneça legalmente em território nacional (cf. n.º 2 do artigo 93.º do REPSAE)\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 3 do artigo 93.º do REPSAE);\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE;\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n-o Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n-• Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n+Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n+Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n+Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n-• Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n-• Comprovativo da entrada e da permanência legais em Território Nacional, nos casos do nº 3 e artigo 93.º do REPSAE (dispensa de visto de residência).\n-• Contrato de formação com empresa ou organismo de formação profissional oficialmente reconhecido, no domínio do diploma do ensino superior de que é possuidor ou do ciclo de estudos que frequenta, o qual deve conter:\n-o Descrição do programa de formação, nomeadamente os respetivos objetivos educativos ou\n+Contrato de formação com empresa ou organismo de formação profissional oficialmente reconhecido, no domínio do diploma do ensino superior de que é possuidor ou do ciclo de estudos que frequenta, o qual deve conter:\n+Descrição do programa de formação, nomeadamente os respetivos objetivos educativos ou\n-o Duração e horário da formação;\n-o Localização e condições de supervisão do estágio;\n-o Caracterização da relação jurídica entre o estagiário e a entidade de acolhimento;\n-o Menção de que o estágio não substitui um posto de trabalho e de que a entidade de acolhimento se responsabiliza pelo reembolso ao Estado das despesas de estada e afastamento, caso o estagiário permaneça ilegalmente em território nacional.\n-• Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n+Duração e horário da formação;\n+Localização e condições de supervisão do estágio;\n+Caracterização da relação jurídica entre o estagiário e a entidade de acolhimento;\n+Menção de que o estágio não substitui um posto de trabalho e de que a entidade de acolhimento se responsabiliza pelo reembolso ao Estado das despesas de estada e afastamento, caso o estagiário permaneça ilegalmente em território nacional.\n+Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n-• A autorização de residência concedida a estagiários é válida por seis meses, pela duração do programa de estágio, acrescida de um período de três meses, caso esta seja inferior a seis meses, ou por dois anos no caso de estágio de longa duração, podendo neste caso ser renovada uma vez pelo período remanescente do programa de estágio (cf. n.º 2 do artigo 93.º do REPSAE).\n-• A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n+A autorização de residência concedida a estagiários é válida por seis meses, pela duração do programa de estágio, acrescida de um período de três meses, caso esta seja inferior a seis meses, ou por dois anos no caso de estágio de longa duração, podendo neste caso ser renovada uma vez pelo período remanescente do programa de estágio (cf. n.º 2 do artigo 93.º do REPSAE).\n+A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;"
+      "candidate_sha256": "febb386c8294b629c4273cd1faa9ed34632267a2cfe1ca01bf55f031dd1e026b",
+      "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 93.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 93.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-Ao estagiário que não seja titular de visto de residência emitido nos termos do artigo 62.º pode ser concedida autorização de residência, se tiver entrado e permaneça legalmente em território nacional (cf. n.º 2 do artigo 93.º do REPSAE)\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 3 do artigo 93.º do REPSAE);\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE;\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n-o Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n-• Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n+Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n+Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n+Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n-• Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n-• Comprovativo da entrada e da permanência legais em Território Nacional, nos casos do nº 3 e artigo 93.º do REPSAE (dispensa de visto de residência).\n-• Contrato de formação com empresa ou organismo de formação profissional oficialmente reconhecido, no domínio do diploma do ensino superior de que é possuidor ou do ciclo de estudos que frequenta, o qual deve conter:\n-o Descrição do programa de formação, nomeadamente os respetivos objetivos educativos ou\n+Contrato de formação com empresa ou organismo de formação profissional oficialmente reconhecido, no domínio do diploma do ensino superior de que é possuidor ou do ciclo de estudos que frequenta, o qual deve conter:\n+Descrição do programa de formação, nomeadamente os respetivos objetivos educativos ou\n-o Duração e horário da formação;\n-o Localização e condições de supervisão do estágio;\n-o Caracterização da relação jurídica entre o estagiário e a entidade de acolhimento;\n-o Menção de que o estágio não substitui um posto de trabalho e de que a entidade de acolhimento se responsabiliza pelo reembolso ao Estado das despesas de estada e afastamento, caso o estagiário permaneça ilegalmente em território nacional.\n-• Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n+Duração e horário da formação;\n+Localização e condições de supervisão do estágio;\n+Caracterização da relação jurídica entre o estagiário e a entidade de acolhimento;\n+Menção de que o estágio não substitui um posto de trabalho e de que a entidade de acolhimento se responsabiliza pelo reembolso ao Estado das despesas de estada e afastamento, caso o estagiário permaneça ilegalmente em território nacional.\n+Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n-• A autorização de residência concedida a estagiários é válida por seis meses, pela duração do programa de estágio, acrescida de um período de três meses, caso esta seja inferior a seis meses, ou por dois anos no caso de estágio de longa duração, podendo neste caso ser renovada uma vez pelo período remanescente do programa de estágio (cf. n.º 2 do artigo 93.º do REPSAE).\n-• A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n+A autorização de residência concedida a estagiários é válida por seis meses, pela duração do programa de estágio, acrescida de um período de três meses, caso esta seja inferior a seis meses, ou por dois anos no caso de estágio de longa duração, podendo neste caso ser renovada uma vez pelo período remanescente do programa de estágio (cf. n.º 2 do artigo 93.º do REPSAE).\n+A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n-2026\n+2027"
     },
     "src_31ab41788719": {
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-investigadores-art-91-o-b",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:09Z",
+      "checked_at": "2027-01-01T06:56:08Z",
       "changed_at": "2026-10-20T14:19:41Z",
       "pages": [
         "estudantes.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "69c3a24d09e96c8e499d7b25e5e5d4c4c2206df51793460540802650f451f1ec",
-      "diff_excerpt": "-Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º-B do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º-B do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 9 do artigo 91.º B do REPSAE);\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 9 do artigo 91.º B do REPSAE);\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve\n+Nas situações em que habita no local por ser proprietário ou usufrutuário, deve\n-o Nas situações em que habita no local como arrendatário ou locatário, entre outros,\n+Nas situações em que habita no local como arrendatário ou locatário, entre outros,\n-• Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n+Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n-• Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde o cidadão residia há mais de um ano, antes de residir em Portugal (\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde o cidadão residia há mais de um ano, antes de residir em Portugal (\n-• Comprovativo da entrada legal em território nacional, nos casos do nº 9 do artigo 91.ºB do REPSAE (dispensa de visto de residência);\n-• Contrato de trabalho, ou;\n-• Contrato de prestação de serviços, ou;\n-• Bolsa de investigação científica, ou;\n-• Convenção de Acolhimento com instituição do ensino superior ou organismo de investigação científica;\n-• Comprovativo de inscrição na segurança social nas situações de contrato de trabalho ou de prestação de serviço e, facultativamente, de inscrição no seguro social voluntário (\n+Comprovativo da entrada legal em território nacional, nos casos do nº 9 do artigo 91.ºB do REPSAE (dispensa de visto de residência);\n+Contrato de trabalho, ou;\n+Contrato de prestação de serviços, ou;\n+Bolsa de investigação científica, ou;\n+Convenção de Acolhimento com instituição do ensino superior ou organismo de investigação científica;\n+Comprovativo de inscrição na segurança social nas situações de contrato de trabalho ou de prestação de serviço e, facultativamente, de inscrição no seguro social voluntário (\n-• Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n+Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n-• Os investigadores admitidos em centros de investigação oficialmente reconhecidos estão dispensados da apresentação dos documentos comprovativos da posse de meios de subsistência, de alojamento e de inscrição na segurança social.\n-• A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n+Os investigadores admitidos em centros de investigação oficialmente reconhecidos estão dispensados da apresentação dos documentos comprovativos da posse de meios de subsistência, de alojamento e de inscrição na segurança social.\n+A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n-• A autorização de residência concedida a investigadores é válida por dois anos, renovável por iguais períodos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos.\n-• A autorização de residência concedida a investigadores abrangidos por programas da União Europeia ou multilaterais, que incluam medidas de mobilidade, é de dois anos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos, exceto nos casos em que os investigadores não reúnam as condições do artigo 62.º à data da concessão, devendo neste âmbito ter a duração de um ano.\n-• O investigador titular de autorização de residência emitida ao abrigo do artigo 91.ºB do REPSAE tem direito ao reagrupamento familiar nos termos da subsecção IV do REPSAE.\n+A autorização de residência concedida a investigadores é válida por dois anos, renovável por iguais períodos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos.\n+A autorização de residência concedida a investigadores abrangidos por programas da União Europeia ou multilaterais, que incluam medidas de mobilidade, é de dois anos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos, exceto nos casos em que os investigadores não reúnam as condições do artigo 62.º à data da concessão, devendo neste âmbito ter a duração de um ano.\n+O investigador titular de autorização de residência emitida ao abrigo do artigo 91.ºB do REPSAE tem direito ao reagrupamento familiar nos termos da subsecção IV do REPSAE."
+      "candidate_sha256": "f00e10dd66747e496fd8ca38151073d38b4c5ab0f723e8bd9e47ff3b088cdaa3",
+      "diff_excerpt": "-Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º-B do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º-B do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 9 do artigo 91.º B do REPSAE);\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido, emitido nos termos do artigo 62.º do REPSAE, exceto no pedido de concessão de autorização de residência sem visto (nos termos do disposto no n.º 9 do artigo 91.º B do REPSAE);\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve\n+Nas situações em que habita no local por ser proprietário ou usufrutuário, deve\n-o Nas situações em que habita no local como arrendatário ou locatário, entre outros,\n+Nas situações em que habita no local como arrendatário ou locatário, entre outros,\n-• Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n+Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n-• Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde o cidadão residia há mais de um ano, antes de residir em Portugal (\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde o cidadão residia há mais de um ano, antes de residir em Portugal (\n-• Comprovativo da entrada legal em território nacional, nos casos do nº 9 do artigo 91.ºB do REPSAE (dispensa de visto de residência);\n-• Contrato de trabalho, ou;\n-• Contrato de prestação de serviços, ou;\n-• Bolsa de investigação científica, ou;\n-• Convenção de Acolhimento com instituição do ensino superior ou organismo de investigação científica;\n-• Comprovativo de inscrição na segurança social nas situações de contrato de trabalho ou de prestação de serviço e, facultativamente, de inscrição no seguro social voluntário (\n+Comprovativo da entrada legal em território nacional, nos casos do nº 9 do artigo 91.ºB do REPSAE (dispensa de visto de residência);\n+Contrato de trabalho, ou;\n+Contrato de prestação de serviços, ou;\n+Bolsa de investigação científica, ou;\n+Convenção de Acolhimento com instituição do ensino superior ou organismo de investigação científica;\n+Comprovativo de inscrição na segurança social nas situações de contrato de trabalho ou de prestação de serviço e, facultativamente, de inscrição no seguro social voluntário (\n-• Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n+Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n-• Os investigadores admitidos em centros de investigação oficialmente reconhecidos estão dispensados da apresentação dos documentos comprovativos da posse de meios de subsistência, de alojamento e de inscrição na segurança social.\n-• A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n+Os investigadores admitidos em centros de investigação oficialmente reconhecidos estão dispensados da apresentação dos documentos comprovativos da posse de meios de subsistência, de alojamento e de inscrição na segurança social.\n+A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto;\n-• A autorização de residência concedida a investigadores é válida por dois anos, renovável por iguais períodos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos.\n-• A autorização de residência concedida a investigadores abrangidos por programas da União Europeia ou multilaterais, que incluam medidas de mobilidade, é de dois anos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos, exceto nos casos em que os investigadores não reúnam as condições do artigo 62.º à data da concessão, devendo neste âmbito ter a duração de um ano.\n-• O investigador titular de autorização de residência emitida ao abrigo do artigo 91.ºB do REPSAE tem direito ao reagrupamento familiar nos termos da subsecção IV do REPSAE.\n+A autorização de residência concedida a investigadores é válida por dois anos, renovável por iguais períodos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos.\n+A autorização de residência concedida a investigadores abrangidos por programas da União Europeia ou multilaterais, que incluam medidas de mobilidade, é de dois anos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos, exceto nos casos em que os investigadores não reúnam as condições do artigo 62.º à data da concessão, devendo neste âmbito ter a duração de um ano.\n+O investigador titular de autorização de residência emitida ao abrigo do artigo 91.ºB do REPSAE tem direito ao reagrupamento familiar nos termos da subsecção IV do REPSAE.\n-2026\n+2027"
     },
     "src_5372b7055017": {
       "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-para-voluntarios-art-94-o",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:11Z",
+      "checked_at": "2027-01-01T06:56:10Z",
       "changed_at": "2026-10-20T14:19:44Z",
       "pages": [
         "estudantes.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "2dc0900ee36946d5160f422cb2eeaec872030a74115d5196b498008a39421c65",
-      "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 94.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 94.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido;\n-• Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, usufrutuário, comodatário, entre outros) (\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido;\n+Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, usufrutuário, comodatário, entre outros) (\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n-o Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n-• Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n+Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n+Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n+Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n-• Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n-• Declaração da entidade de acolhimento responsável pelo programa do voluntariado do qual conste uma descrição do conteúdo e duração do programa de voluntariado, horário, condições de supervisão e garantia da cobertura das despesas de alimentação e alojamento, incluindo uma soma mínima de ajudas de custo ou dinheiro de bolso (\n+Declaração da entidade de acolhimento responsável pelo programa do voluntariado do qual conste uma descrição do conteúdo e duração do programa de voluntariado, horário, condições de supervisão e garantia da cobertura das despesas de alimentação e alojamento, incluindo uma soma mínima de ajudas de custo ou dinheiro de bolso (\n-• Comprovativo de que a entidade de acolhimento subscreveu um seguro de responsabilidade civil, salvo no caso dos voluntários que participam no Serviço Voluntário Europeu;\n-• Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n+Comprovativo de que a entidade de acolhimento subscreveu um seguro de responsabilidade civil, salvo no caso dos voluntários que participam no Serviço Voluntário Europeu;\n+Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n-• A autorização de residência para voluntários é válida por um ano ou pelo período de duração do programa de voluntariado, não podendo ser renovada (cf. n.º 2 do artigo 94.º do REPSAE).\n-• A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto; Ausência de condenação por crime que em Portugal seja punível com pena privativa de liberdade de duração superior a um ano; Não se encontrar o requerente no período de interdição de entrada e permanência em território nacional, subsequente a uma medida de afastamento; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no SII UCFE para efeitos de recusa de entrada e de permanência ou de regresso, nos termos dos artigos 33.º e 33.º-A.\n+A autorização de residência para voluntários é válida por um ano ou pelo período de duração do programa de voluntariado, não podendo ser renovada (cf. n.º 2 do artigo 94.º do REPSAE).\n+A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto; Ausência de condenação por crime que em Portugal seja punível com pena privativa de liberdade de duração superior a um ano; Não se encontrar o requerente no período de interdição de entrada e permanência em território nacional, subsequente a uma medida de afastamento; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no SII UCFE para efeitos de recusa de entrada e de permanência ou de regresso, nos termos dos artigos 33.º e 33.º-A."
+      "candidate_sha256": "85b7d96beccbf006fc4866f7ad6bf86d03417652e9353f638f31d4764925f318",
+      "diff_excerpt": "-Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 94.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Enquadramento legal – Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 94.º do REPSAE, conjugado com o artigo 57.º do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-• Passaporte ou outro documento de viagem válido;\n-• Visto de residência válido;\n-• Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, usufrutuário, comodatário, entre outros) (\n+Passaporte ou outro documento de viagem válido;\n+Visto de residência válido;\n+Declaração, sob compromisso de honra, da morada de residência, referindo em que termos se encontra a residir na habitação indicada (ex. proprietário, arrendatário, subarrendatário, usufrutuário, comodatário, entre outros) (\n-o Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n-o Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n-• Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n+Nas situações em que habita no local por ser proprietário ou usufrutuário, deve apresentar certidão de registo predial ou disponibilização do respetivo código de acesso para comprovar o direito de propriedade ou o direito de usufruto, ou\n+Nas situações em que habita no local como arrendatário ou locatário, entre outros, declaração do senhorio do imóvel ou da entidade alojadora, com menção da situação jurídica subjacente ao direito de uso do imóvel;\n+Comprovativo de meios de subsistência, conforme previsto na Portaria n.º 1563/2007, de 11/12 (\n-• Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país onde este residia há mais de um ano, antes de residir em Portugal, exceto para menores de 16 anos (\n-• Declaração da entidade de acolhimento responsável pelo programa do voluntariado do qual conste uma descrição do conteúdo e duração do programa de voluntariado, horário, condições de supervisão e garantia da cobertura das despesas de alimentação e alojamento, incluindo uma soma mínima de ajudas de custo ou dinheiro de bolso (\n+Declaração da entidade de acolhimento responsável pelo programa do voluntariado do qual conste uma descrição do conteúdo e duração do programa de voluntariado, horário, condições de supervisão e garantia da cobertura das despesas de alimentação e alojamento, incluindo uma soma mínima de ajudas de custo ou dinheiro de bolso (\n-• Comprovativo de que a entidade de acolhimento subscreveu um seguro de responsabilidade civil, salvo no caso dos voluntários que participam no Serviço Voluntário Europeu;\n-• Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n+Comprovativo de que a entidade de acolhimento subscreveu um seguro de responsabilidade civil, salvo no caso dos voluntários que participam no Serviço Voluntário Europeu;\n+Seguro de saúde ou comprovativo em como se encontra abrangido pelo Serviço Nacional de Saúde.\n-• A autorização de residência para voluntários é válida por um ano ou pelo período de duração do programa de voluntariado, não podendo ser renovada (cf. n.º 2 do artigo 94.º do REPSAE).\n-• A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto; Ausência de condenação por crime que em Portugal seja punível com pena privativa de liberdade de duração superior a um ano; Não se encontrar o requerente no período de interdição de entrada e permanência em território nacional, subsequente a uma medida de afastamento; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no SII UCFE para efeitos de recusa de entrada e de permanência ou de regresso, nos termos dos artigos 33.º e 33.º-A.\n+A autorização de residência para voluntários é válida por um ano ou pelo período de duração do programa de voluntariado, não podendo ser renovada (cf. n.º 2 do artigo 94.º do REPSAE).\n+A concessão da autorização de residência implica: a inexistência de qualquer facto que, se fosse conhecido pelas autoridades competentes, devesse obstar à concessão do visto; Ausência de condenação por crime que em Portugal seja punível com pena privativa de liberdade de duração superior a um ano; Não se encontrar o requerente no período de interdição de entrada e permanência em território nacional, subsequente a uma medida de afastamento; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no Sistema de Informação Schengen; Ausência de indicação no SII UCFE para efeitos de recusa de entrada e de permanência ou de regresso, nos termos dos artigos 33.º e 33.º-A.\n-2026\n+2027"
     },
     "src_24d035e3352c": {
       "url": "https://aima.gov.pt/pt/estudar/mobilidade-de-estudantes-do-ensino-superior-art-91-o-a",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:13Z",
+      "checked_at": "2027-01-01T06:56:13Z",
       "changed_at": "2026-10-20T14:19:47Z",
       "pages": [
         "estudantes.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "85ae7df7ab683e29957661387ee57c89365eb71ede3834cc34c3a0d01ba5de36",
-      "diff_excerpt": "-Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º-A do REPSAE, conjugado com o artigo 58.º-A do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º-A do REPSAE, conjugado com o artigo 58.º-A do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-o Formulário Modelo 6: (\n+Formulário Modelo 6: (\n-o Cópia do título de residência emitido pelo Estado Membro que concedeu a autorização de residência com a menção na rubrica ‘tipo de título’ «Estudante do Ensino Superior», com data de validade que cubra integralmente o período de duração do programa de estudos em Portugal;\n-o Cópia do Passaporte válido (todas as páginas com inscrições: dados biográficos e outros elementos relevantes como carimbos, vistos);\n-o Comprovativo de admissão em instituição de ensino superior ao abrigo de um programa da União Europeia ou multilateral com medidas de mobilidade, ou por um acordo entre duas ou mais instituições do ensino superior;\n-o Registo Criminal do país da nacionalidade do requerente ou registo criminal do país em que residia há mais de um ano, antes de residir em Portugal (\n+Cópia do título de residência emitido pelo Estado Membro que concedeu a autorização de residência com a menção na rubrica ‘tipo de título’ «Estudante do Ensino Superior», com data de validade que cubra integralmente o período de duração do programa de estudos em Portugal;\n+Cópia do Passaporte válido (todas as páginas com inscrições: dados biográficos e outros elementos relevantes como carimbos, vistos);\n+Comprovativo de admissão em instituição de ensino superior ao abrigo de um programa da União Europeia ou multilateral com medidas de mobilidade, ou por um acordo entre duas ou mais instituições do ensino superior;\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país em que residia há mais de um ano, antes de residir em Portugal (\n-o Comprovativo de meios de subsistência suficientes que não sejam obtidos por recurso a prestações do Sistema de Proteção Social de Cidadania do Sistema de Segurança Social;\n-o Comprovativo da posse de seguro de saúde.\n-o Comprovativo do pagamento da taxa devida, no valor de 29,80 euros, efetuado por transferência bancária para o IBAN (IGCP) PT50 0781 0112 0112 0014 4001 1, indicado no formulário Modelo.\n+Comprovativo de meios de subsistência suficientes que não sejam obtidos por recurso a prestações do Sistema de Proteção Social de Cidadania do Sistema de Segurança Social;\n+Comprovativo da posse de seguro de saúde.\n+Comprovativo do pagamento da taxa devida, no valor de 29,80 euros, efetuado por transferência bancária para o IBAN (IGCP) PT50 0781 0112 0112 0014 4001 1, indicado no formulário Modelo."
+      "candidate_sha256": "de06bafd5ba370f5ad7ca3adb9b79e49034f17c0257bb336796fc21c076fb38e",
+      "diff_excerpt": "-Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) - Artigo 91.º-A do REPSAE, conjugado com o artigo 58.º-A do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n+Lei n.º 23/2007, de 04 de julho, na redação atual, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional (REPSAE) – Artigo 91.º-A do REPSAE, conjugado com o artigo 58.º-A do Decreto Regulamentar n.º 84/07 de 05/11, na sua atual redação.\n-o Formulário Modelo 6: (\n+Formulário Modelo 6: (\n-o Cópia do título de residência emitido pelo Estado Membro que concedeu a autorização de residência com a menção na rubrica ‘tipo de título’ «Estudante do Ensino Superior», com data de validade que cubra integralmente o período de duração do programa de estudos em Portugal;\n-o Cópia do Passaporte válido (todas as páginas com inscrições: dados biográficos e outros elementos relevantes como carimbos, vistos);\n-o Comprovativo de admissão em instituição de ensino superior ao abrigo de um programa da União Europeia ou multilateral com medidas de mobilidade, ou por um acordo entre duas ou mais instituições do ensino superior;\n-o Registo Criminal do país da nacionalidade do requerente ou registo criminal do país em que residia há mais de um ano, antes de residir em Portugal (\n+Cópia do título de residência emitido pelo Estado Membro que concedeu a autorização de residência com a menção na rubrica ‘tipo de título’ «Estudante do Ensino Superior», com data de validade que cubra integralmente o período de duração do programa de estudos em Portugal;\n+Cópia do Passaporte válido (todas as páginas com inscrições: dados biográficos e outros elementos relevantes como carimbos, vistos);\n+Comprovativo de admissão em instituição de ensino superior ao abrigo de um programa da União Europeia ou multilateral com medidas de mobilidade, ou por um acordo entre duas ou mais instituições do ensino superior;\n+Registo Criminal do país da nacionalidade do requerente ou registo criminal do país em que residia há mais de um ano, antes de residir em Portugal (\n-o Comprovativo de meios de subsistência suficientes que não sejam obtidos por recurso a prestações do Sistema de Proteção Social de Cidadania do Sistema de Segurança Social;\n-o Comprovativo da posse de seguro de saúde.\n-o Comprovativo do pagamento da taxa devida, no valor de 29,80 euros, efetuado por transferência bancária para o IBAN (IGCP) PT50 0781 0112 0112 0014 4001 1, indicado no formulário Modelo.\n+Comprovativo de meios de subsistência suficientes que não sejam obtidos por recurso a prestações do Sistema de Proteção Social de Cidadania do Sistema de Segurança Social;\n+Comprovativo da posse de seguro de saúde.\n+Comprovativo do pagamento da taxa devida, no valor de 29,80 euros, efetuado por transferência bancária para o IBAN (IGCP) PT50 0781 0112 0112 0014 4001 1, indicado no formulário Modelo.\n-2026\n+2027"
     },
     "src_bfa195da03bc": {
       "url": "https://aima.gov.pt/pt/trabalhar/tendo-beneficiado-de-ar-para-estudantes-do-2-o-ou-3-o-ciclos-do-ensino-superior-ou-de-ar-para-investigacao-e-concluido-os-estudo",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:39:23Z",
+      "checked_at": "2027-01-01T06:57:31Z",
       "changed_at": null,
       "pages": [
         "estudantes.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_cba148b16793": {
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:11Z",
+      "checked_at": "2027-01-01T07:00:24Z",
       "changed_at": "2026-12-26T21:56:13Z",
       "pages": [
         "altamente-qualificado.html"
@@ -2814,33 +2867,33 @@
       "url": "https://aima.gov.pt/media/pages/documents/2362d0cee2-1738969731/faqs-acolhimento_site-aima.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:37:31Z",
+      "checked_at": "2027-01-01T06:55:27Z",
       "changed_at": null,
       "pages": [
         "asilo.html"
       ],
       "required": false,
-      "failure_count": 270,
+      "failure_count": 271,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/2362d0cee2-1738969731/faqs-acolhimento_site-aima.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_759b7e28e04f": {
       "url": "https://aima.gov.pt/media/pages/documents/ae8d126274-1750428776/lei-27.pdf",
       "domain": "aima.gov.pt",
       "state": "baseline_failed",
-      "checked_at": "2026-12-31T23:37:32Z",
+      "checked_at": "2027-01-01T06:55:29Z",
       "changed_at": null,
       "pages": [
         "asilo.html"
       ],
       "required": false,
-      "failure_count": 270,
+      "failure_count": 271,
       "error": "HTTPSConnectionPool(host='aima.gov.pt', port=443): Max retries exceeded with url: /media/pages/documents/ae8d126274-1750428776/lei-27.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "src_c19276c8aef5": {
       "url": "https://www.gov.pt/guias/ucrania-informacoes-e-apoios-disponiveis-em-portugal",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:02Z",
+      "checked_at": "2027-01-01T07:00:13Z",
       "changed_at": "2026-11-18T01:01:54Z",
       "pages": [
         "protecao-temporaria.html"
@@ -2853,50 +2906,52 @@
     "src_d3b88e353cf6": {
       "url": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/autorizacao-de-residencia-para-investimento-ari",
       "domain": "aima.gov.pt",
-      "state": "healthy",
-      "checked_at": "2026-12-31T23:37:37Z",
-      "changed_at": null,
+      "state": "changed_pending_review",
+      "checked_at": "2027-01-01T06:55:34Z",
+      "changed_at": "2027-01-01T06:55:34Z",
       "pages": [
         "investimento.html",
         "legalizacao.html",
         "titulo-residencia-renovacao-segunda-via.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "candidate_sha256": "d0d1777dcb2dd51fe074b036e98d9f4146aa8f370dd9cb53d2ed41ca8deb1397",
+      "diff_excerpt": "-2026\n+2027"
     },
     "src_52321d8bd72b": {
       "url": "https://aima.gov.pt/pt/noticias/formulario-agendamento-para-aquisicao-do-estatuto-de-residente-de-longa-duracao",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:31Z",
+      "checked_at": "2027-01-01T06:56:34Z",
       "changed_at": "2026-12-03T17:19:34Z",
       "pages": [
         "longa-duracao.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "b17560fa7b2e10e287c2a5899fc5922bab1b85f6064072acb11f39000672fe58",
-      "diff_excerpt": "-Página não encontrada\n+Formulário: Agendamento para Aquisição do Estatuto de Residente de Longa Duração\n+A AIMA lança hoje o\n+formulário de agendamento para aquisição do estatuto de residente de longa duração\n+que se encontra disponível no seguinte link: contactenos.aima.gov.pt/contact-form.\n+Os\n+documentos obrigatórios\n+e que têm de ser submetidos são os seguintes:\n+• Cópia digitalizada do Título de Residência;\n+• Cópia digitalizada do Passaporte integral;\n+• Cópia digitalizada declaração de IRS dos últimos 5 anos;\n+• Estrato da carreira contributiva da Segurança Social.\n+Os\n+requisitos legais\n+para a aquisição do estatuto de residente de longa duração incluem:\n+Residência Legal e Ininterrupta:\n+O nacional de um país terceiro deve ter residência legal e ininterrupta em território nacional durante os cinco anos imediatamente anteriores à apresentação do requerimento. Para beneficiários de proteção internacional, o período é contado desde a data da apresentação do pedido que resultou na concessão da proteção.\n+Recursos Estáveis e Regulares:\n+O requerente deve dispor de recursos estáveis e regulares que sejam suficientes para a sua própria subsistência e para a dos seus familiares, sem recorrer ao sistema de assistência social do Estado-Membro em questão. Os Estados-Membros devem avaliar esses recursos em relação à sua natureza e regularidade, podendo considerar o nível do salário mínimo e das pensões.\n+Seguro de Doença:\n+É necessário ter um seguro de doença que cubra todos os riscos normalmente cobertos no Estado-Membro em questão para os próprios nacionais.\n+Documentação Comprovativa:\n+O pedido deve ser acompanhado de documentos comprovativos, conforme determinado pela legislação nacional, que demonstrem que o requerente preenche as condições estabelecidas.\n+Não Representar Ameaça:\n+O requerente não deve representar uma ameaça à ordem pública ou à segurança pública, conforme estipulado no artigo 6 da diretiva.\n+Nota:\n+Todos os formulários submetidos que não se enquadrem no âmbito do presente assunto ou que não sejam devidamente validados pelos Entidades consultadas serão automaticamente desconsiderados por não reunirem os pressupostos legais necessários para a obtenção de Autorização de Residência de Longa Duração.\n+Published on 19.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+Mais de 83% dos utentes inquiridos em 10 Lojas AIMA satisfeitos com o atendimento recebido\n+30.12.2026\n+Ler mais\n+Conselho Diretivo da AIMA em reunião com Grupo de Trabalho para o Diálogo Inter-religioso\n+28.12.2026\n+Ler mais\n+AIMA e IMT reforçam cooperação institucional para promover a integração dos cidadãos estrangeiros\n+23.12.2026\n+Ler mais"
+      "candidate_sha256": "4cb49a8067b3a5b323b29712db017840a78d97b8c38f4fc12a437c1373b11ea1",
+      "diff_excerpt": "-Página não encontrada\n+Formulário: Agendamento para Aquisição do Estatuto de Residente de Longa Duração\n+A AIMA lança hoje o\n+formulário de agendamento para aquisição do estatuto de residente de longa duração\n+que se encontra disponível no seguinte link: contactenos.aima.gov.pt/contact-form.\n+Os\n+documentos obrigatórios\n+e que têm de ser submetidos são os seguintes:\n+• Cópia digitalizada do Título de Residência;\n+• Cópia digitalizada do Passaporte integral;\n+• Cópia digitalizada declaração de IRS dos últimos 5 anos;\n+• Estrato da carreira contributiva da Segurança Social.\n+Os\n+requisitos legais\n+para a aquisição do estatuto de residente de longa duração incluem:\n+Residência Legal e Ininterrupta:\n+O nacional de um país terceiro deve ter residência legal e ininterrupta em território nacional durante os cinco anos imediatamente anteriores à apresentação do requerimento. Para beneficiários de proteção internacional, o período é contado desde a data da apresentação do pedido que resultou na concessão da proteção.\n+Recursos Estáveis e Regulares:\n+O requerente deve dispor de recursos estáveis e regulares que sejam suficientes para a sua própria subsistência e para a dos seus familiares, sem recorrer ao sistema de assistência social do Estado-Membro em questão. Os Estados-Membros devem avaliar esses recursos em relação à sua natureza e regularidade, podendo considerar o nível do salário mínimo e das pensões.\n+Seguro de Doença:\n+É necessário ter um seguro de doença que cubra todos os riscos normalmente cobertos no Estado-Membro em questão para os próprios nacionais.\n+Documentação Comprovativa:\n+O pedido deve ser acompanhado de documentos comprovativos, conforme determinado pela legislação nacional, que demonstrem que o requerente preenche as condições estabelecidas.\n+Não Representar Ameaça:\n+O requerente não deve representar uma ameaça à ordem pública ou à segurança pública, conforme estipulado no artigo 6 da diretiva.\n+Nota:\n+Todos os formulários submetidos que não se enquadrem no âmbito do presente assunto ou que não sejam devidamente validados pelos Entidades consultadas serão automaticamente desconsiderados por não reunirem os pressupostos legais necessários para a obtenção de Autorização de Residência de Longa Duração.\n-2026\n+Published on 19.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+Mais de 83% dos utentes inquiridos em 10 Lojas AIMA satisfeitos com o atendimento recebido\n+30.12.2026\n+Ler mais\n+Conselho Diretivo da AIMA em reunião com Grupo de Trabalho para o Diálogo Inter-religioso\n+28.12.2026\n+Ler mais\n+AIMA e IMT reforçam cooperação institucional para promover a integração dos cidadãos estrangeiros\n+23.12.2026\n+Ler mais\n+2027"
     },
     "src_c71b71d3bfa4": {
       "url": "https://aima.gov.pt/pt/noticias/renovacao-do-titulo-de-residente-de-longa-duracao",
       "domain": "aima.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:38:48Z",
+      "checked_at": "2027-01-01T06:56:51Z",
       "changed_at": "2026-12-03T17:19:57Z",
       "pages": [
         "longa-duracao.html"
       ],
       "required": true,
       "fetch_method": "browser",
-      "candidate_sha256": "7c6d6dec74c1f1213050450e7a3f9639d82c68de2785ddb08ad5ac44f90b49ad",
-      "diff_excerpt": "-Página não encontrada\n+Renovação do Título de Residente de Longa Duração\n+A AIMA esclarece que se encontra disponível o pedido de renovação do título de residente de longa duração no Portal das Renovações\n+(artigo 130, n.º 2º da Lei n.º 23/2007, de 04/07, na sua atual redação e art. 75º do Dec. Reg. N.º 84/2007, de 05/11, na sua atual redação)\n+Caso se encontre nesta situação, deverá renovar a sua Autorização de Residência no Portal das Renovações seguinte link:\n+portal-renovacoes.aima.gov.pt/ords/r/aima/aima-pr/pr-home\n+A AIMA relembra que:\n+• Para concluir o processo de renovação de Autorização de Residência com sucesso, é necessário o Número de Identificação da Segurança Social (NISS), podendo ser solicitado junto do Instituto da Segurança Social ou em algumas lojas do cidadão. Caso já possua NISS, mas não conste nos registos da AIMA, deverá proceder à sua atualização.\n+• Para receber o documento de Autorização de Residência na sua residência atual, é necessário que a sua morada esteja atualizada.\n+• Toda a informação deverá ser atualizada através do Formulário de Contacto (\n+https://contactenos.aima.gov.pt/contact-form\n+) .\n+Published on 10.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+Mais de 83% dos utentes inquiridos em 10 Lojas AIMA satisfeitos com o atendimento recebido\n+30.12.2026\n+Ler mais\n+Conselho Diretivo da AIMA em reunião com Grupo de Trabalho para o Diálogo Inter-religioso\n+28.12.2026\n+Ler mais\n+AIMA e IMT reforçam cooperação institucional para promover a integração dos cidadãos estrangeiros\n+23.12.2026\n+Ler mais"
+      "candidate_sha256": "0e8da9314a01bb61cd88224a8742fe5c3cd5553ac3799401cbe08036458de252",
+      "diff_excerpt": "-Página não encontrada\n+Renovação do Título de Residente de Longa Duração\n+A AIMA esclarece que se encontra disponível o pedido de renovação do título de residente de longa duração no Portal das Renovações\n+(artigo 130, n.º 2º da Lei n.º 23/2007, de 04/07, na sua atual redação e art. 75º do Dec. Reg. N.º 84/2007, de 05/11, na sua atual redação)\n+Caso se encontre nesta situação, deverá renovar a sua Autorização de Residência no Portal das Renovações seguinte link:\n+portal-renovacoes.aima.gov.pt/ords/r/aima/aima-pr/pr-home\n+A AIMA relembra que:\n+• Para concluir o processo de renovação de Autorização de Residência com sucesso, é necessário o Número de Identificação da Segurança Social (NISS), podendo ser solicitado junto do Instituto da Segurança Social ou em algumas lojas do cidadão. Caso já possua NISS, mas não conste nos registos da AIMA, deverá proceder à sua atualização.\n+• Para receber o documento de Autorização de Residência na sua residência atual, é necessário que a sua morada esteja atualizada.\n+• Toda a informação deverá ser atualizada através do Formulário de Contacto (\n+https://contactenos.aima.gov.pt/contact-form\n+) .\n-2026\n+Published on 10.12.2025 by AIMA\n+Notícias\n+Ver tudo\n+Mais de 83% dos utentes inquiridos em 10 Lojas AIMA satisfeitos com o atendimento recebido\n+30.12.2026\n+Ler mais\n+Conselho Diretivo da AIMA em reunião com Grupo de Trabalho para o Diálogo Inter-religioso\n+28.12.2026\n+Ler mais\n+AIMA e IMT reforçam cooperação institucional para promover a integração dos cidadãos estrangeiros\n+23.12.2026\n+Ler mais\n+2027"
     },
     "src_d7d25428293c": {
       "url": "https://www.gov.pt/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026",
       "domain": "www.gov.pt",
       "state": "baseline_pending_transient",
-      "checked_at": "2026-12-31T23:42:03Z",
+      "checked_at": "2027-01-01T07:00:15Z",
       "changed_at": null,
       "pages": [
         "rendimentos-proprios.html"
@@ -2911,7 +2966,7 @@
       "url": "https://aima.gov.pt/pt/noticias/portal-de-renovacoes-atualizado-para-nacionais-da-uniao-europeia-ue-e-familiares",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:38:40Z",
+      "checked_at": "2027-01-01T06:56:43Z",
       "changed_at": null,
       "pages": [
         "legalizacao.html",
@@ -2919,26 +2974,30 @@
         "ue-familiares.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "candidate_sha256": null,
+      "diff_excerpt": null,
+      "note": "AIMA related-news teaser-only change accepted automatically; article body unchanged"
     },
     "src_ef29c2230ffc": {
       "url": "https://aima.gov.pt/pt/decreto-regulamentar-da-lei-de-estrangeiros-alteracoes",
       "domain": "aima.gov.pt",
       "state": "healthy",
-      "checked_at": "2026-12-31T23:37:56Z",
+      "checked_at": "2027-01-01T06:55:53Z",
       "changed_at": null,
       "pages": [
         "aima-agendamento-problemas.html",
         "reagrupamento-familiar.html"
       ],
       "required": true,
-      "fetch_method": "browser"
+      "fetch_method": "browser",
+      "note": "non-relevant source change accepted automatically"
     },
     "src_ea8e3c5afeca": {
       "url": "https://www.gov.pt/guias/migrantes-vistos-e-autorizacoes-para-entrar-e-viver-em-portugal",
       "domain": "www.gov.pt",
       "state": "fetch_error",
-      "checked_at": "2026-12-31T23:42:00Z",
+      "checked_at": "2027-01-01T07:00:12Z",
       "changed_at": null,
       "pages": [
         "fora-de-portugal.html"
@@ -2953,7 +3012,7 @@
       "url": "https://www.gov.pt/servicos/pedir-um-visto-de-estada-temporaria-para-trabalho-subordinado-ou-independente",
       "domain": "www.gov.pt",
       "state": "changed_pending_review",
-      "checked_at": "2026-12-31T23:42:11Z",
+      "checked_at": "2027-01-01T07:00:24Z",
       "changed_at": "2026-12-20T12:48:38Z",
       "pages": [
         "trabalho.html"
@@ -2968,9 +3027,9 @@
     "checked": 184,
     "required_sources": 139,
     "new_baselines": 1,
-    "relevant_changes": 55,
-    "blocked_pages": 55,
-    "errors": 60,
+    "relevant_changes": 59,
+    "blocked_pages": 60,
+    "errors": 61,
     "critical_errors": 0,
     "missing_required": 0,
     "pending_required_baselines": 0,
